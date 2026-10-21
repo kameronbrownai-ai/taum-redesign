@@ -37,7 +37,7 @@ add_action( 'wp_head', function () {
 	if ( is_singular() && has_post_thumbnail() ) {
 		echo '<meta property="og:image" content="' . esc_url( get_the_post_thumbnail_url( null, 'large' ) ) . '">' . "\n";
 	} elseif ( is_front_page() ) {
-		echo '<meta property="og:image" content="' . esc_url( TAUM_URI . '/assets/images/mural-photo.jpg' ) . '">' . "\n";
+		echo '<meta property="og:image" content="' . esc_url( TAUM_URI . '/assets/images/mural-photo-2026-10.jpg' ) . '">' . "\n";
 	}
 }, 1 );
 

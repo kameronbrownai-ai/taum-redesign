@@ -26,7 +26,13 @@ $tiles = taum_programs( 'home' );
   </div>
   <div class="hero-photo">
    <?php if ( has_post_thumbnail() ) : the_post_thumbnail( 'taum-hero' ); else : ?>
-   <img src="<?php echo esc_url( TAUM_URI . '/assets/images/mural-photo.jpg' ); ?>" alt="<?php esc_attr_e( 'The TAUM building on Second Street in Troy, with a bright mural of birds building a nest together.', 'taum' ); ?>" width="1600" height="1205">
+   <?php
+	// Abby, 20 October: the old street shot had a lamppost down the middle of
+	// the frame. Theme images are served with no version query, so swapping one
+	// in place leaves everybody who has already visited looking at the old
+	// picture. The date in the filename is what makes the new one arrive.
+	?>
+   <img src="<?php echo esc_url( TAUM_URI . '/assets/images/mural-photo-2026-10.jpg' ); ?>" alt="<?php esc_attr_e( 'The mural on the TAUM building on Second Street in Troy: bright birds in flight across a pale blue brick wall.', 'taum' ); ?>" width="1600" height="1204">
    <?php endif; ?>
    <?php
    /**

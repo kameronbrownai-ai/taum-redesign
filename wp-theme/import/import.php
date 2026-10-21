@@ -26,11 +26,11 @@ function taum_import_media( $rel, $alt = '' ) {
 	static $media_cache = array();
 	$theme = get_template_directory();
 	$rel = ltrim( str_replace( '{{THEME}}/assets/', '', $rel ), '/' );
-	if ( 0 !== strpos( $rel, 'images/' ) && 'mural-photo.jpg' !== $rel ) {
+	if ( 0 !== strpos( $rel, 'images/' ) && 'mural-photo-2026-10.jpg' !== $rel ) {
 		$rel = 'images/' . $rel;
 	}
-	if ( 'mural-photo.jpg' === $rel ) {
-		$rel = 'images/mural-photo.jpg';
+	if ( 'mural-photo-2026-10.jpg' === $rel ) {
+		$rel = 'images/mural-photo-2026-10.jpg';
 	}
 	if ( isset( $media_cache[ $rel ] ) ) {
 		return $media_cache[ $rel ];
