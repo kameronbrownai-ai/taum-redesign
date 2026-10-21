@@ -30,11 +30,13 @@ function taum_option_fields() {
 		'instagram'     => array( 'Instagram URL (leave blank until the account exists)', '', 'url', 'contact' ),
 
 		// Food
-		'meal_monday'   => array( 'Monday meal', 'Monday evenings at 5:45', 'text', 'food' ),
-		'meal_monday_short' => array( 'Monday meal, short', 'Monday 5:45 pm', 'text', 'food' ),
-		'meal_thursday' => array( 'Thursday meal', 'Thursdays at noon', 'text', 'food' ),
-		'meal_thursday_short' => array( 'Thursday meal, short', 'Thursday noon', 'text', 'food' ),
-		'groceries'     => array( 'Groceries', 'Thursdays at noon', 'text', 'food' ),
+		// Abby, 20 October: every time needs an end as well as a start, so
+		// nobody arrives at 6:45 to a room being swept.
+		'meal_monday'   => array( 'Monday meal', 'Monday evenings, 5:45 to 6:30 pm', 'text', 'food' ),
+		'meal_monday_short' => array( 'Monday meal, short', 'Monday 5:45 to 6:30 pm', 'text', 'food' ),
+		'meal_thursday' => array( 'Thursday meal', 'Thursdays, 12 to 1 pm, or until the food is gone', 'text', 'food' ),
+		'meal_thursday_short' => array( 'Thursday meal, short', 'Thursday 12 to 1 pm', 'text', 'food' ),
+		'groceries'     => array( 'Groceries', 'Thursdays, 12 to 1 pm, or until the food is gone', 'text', 'food' ),
 		'fridge'        => array( 'Free Food Fridge hours', '24 hours a day, every day', 'text', 'food' ),
 
 		// Links

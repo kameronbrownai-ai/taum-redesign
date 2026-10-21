@@ -162,25 +162,90 @@ function taum_next_event() {
  * Flyers from events that have already happened. The gallery shows these, so
  * a flyer moves from the homepage to the archive on its own the day after.
  */
-function taum_past_event_flyers( $limit = 24 ) {
+function taum_event_flyers( $when = 'past', $limit = 24 ) {
 	$out = array();
-	$past = get_posts( array(
+	$evs = get_posts( array(
 		'post_type'      => 'taum_event',
 		'posts_per_page' => $limit,
 		'post_status'    => 'publish',
 		'meta_key'       => 'taum_event_date',
 		'orderby'        => 'meta_value',
-		'order'          => 'DESC',
+		'order'          => 'past' === $when ? 'DESC' : 'ASC',
 		'meta_query'     => array(
-			array( 'key' => 'taum_event_date', 'value' => wp_date( 'Y-m-d' ), 'compare' => '<', 'type' => 'DATE' ),
+			array(
+				'key'     => 'taum_event_date',
+				'value'   => wp_date( 'Y-m-d' ),
+				'compare' => 'past' === $when ? '<' : '>=',
+				'type'    => 'DATE',
+			),
 		),
 	) );
-	foreach ( $past as $ev ) {
+	foreach ( $evs as $ev ) {
 		if ( has_post_thumbnail( $ev ) ) {
 			$out[] = $ev;
 		}
 	}
 	return $out;
+}
+
+/**
+ * Flyers that belong to no single date: the Free Food Fridge, the furniture
+ * programme, the wishlist. They are attachments carrying a taum_standing_flyer
+ * meta value, which doubles as the sort order, so adding one later is an upload
+ * and a meta value rather than a code change.
+ */
+function taum_standing_flyers() {
+	return get_posts( array(
+		'post_type'      => 'attachment',
+		'post_status'    => 'inherit',
+		'posts_per_page' => 24,
+		'meta_key'       => 'taum_standing_flyer',
+		'orderby'        => 'meta_value_num',
+		'order'          => 'ASC',
+	) );
+}
+
+/**
+ * One group of flyers on the gallery page. $items are events, where the title
+ * and date come from the post and the flyer is its featured image, or
+ * attachments, where the flyer is the attachment itself.
+ */
+function taum_flyer_group( $heading, $items, $are_events = true ) {
+	if ( ! $items ) {
+		return;
+	}
+	?>
+	<div class="flyer-group">
+	 <h3><?php echo esc_html( $heading ); ?></h3>
+	 <div class="flyer-archive">
+	  <?php
+		foreach ( $items as $item ) :
+			$img_id = $are_events ? get_post_thumbnail_id( $item->ID ) : $item->ID;
+			$title  = get_the_title( $item->ID );
+			$date   = $are_events ? get_post_meta( $item->ID, 'taum_event_date', true ) : '';
+			$file   = wp_get_attachment_url( $img_id );
+			?>
+	  <figure>
+	   <?php echo wp_get_attachment_image( $img_id, 'medium_large', false, array( 'alt' => sprintf( esc_attr__( 'Flyer for %s', 'taum' ), $title ) ) ); ?>
+	   <figcaption>
+	    <?php echo esc_html( $title ); ?>
+	    <?php if ( $date ) : ?><span><?php echo esc_html( date_i18n( 'F j, Y', strtotime( $date ) ) ); ?></span><?php endif; ?>
+	    <?php
+			// The full-size file, so anyone who wants to print one or pass it
+			// on gets the original rather than the thumbnail on screen.
+			if ( $file ) :
+				?>
+	    <a class="flyer-dl" href="<?php echo esc_url( $file ); ?>" download>
+	     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 18h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+	     <?php esc_html_e( 'Download', 'taum' ); ?><span class="screen-reader-text"> <?php echo esc_html( $title ); ?></span>
+	    </a>
+	    <?php endif; ?>
+	   </figcaption>
+	  </figure>
+	  <?php endforeach; ?>
+	 </div>
+	</div>
+	<?php
 }
 
 /**
@@ -296,6 +361,16 @@ function taum_programs( $where = 'all' ) {
 			'tone'  => 't-olive',
 			'accent'=> 'var(--coral-dark)',
 			'icon'  => '<path d="M3 12c2.5-3 5-3 7.5 0"/><path d="M13.5 12c2.5-3 5-3 7.5 0"/><path d="M8 17c2-2.5 6-2.5 8 0"/>',
+		),
+		'community-compass' => array(
+			'label' => __( 'Community Compass', 'taum' ),
+			'cta'   => __( 'Find a resource', 'taum' ),
+			// Abby, 20 October: on the Programs page and in the Programs menu.
+			// The homepage tiles stay as they are.
+			'home'  => false,
+			'tone'  => 't-indigo',
+			'accent'=> 'var(--olive-deep)',
+			'icon'  => '<circle cx="12" cy="12" r="8"/><path d="m14.5 9.5-1.6 4.2-4.2 1.6 1.6-4.2z"/>',
 		),
 		'mlk' => array(
 			'label' => __( 'MLK Programs', 'taum' ),

@@ -79,3 +79,49 @@ add_shortcode( 'taum_volunteer_form', function () {
 	<?php
 	return ob_get_clean();
 } );
+
+/**
+ * [taum_flyer name="flyer-fill-the-free-food-fridge"] drops a program flyer
+ * into a page, with a download link under it.
+ *
+ * Abby, 16 October: people should be able to take a copy of a flyer off the
+ * website. It takes a name or an id rather than a pasted URL so the markup
+ * survives the move to taum.org, and so Abby can swap this year's flyer for
+ * next year's by replacing the image in the media library.
+ */
+add_shortcode( 'taum_flyer', function ( $atts ) {
+	$atts = shortcode_atts( array( 'name' => '', 'id' => 0, 'label' => '' ), $atts );
+
+	$id = (int) $atts['id'];
+	if ( ! $id && $atts['name'] ) {
+		$found = get_posts( array(
+			'post_type'      => 'attachment',
+			'post_status'    => 'inherit',
+			'name'           => sanitize_title( $atts['name'] ),
+			'posts_per_page' => 1,
+			'fields'         => 'ids',
+		) );
+		$id = $found ? (int) $found[0] : 0;
+	}
+	if ( ! $id || ! wp_attachment_is_image( $id ) ) {
+		return '';
+	}
+
+	$title = $atts['label'] ? $atts['label'] : get_the_title( $id );
+	$file  = wp_get_attachment_url( $id );
+
+	ob_start();
+	?>
+	<figure class="page-flyer">
+	 <?php echo wp_get_attachment_image( $id, 'medium_large', false, array( 'alt' => sprintf( esc_attr__( 'Flyer: %s', 'taum' ), $title ) ) ); ?>
+	 <figcaption>
+	  <?php echo esc_html( $title ); ?>
+	  <a class="flyer-dl" href="<?php echo esc_url( $file ); ?>" download>
+	   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 18h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+	   <?php esc_html_e( 'Download', 'taum' ); ?><span class="screen-reader-text"> <?php echo esc_html( $title ); ?></span>
+	  </a>
+	 </figcaption>
+	</figure>
+	<?php
+	return ob_get_clean();
+} );

@@ -17,7 +17,8 @@
 
 	var GROUPS = [
 		{ sel: '.page-body .wp-block-gallery.has-nested-images > figure.wp-block-image', noun: 'photo' },
-		{ sel: '.flyer-archive > figure', noun: 'flyer' }
+		{ sel: '.flyer-archive > figure', noun: 'flyer' },
+		{ sel: 'figure.page-flyer', noun: 'flyer' }
 	];
 
 	var sets = [];

@@ -17,6 +17,11 @@
     {
       id: 'food',
       from: 'food',
+      /* `from` hands the answer over to the page's intro, which is right for
+         the description and wrong for the times: "when is the meal" was coming
+         back without one. `append` keeps the facts, and they come from TAUM
+         Info, so an edited meal time still only has to be typed once. */
+      append: "Community meals are <strong>" + MONDAY + "</strong> and <strong>" + THURS + "</strong> at 392 Second Street, and groceries go out with the Thursday meal. The <strong>Free Food Fridge outside our building is open 24 hours a day</strong>. You don't need an ID or a referral.",
       keys: ['food','eat','eating','hungry','hunger','meal','meals','lunch','dinner','breakfast','pantry','grocery','groceries','fridge','refrigerator','feed','starving','free food'],
       answer: "Free food, no questions asked. Community meals are <strong>" + MONDAY + "</strong> and <strong>" + THURS + "</strong> at 392 Second Street. Groceries go out with the Thursday meal. The <strong>Free Food Fridge outside our building is open 24 hours a day</strong>, and we try to keep prepared food in it on other days. You don't need an ID or a referral. If we do not have what you need, Community Compass lists every pantry and meal in Troy.",
       links: [['See the food page','/food/'],['Other services in Troy','/community-compass/'],['Call ' + PHONE, TEL]]
@@ -39,9 +44,10 @@
              'donate a couch','donate couch','donate a sofa','donate sofa','donate a bed','donate bed',
              'donate a dresser','donate dresser','donate a table','donate table','donate a chair',
              'donate my','give away','have furniture','got furniture','old furniture','unwanted furniture',
-             'furniture to give','furniture to donate','collect it','come and get'],
-      answer: "Yes, and we come to you. We accept clean, good-condition <strong>beds, dressers, tables, chairs, and living room furniture</strong>. We cannot take sleeper sofas, china cabinets, heavily floral print upholstery, or anything needing repair. Every pickup costs us fuel, insurance and a crew, so we ask for a donation toward it. Call <strong>Tyara Burnett on " + PHONE + " ext. 204</strong>.",
-      links: [['Furniture details','/furniture/'],['Call ext. 204','tel:+15182745920,,204']]
+             'furniture to give','furniture to donate','collect it','come and get',
+             'text photos','send photos','send a picture','send pictures','text a picture','text pictures'],
+      answer: "Yes, and we come to you. We accept clean, good-condition <strong>beds, dressers, tables, chairs, and living room furniture</strong>. We cannot take sleeper sofas, china cabinets, heavily floral print upholstery, or anything needing repair. Every pickup costs us fuel, insurance and a crew, so we ask for a donation toward it. Call <strong>Tyara Burnett on " + PHONE + " ext. 204</strong>, or text photos of the furniture with your name and the best way to reach you to <strong>(838) 304-3982</strong>, which takes texts only.",
+      links: [['Furniture details','/furniture/'],['Call ext. 204','tel:+15182745920,,204'],['Text photos','sms:+18383043982']]
     },
     {
       id: 'volunteer',
@@ -136,8 +142,9 @@
   var KBDATA = window.TAUM_KB || {};
   var PAGES = KBDATA.pages || {};
 
-  function pageAnswer(p) {
+  function pageAnswer(p, extra) {
     var a = p.intro || '';
+    if (extra) a += (a ? ' ' : '') + extra;
     if (p.contact) a += (a ? ' ' : '') + 'Who to ask: ' + p.contact + '.';
     return a;
   }
@@ -145,7 +152,7 @@
   KB.forEach(function (e) {
     var p = e.from && PAGES[e.from];
     if (!p || !p.intro) return;
-    e.answer = pageAnswer(p);
+    e.answer = pageAnswer(p, e.append);
     /* Compare by path: the generated link is absolute and the hand-written
        one is relative, so a plain string test leaves two links to the same
        page sitting next to each other. */
