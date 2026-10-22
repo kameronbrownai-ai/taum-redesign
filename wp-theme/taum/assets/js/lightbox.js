@@ -42,7 +42,19 @@
 
 	function captionOf( figure, el ) {
 		var fc = figure.querySelector( 'figcaption' );
-		var text = fc ? fc.textContent.trim().replace( /\s+/g, ' ' ) : '';
+		if ( ! fc ) {
+			return el.getAttribute( 'alt' ) || '';
+		}
+		/* The flyer captions carry a Download link, and its label plus its
+		   screen-reader text were being read in as part of the caption:
+		   "Thanksgiving Feast November 23, 2026 Download Thanksgiving Feast".
+		   Take a copy and drop the link rather than the original. */
+		var copy = fc.cloneNode( true );
+		var dl = copy.querySelector( '.flyer-dl' );
+		if ( dl ) {
+			dl.parentNode.removeChild( dl );
+		}
+		var text = copy.textContent.trim().replace( /\s+/g, ' ' );
 		return text || el.getAttribute( 'alt' ) || '';
 	}
 
