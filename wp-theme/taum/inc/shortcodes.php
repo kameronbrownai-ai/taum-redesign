@@ -125,3 +125,48 @@ add_shortcode( 'taum_flyer', function ( $atts ) {
 	<?php
 	return ob_get_clean();
 } );
+
+/**
+ * [taum_headshot name="abby-norton-levering" initials="AN"] is a staff photo
+ * slot on the About page.
+ *
+ * Abby is collecting headshots and does not have them yet, so until a photo
+ * exists this draws the initials disc the page has always had. The moment she
+ * uploads a picture named after the person, it appears, with no HTML to edit
+ * and nothing for us to deploy: WordPress makes the attachment slug out of the
+ * filename, so abby-norton-levering.jpg is all it takes. The title is checked
+ * too, in case she renames it in the media library rather than before upload.
+ */
+add_shortcode( 'taum_headshot', function ( $atts ) {
+	$atts = shortcode_atts( array( 'name' => '', 'initials' => '', 'alt' => '' ), $atts );
+	$slug = sanitize_title( $atts['name'] );
+
+	$found = $slug ? get_posts( array(
+		'post_type'      => 'attachment',
+		'post_status'    => 'inherit',
+		'post_mime_type' => 'image',
+		'name'           => $slug,
+		'posts_per_page' => 1,
+		'fields'         => 'ids',
+	) ) : array();
+
+	if ( ! $found && $slug ) {
+		$found = get_posts( array(
+			'post_type'      => 'attachment',
+			'post_status'    => 'inherit',
+			'post_mime_type' => 'image',
+			'title'          => str_replace( '-', ' ', $slug ),
+			'posts_per_page' => 1,
+			'fields'         => 'ids',
+		) );
+	}
+
+	if ( $found ) {
+		$alt = $atts['alt'] ? $atts['alt'] : ucwords( str_replace( '-', ' ', $slug ) );
+		return '<div class="avatar has-photo">'
+			. wp_get_attachment_image( (int) $found[0], 'thumbnail', false, array( 'alt' => $alt, 'loading' => 'lazy' ) )
+			. '</div>';
+	}
+
+	return '<div class="avatar">' . esc_html( $atts['initials'] ) . '</div>';
+} );

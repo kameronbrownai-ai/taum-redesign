@@ -119,6 +119,15 @@ function taum_help_page() {
 	 </ol>
 	 <a class="go" href="<?php echo esc_url( $a . 'post-new.php?post_type=taum_partner' ); ?>"><?php esc_html_e( 'Add a partner', 'taum' ); ?></a>
 
+	 <h2>👤 <?php esc_html_e( 'Add a staff headshot', 'taum' ); ?></h2>
+	 <ol>
+	  <li><?php esc_html_e( 'Rename the photo file after the person, in lower case with hyphens: barbara-healey.jpg', 'taum' ); ?></li>
+	  <li><?php esc_html_e( 'Go to Media → Add new and upload it.', 'taum' ); ?></li>
+	  <li><?php esc_html_e( 'That is all. The photo replaces their initials on the About page by itself.', 'taum' ); ?></li>
+	 </ol>
+	 <div class="tip"><?php esc_html_e( 'The photo is shown in a circle, so a head-and-shoulders picture works best, and a square one crops most kindly. Anyone without a photo keeps their initials, so you can add them one at a time.', 'taum' ); ?></div>
+	 <a class="go" href="<?php echo esc_url( $a . 'media-new.php' ); ?>"><?php esc_html_e( 'Upload a photo', 'taum' ); ?></a>
+
 	 <h2>🖼️ <?php esc_html_e( 'Add photos to the gallery', 'taum' ); ?></h2>
 	 <ol>
 	  <li><?php esc_html_e( 'Go to Pages → Gallery → Edit.', 'taum' ); ?></li>
