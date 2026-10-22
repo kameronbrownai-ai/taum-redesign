@@ -59,14 +59,18 @@ add_action( 'wp_head', function () {
 			// a search result, so it wants the logo, not a photograph.
 			'logo'          => taum_logo_url(),
 			'foundingDate'  => '1986',
-			'description'   => wp_strip_all_tags( taum_opt( 'hero_lede' ) ),
+			'description'   => html_entity_decode( wp_strip_all_tags( taum_opt( 'hero_lede' ) ), ENT_QUOTES, 'UTF-8' ),
 			'address'       => taum_schema_address(),
 			'telephone'     => '+1-' . preg_replace( '/(\d{3})(\d{3})(\d{4})/', '$1-$2-$3', taum_opt( 'phone_raw' ) ),
 			'email'         => taum_opt( 'email_office' ),
 			'areaServed'    => 'Rensselaer County, NY',
+			// Local search answers "are they open now" from this. Left out
+			// entirely rather than guessed if the sentence cannot be read.
+			'openingHours'  => taum_schema_opening_hours(),
 			'sameAs'        => array_filter( array( taum_opt( 'facebook' ), taum_opt( 'instagram' ) ) ),
 			'knowsAbout'    => array( 'free food Troy NY', 'food pantry', 'free furniture', 'community fridge', 'youth job training', 'MLK scholarship' ),
 		);
+		$graph[0] = array_filter( $graph[0], function ( $v ) { return null !== $v && array() !== $v; } );
 	}
 
 	if ( is_page( 'faq' ) ) {
@@ -77,8 +81,8 @@ add_action( 'wp_head', function () {
 			foreach ( $m as $pair ) {
 				$qs[] = array(
 					'@type'          => 'Question',
-					'name'           => trim( wp_strip_all_tags( $pair[1] ) ),
-					'acceptedAnswer' => array( '@type' => 'Answer', 'text' => trim( wp_strip_all_tags( $pair[2] ) ) ),
+					'name'           => trim( html_entity_decode( wp_strip_all_tags( $pair[1] ), ENT_QUOTES, 'UTF-8' ) ),
+					'acceptedAnswer' => array( '@type' => 'Answer', 'text' => trim( html_entity_decode( wp_strip_all_tags( $pair[2] ), ENT_QUOTES, 'UTF-8' ) ) ),
 				);
 			}
 			if ( $qs ) {
@@ -94,11 +98,30 @@ add_action( 'wp_head', function () {
 			if ( ! isset( $days[ $day ] ) ) {
 				continue;
 			}
+			// Abby, 20 October: a published time needs an end as well as a
+			// start. That applies to the machine-readable copy too, which is
+			// what a voice assistant reads out when someone asks when dinner
+			// is. The times come from the event's own meta, so they stay in
+			// step with the page rather than being typed again here.
+			$schedule = array(
+				'@type'            => 'Schedule',
+				'byDay'            => 'https://schema.org/' . $days[ $day ],
+				'repeatFrequency'  => 'P1W',
+				'scheduleTimezone' => 'America/New_York',
+			);
+			$range = taum_schema_time_range( get_post_meta( $ev->ID, 'taum_event_time', true ) );
+			if ( $range ) {
+				$schedule['startTime'] = $range[0];
+				$schedule['endTime']   = $range[1];
+			}
+
 			$graph[] = array(
 				'@type'               => 'Event',
-				'name'                => get_the_title( $ev ) . ' at TAUM',
-				'description'         => wp_strip_all_tags( $ev->post_content ),
-				'eventSchedule'       => array( '@type' => 'Schedule', 'byDay' => 'https://schema.org/' . $days[ $day ], 'repeatFrequency' => 'P1W' ),
+				// get_the_title() comes back HTML-escaped, so an ampersand in
+				// a title reached Google as the literal text "&#038;".
+				'name'                => html_entity_decode( get_the_title( $ev ), ENT_QUOTES, 'UTF-8' ) . ' at TAUM',
+				'description'         => html_entity_decode( wp_strip_all_tags( $ev->post_content ), ENT_QUOTES, 'UTF-8' ),
+				'eventSchedule'       => $schedule,
 				'eventAttendanceMode' => 'https://schema.org/OfflineEventAttendanceMode',
 				'isAccessibleForFree' => true,
 				'location'            => array( '@type' => 'Place', 'name' => 'Troy Area United Ministries', 'address' => taum_schema_address() ),
@@ -111,6 +134,87 @@ add_action( 'wp_head', function () {
 		echo '<script type="application/ld+json">' . wp_json_encode( array( '@context' => 'https://schema.org', '@graph' => $graph ), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</script>' . "\n";
 	}
 }, 5 );
+
+/**
+ * "5:45 to 6:30 pm" -> array( '17:45', '18:30' ). Null when it cannot be read.
+ *
+ * These strings are written for people, by Abby, in the Customizer and in the
+ * event meta, so the parser has to be careful rather than clever: it returns
+ * null on anything it is not sure of, and the caller then leaves the property
+ * out. Wrong structured data is worse than none, because a search engine will
+ * publish it as a fact about when a hungry neighbor should turn up.
+ */
+function taum_schema_time_range( $text ) {
+	if ( ! preg_match_all( '/(\d{1,2})(?::(\d{2}))?\s*(am|pm)?/i', (string) $text, $m, PREG_SET_ORDER ) ) {
+		return null;
+	}
+	$times = array();
+	foreach ( $m as $t ) {
+		if ( '' === $t[0] || ! isset( $t[1] ) || '' === $t[1] ) {
+			continue;
+		}
+		$times[] = array(
+			'h'   => (int) $t[1],
+			'min' => isset( $t[2] ) && '' !== $t[2] ? (int) $t[2] : 0,
+			'ap'  => isset( $t[3] ) && '' !== $t[3] ? strtolower( $t[3] ) : '',
+		);
+	}
+	if ( 2 !== count( $times ) ) {
+		return null;
+	}
+
+	// One meridiem for the pair is normal English: "12 to 1 pm". Borrow it.
+	$ap = $times[0]['ap'] ? $times[0]['ap'] : $times[1]['ap'];
+	if ( ! $ap ) {
+		return null;
+	}
+
+	$out = array();
+	foreach ( $times as $t ) {
+		$h  = $t['h'];
+		$mk = $t['ap'] ? $t['ap'] : $ap;
+		if ( $h < 1 || $h > 12 || $t['min'] > 59 ) {
+			return null;
+		}
+		if ( 'pm' === $mk && 12 !== $h ) {
+			$h += 12;
+		}
+		if ( 'am' === $mk && 12 === $h ) {
+			$h = 0;
+		}
+		$out[] = sprintf( '%02d:%02d', $h, $t['min'] );
+	}
+	// An end before its start means the sentence was not what we assumed.
+	return $out[0] < $out[1] ? $out : null;
+}
+
+/**
+ * The office hours as schema.org wants them: "Mo,We,Th 10:00-16:00".
+ * Null when the sentence in TAUM Info is not one this can read.
+ */
+function taum_schema_opening_hours() {
+	$hours = taum_opt( 'hours' );
+	$map   = array(
+		'monday' => 'Mo', 'tuesday' => 'Tu', 'wednesday' => 'We', 'thursday' => 'Th',
+		'friday' => 'Fr', 'saturday' => 'Sa', 'sunday' => 'Su',
+	);
+	$days = array();
+	if ( preg_match_all( '/(monday|tuesday|wednesday|thursday|friday|saturday|sunday)/i', $hours, $m ) ) {
+		foreach ( $m[1] as $d ) {
+			$days[] = $map[ strtolower( $d ) ];
+		}
+	}
+	$days = array_values( array_unique( $days ) );
+	// "Monday to Friday" is a range, not two days, and this does not read ranges.
+	if ( ! $days || preg_match( '/\b(to|through|\-)\b/i', substr( $hours, 0, (int) strpos( strtolower( $hours ), ',' ) ?: 0 ) ) ) {
+		return null;
+	}
+	$range = taum_schema_time_range( substr( $hours, strrpos( $hours, ',' ) !== false ? strrpos( $hours, ',' ) : 0 ) );
+	if ( ! $range ) {
+		return null;
+	}
+	return implode( ',', $days ) . ' ' . $range[0] . '-' . $range[1];
+}
 
 function taum_schema_address() {
 	$parts = array_map( 'trim', explode( ',', taum_opt( 'address2' ) ) );

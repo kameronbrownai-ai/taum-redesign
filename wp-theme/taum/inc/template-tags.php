@@ -530,10 +530,33 @@ function taum_concierge_data() {
 		);
 	}
 
+	/* What is coming up. The concierge knew the programmes and the FAQ but
+	   nothing about events, so "when is the thanksgiving dinner" fell through
+	   to the Food page and "when is the holiday market" reached the MLK page
+	   on the word "holiday". These drop out of the list on their own the day
+	   after they happen, same as the flyers do. */
+	$events = array();
+	foreach ( taum_get_events( 'upcoming' ) as $ev ) {
+		$date = get_post_meta( $ev->ID, 'taum_event_date', true );
+		if ( ! $date ) {
+			continue; // "Date to be announced" answers nobody's "when is".
+		}
+		$events[] = array(
+			'title' => html_entity_decode( get_the_title( $ev ), ENT_QUOTES, 'UTF-8' ),
+			'when'  => date_i18n( 'l, F j, Y', strtotime( $date ) ),
+			'time'  => get_post_meta( $ev->ID, 'taum_event_time', true ),
+			'place' => get_post_meta( $ev->ID, 'taum_event_place', true ),
+			'text'  => trim( preg_replace( '/\s+/', ' ', wp_strip_all_tags( $ev->post_content ) ) ),
+			'url'   => get_post_meta( $ev->ID, 'taum_event_url', true ),
+			'label' => get_post_meta( $ev->ID, 'taum_event_url_label', true ),
+		);
+	}
+
 	return array(
-		'pages' => $pages,
-		'faq'   => $faq,
-		'index' => taum_concierge_index( $raw ),
+		'pages'  => $pages,
+		'faq'    => $faq,
+		'events' => $events,
+		'index'  => taum_concierge_index( $raw ),
 	);
 }
 

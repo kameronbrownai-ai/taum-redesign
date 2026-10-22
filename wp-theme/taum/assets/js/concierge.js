@@ -21,7 +21,10 @@
          the description and wrong for the times: "when is the meal" was coming
          back without one. `append` keeps the facts, and they come from TAUM
          Info, so an edited meal time still only has to be typed once. */
-      append: "Community meals are <strong>" + MONDAY + "</strong> and <strong>" + THURS + "</strong> at 392 Second Street, and groceries go out with the Thursday meal. The <strong>Free Food Fridge outside our building is open 24 hours a day</strong>. You don't need an ID or a referral.",
+      /* The address goes first. The Thursday time ends in a clause now ("or
+         until the food is gone"), and trailing "at 392 Second Street" onto
+         that read as though the food ran out at the address. */
+      append: "Meals are served at 392 Second Street: <strong>" + MONDAY + "</strong>, and <strong>" + THURS + "</strong>. Groceries go out with the Thursday meal, and the <strong>Free Food Fridge outside our building is open 24 hours a day</strong>. You don't need an ID or a referral.",
       keys: ['food','eat','eating','hungry','hunger','meal','meals','lunch','dinner','breakfast','pantry','grocery','groceries','fridge','refrigerator','feed','starving','free food'],
       answer: "Free food, no questions asked. Community meals are <strong>" + MONDAY + "</strong> and <strong>" + THURS + "</strong> at 392 Second Street. Groceries go out with the Thursday meal. The <strong>Free Food Fridge outside our building is open 24 hours a day</strong>, and we try to keep prepared food in it on other days. You don't need an ID or a referral. If we do not have what you need, Community Compass lists every pantry and meal in Troy.",
       links: [['See the food page','/food/'],['Other services in Troy','/community-compass/'],['Call ' + PHONE, TEL]]
@@ -186,7 +189,6 @@
               links: [[p.cta || ('About ' + p.label), p.url]] });
   });
 
-  /* The FAQ, as a fallback layer. */
   var STOP = (' the a an and or of to for is are was were be been do does did done have has had get gets got give gives' +
     ' i you we us my your our me it its this that these those if not no any some all one two' +
     ' can could will would shall should may might must' +
@@ -194,6 +196,55 @@
     ' with without from into onto about around over under on in at by as than then there their' +
     ' much many more most other another same such take takes make makes need needs want wants' +
     ' taum please thanks thank').split(' ');
+
+  /* What is coming up, ahead of the FAQ and ahead of the index, because
+     "when is the thanksgiving dinner" used to land on the Food page and
+     "when is the holiday market" used to land on MLK Programs, matched on the
+     word "holiday". An event drops off this list the day after it happens,
+     so nothing here can go stale on the page. */
+  /* An event may only be found by words that belong to it. Every single word
+     already claimed by a hand-written or generated entry is off limits, so
+     the Thanksgiving Feast cannot answer "when is the community meal" on the
+     word "community", and the CROP Hunger Walk cannot answer a hungry person
+     on the word "hunger". What is left is the distinctive part of a title:
+     thanksgiving, osgood, holiday, market, flames. */
+  var CLAIMED = {};
+  KB.forEach(function (e) {
+    (e.keys || []).forEach(function (k) {
+      if (k.indexOf(' ') === -1) { CLAIMED[stem(k)] = true; }
+    });
+  });
+
+  var eventEntries = [];
+  (KBDATA.events || []).forEach(function (ev, i) {
+    var keys = ev.title.toLowerCase().split(/[^a-z0-9]+/).filter(function (w) {
+      return w.length > 3 && STOP.indexOf(w) === -1 && !CLAIMED[stem(w)];
+    });
+    if (!keys.length) {
+      return;
+    }
+    /* The whole title as one key too. Multi-word keys score above single
+       words, so "holiday market" beats a stray "holiday" somewhere else. */
+    keys.push(ev.title.toLowerCase());
+
+    var when = '<strong>' + ev.when + '</strong>';
+    if (ev.time) { when += ', ' + ev.time; }
+    if (ev.place) { when += ', at ' + ev.place; }
+    var answer = ev.title + ' is on ' + when + '. ' + (ev.text || '');
+
+    var links = [['See all events', '/news/#events']];
+    if (ev.url) { links.unshift([ev.label || 'Sign up', ev.url]); }
+
+    eventEntries.push({ id: 'event-' + i, keys: keys, answer: answer, links: links });
+  });
+
+  /* In front, so a tie goes to the event. "When is the thanksgiving dinner"
+     scores the same on "thanksgiving" here as on "dinner" over in Food, and
+     the person asking plainly means the Feast. Safe only because the keys
+     above are words nothing else claims. */
+  KB = eventEntries.concat(KB);
+
+  /* The FAQ, as a fallback layer. */
   var FAQ = (KBDATA.faq || []).map(function (pair, i) {
     var keys = pair.q.toLowerCase().split(/[^a-z0-9]+/).filter(function (w) {
       return w.length > 3 && STOP.indexOf(w) === -1;
