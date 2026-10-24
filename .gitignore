@@ -16,3 +16,9 @@ wp-theme/import/real-photos/
 
 # Client correspondence drafts, not part of the build
 email-to-abby.md
+
+# Invoices hold client pricing; the repo is public
+invoice-*
+
+# Cutover notes carry server addresses
+domain-cutover.md
