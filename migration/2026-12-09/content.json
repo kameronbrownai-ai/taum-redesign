@@ -1,0 +1,1191 @@
+{
+    "pages": [
+        {
+            "id": 383,
+            "slug": "community-compass",
+            "title": "Finding the right door.",
+            "status": "publish",
+            "url": "https://taum.org/community-compass/",
+            "excerpt": "Community Compass gathers lists of where to find food, veteran services, English classes, mental health and addiction support, and senior care across Troy and the Capital Region. We link to their lists here, rather than copy them, because our neighbors ask us these questions every week.",
+            "content": "<div class=\"prose\">\n<p>Community Compass is a community-led effort to help neighbors find reliable information about food, housing, health, legal, family and civic support across Troy and the Capital Region. It is not a service provider and it does not hand anything out. What it does is make the rest of the landscape easier to read, so you can find the right door the first time.</p>\n<p>The lists below are gathered and maintained by Community Compass. We link to them rather than copy them, so what you open is always their current version rather than a snapshot of ours, and a correction they make shows up here the moment they make it.</p>\n</div>\n\n<h2 style=\"margin-top:44px;\">Resource lists</h2>\n<div class=\"grid2\">\n   <div class=\"card\"><h3><a href=\"https://docs.google.com/document/d/1ek1yoJvgcLBe9xIe6OuZOkBKuTvyR6cIlDpL4kxz9k0/edit?usp=sharing\" rel=\"noopener\">Food pantries</a></h3><p style=\"color:var(--indigo-soft);font-size:.92rem;\">Opens the list Community Compass keeps, so you always see their latest version.</p></div>\n   <div class=\"card\"><h3><a href=\"https://docs.google.com/document/d/1yJQ-8_Xa3A3JFrh2KQ-FAq2rnP6BRZ-xgvKcMqfyx3Q/edit?usp=sharing\" rel=\"noopener\">Community meals</a></h3><p style=\"color:var(--indigo-soft);font-size:.92rem;\">Opens the list Community Compass keeps, so you always see their latest version.</p></div>\n   <div class=\"card\"><h3><a href=\"https://docs.google.com/document/d/1yg7zDhTUE9P0iLoVGq55_GlPxoniefoDLOIaT8vwToY/edit?usp=sharing\" rel=\"noopener\">Veteran services</a></h3><p style=\"color:var(--indigo-soft);font-size:.92rem;\">Opens the list Community Compass keeps, so you always see their latest version.</p></div>\n   <div class=\"card\"><h3><a href=\"https://docs.google.com/document/d/1ZatszR3eamZuuTOHYLkf_YMSaHWzQkcFXYW-socpL6c/edit?usp=sharing\" rel=\"noopener\">English classes</a></h3><p style=\"color:var(--indigo-soft);font-size:.92rem;\">Opens the list Community Compass keeps, so you always see their latest version.</p></div>\n   <div class=\"card\"><h3><a href=\"https://docs.google.com/document/d/1EpChK5ryVTp4R77L5T_b609LFhxP-xcmXqExdYmgRy0/edit?usp=sharing\" rel=\"noopener\">Mental health and addiction</a></h3><p style=\"color:var(--indigo-soft);font-size:.92rem;\">Opens the list Community Compass keeps, so you always see their latest version.</p></div>\n   <div class=\"card\"><h3><a href=\"https://docs.google.com/document/d/1GNU4wfCGqNouLAW6NnSe-nZBeDBYDi4nWoSCvln5CoM/edit?usp=sharing\" rel=\"noopener\">Senior care and activities</a></h3><p style=\"color:var(--indigo-soft);font-size:.92rem;\">Opens the list Community Compass keeps, so you always see their latest version.</p></div>\n</div>\n\n<div class=\"callout\" style=\"margin-top:38px;\">\n<h3>Found something out of date?</h3>\n<p>These lists only work if people correct them. Community Compass asks to hear about additions, errors and changes at <a href=\"mailto:communitycompassrc@gmail.com\">communitycompassrc@gmail.com</a>. If it is easier, tell us on [taum phone] and we will pass it along.</p>\n</div>\n\n<div class=\"prose\" style=\"margin-top:34px;\">\n<p><strong>Who runs it.</strong> Community Compass is a collaborative effort. The <a href=\"https://mountidatroy.org/communitycompass/\" rel=\"noopener\">Mount Ida Preservation Association</a> carries it as part of their community support work, and TAUM shares it here because our neighbors ask us these questions every week.</p>\n<p>For what TAUM itself provides, see <a href=\"/food/\">free food</a>, <a href=\"/furniture/\">free furniture</a>, and <a href=\"/programs/\">everything else we run</a>.</p>\n</div>",
+            "featured": false,
+            "kicker": "Community Compass",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 377,
+            "slug": "partners",
+            "title": "Nothing here happens alone.",
+            "status": "publish",
+            "url": "https://taum.org/partners/",
+            "excerpt": "The organizations we work alongside, the ones that share our building, and the funders and businesses whose support keeps the doors open.",
+            "content": "",
+            "featured": false,
+            "kicker": "Partners & supporters",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 3,
+            "slug": "privacy-policy",
+            "title": "Privacy Policy",
+            "status": "draft",
+            "url": "https://taum.org/?page_id=3",
+            "excerpt": "",
+            "content": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Who we are</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>Our website address is: https://taum.org.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Comments</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor&#8217;s IP address and browser user agent string to help spam detection.</p>\n<!-- /wp:paragraph -->\n<!-- wp:paragraph -->\n<p>An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Media</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Cookies</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.</p>\n<!-- /wp:paragraph -->\n<!-- wp:paragraph -->\n<p>If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.</p>\n<!-- /wp:paragraph -->\n<!-- wp:paragraph -->\n<p>When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select &quot;Remember Me&quot;, your login will persist for two weeks. If you log out of your account, the login cookies will be removed.</p>\n<!-- /wp:paragraph -->\n<!-- wp:paragraph -->\n<p>If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Embedded content from other websites</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.</p>\n<!-- /wp:paragraph -->\n<!-- wp:paragraph -->\n<p>These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Who we share your data with</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>If you request a password reset, your IP address will be included in the reset email.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How long we retain your data</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.</p>\n<!-- /wp:paragraph -->\n<!-- wp:paragraph -->\n<p>For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">What rights you have over your data</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.</p>\n<!-- /wp:paragraph -->\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">Where your data is sent</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong class=\"privacy-policy-tutorial\">Suggested text: </strong>Visitor comments may be checked through an automated spam detection service.</p>\n<!-- /wp:paragraph -->\n",
+            "featured": false,
+            "kicker": "",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 7,
+            "slug": "furniture",
+            "title": "A fresh start deserves a furnished home.",
+            "status": "publish",
+            "url": "https://taum.org/furniture/",
+            "excerpt": "Since 1986, TAUM's Furniture Program has given good, used furniture, free of charge, to neighbors starting over: families leaving shelters, women and children escaping domestic violence, people recovering from a fire, seniors and neighbors living on very little. A bed to sleep in and a table to eat at shouldn't be luxuries.",
+            "content": "<!-- wp:html -->\n<div class=\"grid2\">\n<div class=\"card\">\n<h3>Need furniture?</h3>\n<p>Most furniture requests come to us through a referral. If you are working with a caseworker at a local agency, shelter, or congregation, ask them to get in touch with us. If you are not working with anyone yet, call and we will help you figure out the next step. Furniture and delivery are always free.</p>\n<p style=\"margin-top: 12px;\"><strong>Call our main number:<br>[taum tel]</strong><br>No extension needed. You can also write to [taum email_office].</p>\n</div>\n<div class=\"card\">\n<h3>Have furniture to give?</h3>\n<p>We come to you. Give Tyara a call and we will schedule a pickup from your home.</p>\n<p style=\"margin-top: 12px;\"><strong>Call Tyara Burnett, Program Director:<br>[taum tel ext=\"204\"]</strong></p>\n<p style=\"margin-top: 12px;\">Or send photos of the furniture, with your name and the best way to reach you, to <strong><a href=\"sms:+18383043982\">(838) 304-3982</a></strong>. That line takes texts only, not calls.</p>\n</div>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<div class=\"callout\" style=\"margin-top: 34px;\">\n<h3>A referral comes first</h3>\n<p>Most furniture requests need a referral from a caseworker at an agency, shelter, or congregation we work with. If you do not have a caseworker, call us anyway. We will work with you to find the right door.</p>\n<p style=\"margin-top: 12px;\"><strong>Referring a client?</strong> If you work at an agency, shelter, or congregation, call our main number, [taum phone], and ask us to send you a referral form.</p>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<div class=\"yes-no\">\n<div class=\"card\" style=\"border-top: 6px solid var(--olive);\">\n<h3>✓ We accept</h3>\n<p>Clean, good-condition:</p>\n<ul style=\"padding-left: 20px; margin-top: 8px; color: var(--indigo-soft);\">\n<li>Beds (twin, full and queen)</li>\n<li>Bedframes with a small footprint</li>\n<li>Dressers</li>\n<li>Tables</li>\n<li>Chairs</li>\n<li>Living room furniture</li>\n</ul>\n<p>Remember, our furniture recipients are usually coming out of homelessness and domestic violence situations into small apartments, and big pieces of furniture often don't fit. Small footprint furniture, such as highboy dressers and loveseats, often work the best.</p>\n</div>\n<div class=\"card\" style=\"border-top: 6px solid var(--coral);\">\n<h3>✗ We can't accept</h3>\n<ul style=\"padding-left: 20px; margin-top: 8px; color: var(--indigo-soft);\">\n<li>Sleeper sofas</li>\n<li>China cabinets</li>\n<li>Heavily floral print upholstery</li>\n<li>Damaged furniture needing repair</li>\n</ul>\n<p style=\"margin-top: 12px;\">Not sure? Call us. We'd rather answer a question than turn away a donation.</p>\n</div>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<div class=\"callout warm\" style=\"margin-top: 34px;\">\n<h3>Keep the truck rolling</h3>\n[taum_flyer name=\"flyer-donate-furniture\"]\n<p>We respectfully request a monetary donation to accompany every furniture donation. Every pickup and delivery costs money: gas, insurance, and the strong backs of our small crew. A gift of any size keeps furniture moving to the families who need it.</p>\n<p><a class=\"btn small\" style=\"margin-top: 12px;\" href=\"/donate/\">Donate to the Furniture Program</a></p>\n</div>\n<!-- /wp:html -->",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/furniture-program-crew.jpg",
+            "kicker": "The Furniture Program",
+            "hero_style": "ph-peach",
+            "sticky": false
+        },
+        {
+            "id": 5,
+            "slug": "home",
+            "title": "Home",
+            "status": "publish",
+            "url": "https://taum.org/",
+            "excerpt": "",
+            "content": "",
+            "featured": "https://taum.org/wp-content/uploads/2026/09/taum-mural-hero.jpg",
+            "kicker": "",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 20,
+            "slug": "community-center",
+            "title": "The living room of the neighborhood.",
+            "status": "publish",
+            "url": "https://taum.org/community-center/",
+            "excerpt": "392 Second Street has a community room and a working kitchen, and both are available to the neighborhood. Fifty dollars an hour for businesses, a donation for nonprofits and community groups. Tell us what you are planning and we will tell you which one fits.",
+            "content": "<p class=\"hero-actions\"><a class=\"btn\" href=\"mailto:[taum email_director_raw]?subject=Using%20the%20TAUM%20building\">Ask about a room</a>\n    <a class=\"btn ghost\" href=\"/news/\">See what's on</a></p>\n\n<section>\n <div class=\"wrap\">\n  <h2>The rooms</h2>\n  <p style=\"max-width:58ch;color:var(--indigo-soft);margin-top:10px;\">Two kinds of space, both on one floor at 392 Second Street. Tell us roughly how many people and what you are planning, and we will tell you which one fits.</p>\n  <div class=\"grid2\">\n   <div class=\"card\">\n    <h3>The community room</h3>\n    <p>Our largest gathering space. Tables and chairs are included and we set them up the way you need: rows for a talk, circles for a discussion, long tables for a meal.</p>\n    <p style=\"margin-top:10px;color:var(--indigo-soft);\">Good for meetings, classes, workshops, celebrations, memorials.</p>\n   </div>\n   <div class=\"card\">\n    <h3>The kitchen</h3>\n    <p>The working kitchen Monday dinner and Thursday lunch come out of. Available to groups cooking for the neighborhood, on its own or alongside the community room.</p>\n    <p style=\"margin-top:10px;color:var(--indigo-soft);\">Good for community meals, cooking classes, food prep for an event.</p>\n   </div>\n  </div>\n </div>\n</section>\n\n<section class=\"section-tint\">\n <div class=\"wrap\">\n  <h2>What it costs</h2>\n  <div class=\"grid2\" style=\"margin-top:26px;\">\n   <div class=\"card\">\n    <h3>Businesses and private hire</h3>\n    <p style=\"font-family:var(--serif);font-size:1.9rem;font-weight:700;color:var(--coral-dark);margin:6px 0 8px;\">$50 an hour</p>\n    <p>For commercial use and private events.</p>\n   </div>\n   <div class=\"card\">\n    <h3>Nonprofits and community groups</h3>\n    <p style=\"font-family:var(--serif);font-size:1.9rem;font-weight:700;color:var(--teal-deep);margin:6px 0 8px;\">A donation</p>\n    <p>We ask for a donation rather than a rate. Give what the work can carry. If money is tight, say so, and we will work it out.</p>\n   </div>\n  </div>\n  <div class=\"callout\" style=\"margin-top:28px;\">\n   <h3>Who can use the space</h3>\n   <p>Faith groups and secular groups. Block associations and book clubs. Twelve-step meetings, tenant meetings, craft nights, funerals, baby showers, budget hearings. We were founded by congregations, but you do not have to believe anything in particular to walk through the door and use this place.</p>\n   <p style=\"margin-top:12px;\">What we do ask is that the work lines up with ours: that it treats people in this neighborhood with dignity and does not set one group of neighbors against another. Our full use policy is being finalized and we will send you a copy when you book. If you are not sure whether your group fits, call and ask. The answer is usually yes.</p>\n  </div>\n </div>\n</section>\n\n<section>\n <div class=\"wrap\">\n  <div class=\"media-row\">\n   <div>\n    <h2>How to book it</h2>\n    <ol class=\"steps\">\n     <li><strong>Call or write</strong> and tell us what you are planning, roughly how many people, and the dates you have in mind.</li>\n     <li><strong>We will check the calendar</strong> and tell you which room fits and what is free.</li>\n     <li><strong>We confirm in writing</strong>, with the cost or the donation and a copy of the use policy.</li>\n    </ol>\n   </div>\n   <div class=\"media-photo\"><img src=\"https://taum.org/wp-content/uploads/2026/10/free-food-fridge-blessing-1024x768.jpg\" alt=\"Neighbors and clergy gathered outside the Free Food Fridge on Second Street.\" loading=\"lazy\"></div>\n  </div>\n </div>\n</section>\n\n<section class=\"banner\">\n <div class=\"wrap\">\n  <div>\n   <h2>Need a room?</h2>\n   <p>Tell us what you're planning, roughly how many people, and when. Abby will walk you through what's available.</p>\n  </div>\n  <a class=\"btn\" href=\"mailto:[taum email_director_raw]?subject=Using%20the%20TAUM%20building\">Email Abby</a>\n </div>\n</section>\n\n<section>\n <div class=\"wrap\">\n  <div class=\"prose\">\n   <p><strong>Contact:</strong> Rev. Abby Norton-Levering, Executive Director · [taum email_director] · [taum phone] x202</p>\n   <p><strong>Office hours:</strong> [taum hours] · [taum address1], [taum address2]</p>\n   <p>Organizations that work out of this building are listed on our <a href=\"/partners/\">partners page</a>.</p>\n  </div>\n </div>\n</section>",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/community-room-teens.jpg",
+            "kicker": "Use the building",
+            "hero_style": "ph-peach",
+            "sticky": false
+        },
+        {
+            "id": 19,
+            "slug": "mlk",
+            "title": "Carrying Dr. King's work in Rensselaer County.",
+            "status": "publish",
+            "url": "https://taum.org/mlk/",
+            "excerpt": "Troy Area United Ministries has honored Dr. King's vision in this county since 1997, through the Ronald J. Dukes Memorial Scholarship and the work of the MLK Committee. The scholarship supports students ready to confront racism, poverty and injustice in their own neighborhoods.",
+            "content": "<div class=\"prose\">\n\nTroy Area United Ministries has carried Dr. King's work in Rensselaer County for decades: the scholarship below, and the observances, conversations and community work the MLK Committee organizes through the year.\n\nRegistration for MLK in 2027 is NOW OPEN. <a href=\"https://secure.lglforms.com/form_engine/s/hmLyE-6Y6QReTlMTQuZsqA\">Click here</a> to purchase breakfast tickets or sponsorship for the event.\n<h2>Coming up on MLK Day</h2>\n</div>\n<p style=\"max-width: 720px; color: var(--indigo-soft);\">Every year the MLK Committee marks the holiday with worship and a meal, open to the whole county. <strong>MLK Day 2027 falls on Monday, January 18.</strong> The worship celebration is the day before, on Sunday, January 17, and the breakfast is on the holiday itself.</p>\n\n<div class=\"grid2\">\n<div class=\"card\">\n<h3>MLK weekend worship celebration</h3>\n<strong>Sunday, January 17</strong>, the day before the holiday. A service of remembrance and recommitment, with guest speakers and music. All are welcome. All proceeds from the freewill offering will go to the Ronald J. Dukes Memorial MLK Scholarship Fund, and be used for scholarships in 2027.\n\nPreaching this year: Rev. Dr. Catherine Solomon, pastor, Duryee Memorial AME Zion Church in Schenectady.\n<p style=\"margin-top: 10px; color: var(--indigo-soft);\"><em>4 PM, Bethel Baptist Church, 2165 5th Ave, Troy NY. Call [taum phone] or watch <a href=\"/news/\">News and events</a>.</em></p>\n\n</div>\n<div class=\"card\">\n<h3>MLK Day breakfast</h3>\n<strong>Monday, January 18, 8:30 am at Franklin Terrace, Troy.</strong> Neighbors, congregations and community partners at one table on the holiday itself.\n<p style=\"margin-top: 10px;\">Speaking this year: <strong>Rashida Taylor</strong>, Executive Director of the New York State Council of Churches.</p>\n<p style=\"margin-top: 10px; color: var(--indigo-soft);\"><em>For tickets or to sponsor TAUM's MLK events <a href=\"https://secure.lglforms.com/form_engine/s/hmLyE-6Y6QReTlMTQuZsqA\">click here</a>. Call [taum phone] or watch <a href=\"/news/\">News and events</a>.</em></p>\n\n</div>\n</div>\n<div class=\"prose\" style=\"margin-top: 22px;\">\n\nThe committee also organizes observances, conversations and community work through the rest of the year. To take part, host something, or be told when the MLK Day details are set, write to Rev. Abby Norton-Levering at [taum email_director].\n\n</div>\n<h2 id=\"scholarship\" style=\"margin-top: 46px;\">The Ronald J. Dukes Memorial MLK Scholarship</h2>\n<p style=\"max-width: 720px; color: var(--indigo-soft);\">Established in 1997 to carry forward Dr. King's life and the nonviolent civil rights movement he taught. Renamed in 2015 for Ronald J. Dukes, who chaired the MLK Committee.</p>\n\n<div class=\"grid2\">\n<div class=\"card\">\n<h3>Who can apply</h3>\n<ul style=\"padding-left: 20px; color: var(--indigo-soft);\">\n \t<li>High school seniors or GED recipients entering college</li>\n \t<li>Rensselaer County residents, or members of a TAUM congregation</li>\n \t<li>(Immediate family of TAUM staff and board aren't eligible)</li>\n</ul>\n</div>\n<div class=\"card\">\n<h3>What we look for</h3>\nCommitment to Dr. King's goals · financial need · academic record · community service · personal goals · a finalist interview\n\n</div>\n</div>\n<h2 style=\"margin-top: 40px;\">How to apply</h2>\n<ol class=\"steps\">\n \t<li><strong>Download the application</strong>, <a href=\"https://taum.org/wp-content/uploads/2026/03/MLK-2026-Scholarship-Application-Form.pdf\">2026 MLK Scholarship Application (PDF)</a></li>\n \t<li><strong>Gather your materials</strong>, your essay, your most recent transcripts, and a recommendation from a school official or community leader. If you live outside Rensselaer County, add a reference letter from your school or congregation</li>\n \t<li><strong>Mail it postmarked by the deadline</strong> to: MLK Scholarship Committee, 392 Second St., Troy, NY 12180</li>\n</ol>\n<div class=\"callout\" style=\"margin-top: 26px;\">\n<h3>Applying for 2027</h3>\nThe form above is the 2026 application, and its deadline of May 4 has passed. The 2027 form and deadline are set in the new year. Write to [taum email_director] and we will send it to you as soon as it is ready.\n\n</div>\n<div class=\"media-row rev\" style=\"margin-top: 44px;\">\n<div class=\"media-photo\"><img src=\"https://taum.org/wp-content/uploads/2026/10/teen-tech-center-working-771x1024.jpg\" alt=\"Teenagers working together around a table at the Teen Tech Center.\" /></div>\n<div>\n<h2>For students who show up for their community</h2>\nThis scholarship isn't only about grades. It's for young people already doing the work, mentoring, organizing, serving, who carry Dr. King's vision into their own neighborhoods. We help with the next step.\n\n</div>\n</div>\n<h2 style=\"margin-top: 46px;\">Past recipients</h2>\n<p style=\"max-width: 720px; color: var(--indigo-soft);\">Every one of these students was already doing the work in their own neighborhood before we ever met them.</p>\n\n<div class=\"callout warm\" style=\"margin-top: 22px;\">\n<h3>2026</h3>\n<strong>Chance Davis</strong> · <strong>Karalina Hastings</strong> · <strong>Ethan McMahon</strong> · <strong>Desmond Pickens Harrison</strong> · <strong>Jahnia Venson</strong> · <strong>Emma Waugh</strong>\n\n</div>\n<div class=\"prose\" style=\"margin-top: 18px;\">\n\nThe scholarship has been awarded every year since 1997, and we are putting the earlier years back together from the committee's records. If you received this scholarship, or you know someone who did, we would be glad to hear from you: [taum email_director].\n\n</div>\n<div class=\"prose\">\n\n<strong>Questions?</strong> Abby Norton-Levering, [taum email_director]\n\n</div>\n<p style=\"margin-top: 16px;\"><a class=\"btn\" href=\"/donate/\">Give to the scholarship fund</a></p>",
+            "featured": "https://taum.org/wp-content/uploads/2026/09/graduates.jpg",
+            "kicker": "MLK Programs",
+            "hero_style": "ph-peach",
+            "sticky": false
+        },
+        {
+            "id": 18,
+            "slug": "chaplaincy",
+            "title": "Care for the whole student.",
+            "status": "publish",
+            "url": "https://taum.org/chaplaincy/",
+            "excerpt": "Darren Gundrum is the chaplain at Russell Sage College, and the Spirituality Center he oversees is open to every student and every tradition, including none at all. Office hours, a weekly discussion table, Mindfulness Mondays, meditation classes, and de-stress bags when finals come around. Care, never conversion.",
+            "content": "<!-- wp:html -->\n<div class=\"prose\">\n<p>TAUM has kept a chaplain on the Russell Sage College campus since the ministry began. Darren Gundrum is the only chaplain at Sage, and the Spirituality Center he oversees is open to every student, every member of staff, and every tradition, including none at all. Chaplaincy here is about care, never conversion.</p>\n<p>Students come from Catholic, Buddhist, Muslim, Protestant and secular backgrounds, and a good number arrive with no interest in religion whatsoever. That is welcome too. The work is pastoral counseling and theology, and it is also service projects, wellness support, meditation, yoga, and a safe room to sit in when the week has been long.</p>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<h2 style=\"margin-top: 46px;\">Every week</h2>\n<div class=\"grid2\">\n<div class=\"card\">\n<h3>Open Discussion Table</h3>\n<p><strong>Tuesdays at noon, Buchman.</strong> Come and say what is on your mind. No agenda, no sign-up. Different staff and faculty join the table each week.</p>\n<p>It is also when you can write a gratitude slip for the gratitude tree painted on the wall of the Spirituality Center.</p>\n</div>\n<div class=\"card\">\n<h3>Mindfulness Mondays</h3>\n<p><strong>At the Spirituality Center.</strong> A chance to start the week a little more centered and a little less wound up.</p>\n</div>\n<div class=\"card\">\n<h3>Office hours</h3>\n<p>Darren is on campus ten hours a week, with hours set around student schedules rather than against them. Students drop in, and so do staff who need someone to talk to.</p>\n</div>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<h2 style=\"margin-top: 46px;\">Through the year</h2>\n<div class=\"grid2\">\n<div class=\"card\">\n<h3>De-stress bags at finals</h3>\n<p>Handed out every finals week, and at other hard points in the semester, with tips and cards for getting through it.</p>\n</div>\n<div class=\"card\">\n<h3>Ashes to Go</h3>\n<p>Offered on Ash Wednesday, to anyone who wants them.</p>\n</div>\n<div class=\"card\">\n<h3>Random Acts of Kindness Day</h3>\n<p>Suggestion slips written for college life, plus kindness buttons and plushies.</p>\n</div>\n<div class=\"card\">\n<h3>Meditation classes</h3>\n<p>Offered whenever someone asks for them.</p>\n</div>\n<div class=\"card\">\n<h3>The Sage food pantry</h3>\n<p>We supply food to Gator Claws-it, the student-run pantry at Sage, and students come to TAUM to help put it together.</p>\n</div>\n<div class=\"card\">\n<h3>Campus partnerships</h3>\n<p>Darren works alongside Sage's wellness and academic teams, joins the weekly Campus Coffee Hour, and builds programs with faculty across departments.</p>\n</div>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<div class=\"callout\" style=\"margin-top: 46px;\">\n<h3>There is no playbook any more</h3>\n<p>Very few students arrive at Sage looking for an established campus ministry to join. So Darren builds relationships one at a time, finds out what each student actually needs, and walks alongside them. Students who are curious about difference, and students who are wary of faith entirely, both get the same welcome. Between 150 and 200 students, faculty and congregation members took part last year.</p>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<div class=\"callout warm\" style=\"margin-top: 34px;\">\n<h3>How congregations can help</h3>\n<p>Campus Ministry is the one program TAUM runs that cannot receive public funding. It exists because denominations, congregations and individuals choose to pay for it. There are four straightforward ways to help:</p>\n<ul style=\"padding-left: 20px; margin-top: 10px; color: var(--indigo-soft);\">\n<li>Put together care packages for students</li>\n<li>Donate food to the Sage pantry</li>\n<li>Run a toiletries drive, because food is not the only thing students run short of</li>\n<li>Help assemble the de-stress bags near the end of a semester</li>\n</ul>\n<p style=\"margin-top: 14px;\"><a class=\"btn small\" href=\"/donate/\">Support Campus Ministry</a> <a class=\"btn ghost small\" href=\"/contact/\">Get in touch</a></p>\n</div>\n<!-- /wp:html -->\n\n<!-- wp:html -->\n<div class=\"callout\" style=\"max-width: 560px; margin-top: 34px;\">\n<h3>Talk with the chaplain</h3>\n<p><strong>Darren Gundrum</strong>, Chaplain and Spiritual Advisor<br>518-244-4522 · <a href=\"mailto:gundrd@sage.edu\">gundrd@sage.edu</a></p>\n<p style=\"margin-top: 10px;\">Darren also speaks to congregations and groups about the ministry, in person or over Zoom. Ask him directly.</p>\n</div>\n<!-- /wp:html -->",
+            "featured": "https://taum.org/wp-content/uploads/2026/09/campus-reflection.jpg",
+            "kicker": "Campus chaplaincy · Russell Sage College",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 17,
+            "slug": "damien-center",
+            "title": "Nobody should face a hard diagnosis alone.",
+            "status": "publish",
+            "url": "https://taum.org/damien-center/",
+            "excerpt": "The Troy Damien Center is a hospitality center for neighbors living with serious illness. What started in the 1980s as a refuge for people affected by HIV/AIDS, at a time when few doors were open to them, is today a warm community for anyone navigating serious illness: a place for meals, friendship, peer support, and help finding the services you need.",
+            "content": "<h2>What you'll find here</h2>\n  <div class=\"grid2\">\n   <div class=\"card\"><h3>🍽️ A seat at the table</h3><p>A fresh meal and good company, [taum meal_monday] and [taum meal_thursday], open to anyone experiencing food insecurity.</p></div>\n   <div class=\"card\"><h3>🎲 Joy is part of health</h3><p>Social events, games, and recreation with people who get it.</p></div>\n   <div class=\"card\"><h3>💬 Peer support</h3><p>Support from people who've been where you are, no lectures, no judgment.</p></div>\n   <div class=\"card\"><h3>🧭 Help navigating</h3><p>Connections to medical, housing, and benefit services when the system feels impossible.</p></div>\n  </div>\n\n  <div class=\"callout\" style=\"margin-top:34px;\">\n   <h3>Our history matters to us</h3>\n   <p>The Damien Center's roots in the HIV/AIDS crisis taught us everything about welcome without judgment. That welcome now extends to every neighbor facing illness.</p>\n  </div>\n\n  <div class=\"prose\">\n   <p><strong>Contact:</strong> Barbara Healey, Damien Center Coordinator, <a href=\"mailto:bhealey@taum.org\">bhealey@taum.org</a>. She has no direct extension, so email reaches her fastest, or call [taum phone] and leave her a message.</p>\n  </div>\n  <p style=\"margin-top:20px;\">\n   <a class=\"btn\" href=\"/food/\">Join us for lunch</a>\n   <a class=\"btn ghost\" style=\"margin-left:10px;\" href=\"/donate/\">Support the Damien Center</a>\n  </p>\n",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/neighbors-sharing-a-meal.jpg",
+            "kicker": "The Damien Center",
+            "hero_style": "ph-aqua-pale",
+            "sticky": false
+        },
+        {
+            "id": 16,
+            "slug": "tech-for-teens",
+            "title": "Real skills. Real paychecks. Real laptops.",
+            "status": "publish",
+            "url": "https://taum.org/tech-for-teens/",
+            "excerpt": "Tech for Teens is an intensive summer program for Rensselaer County youth. Teens earn a paycheck through the Rensselaer County Summer Youth Employment Program while building skills that last: Microsoft Office, Excel, PowerPoint, resume writing, web design, and coding. Every student who completes the summer takes home a refurbished laptop of their own.",
+            "content": "<h2>How it works</h2>\n  <div class=\"facts\">\n   <div class=\"fact\"><div class=\"k\">When</div><div class=\"v\">Five weeks each summer, July to August, weekdays 9 am to 3 pm</div></div>\n   <div class=\"fact\"><div class=\"k\">Where</div><div class=\"v\">TAUM, 392 Second Street, Troy</div></div>\n   <div class=\"fact\"><div class=\"k\">Who</div><div class=\"v\">Rensselaer County teens, ages 14 to 18</div></div>\n   <div class=\"fact\"><div class=\"k\">Cost</div><div class=\"v\">Free, and you get paid through the county's Summer Youth Employment Program</div></div>\n   <div class=\"fact\"><div class=\"k\">Bonus</div><div class=\"v\">Keep the refurbished laptop you train on</div></div>\n  </div>\n\n  <div class=\"prose\">\n   <p><strong>Applications open each spring.</strong> They go through the <a href=\"[taum url_syep_raw]\">Rensselaer County Summer Youth Employment Program</a>, not through us, so watch their page when the time comes. Call [taum phone] x202 if you are not sure where to start.</p>\n   <p>Want to share your skills with the next generation? <a href=\"/get-involved/\">Mentor with Tech for Teens.</a></p>\n  </div>",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/teen-tech-center-presenting.jpg",
+            "kicker": "Tech for Teens",
+            "hero_style": "ph-olive",
+            "sticky": false
+        },
+        {
+            "id": 15,
+            "slug": "donate",
+            "title": "Every gift stays in the neighborhood.",
+            "status": "publish",
+            "url": "https://taum.org/donate/",
+            "excerpt": "When you give to TAUM, you're not funding overhead in some faraway office. You're stocking a fridge on Second Street, fueling a furniture truck, paying a teen's summer stipend, and setting a lunch table for a neighbor. Thank you.",
+            "content": "<p class=\"hero-actions\"><a class=\"btn\" href=\"[taum url_donate_raw]\">Give online now</a></p>\n\n\n<section>\n <div class=\"wrap\">\n  <h2>What your gift does</h2>\n  <div class=\"impact-cards\">\n   <div class=\"impact-card\"><div class=\"amt\">$25</div><p>stocks the Free Food Fridge for a day</p></div>\n   <div class=\"impact-card\"><div class=\"amt\">$60</div><p>delivers a bed to a child who's been sleeping on the floor</p></div>\n   <div class=\"impact-card\"><div class=\"amt\">$150</div><p>puts a hot community meal on the table for a room full of neighbors</p></div>\n   <div class=\"impact-card\"><div class=\"amt\">$500</div><p>sends a teen through Tech for Teens, laptop included</p></div>\n  </div>\n\n  <div class=\"grid2\" style=\"margin-top:38px;\">\n   <div class=\"card\">\n    <h3>Give money</h3>\n    <ul style=\"padding-left:20px;color:var(--indigo-soft);\">\n     <li><strong>Online:</strong> one-time or monthly, by card or PayPal</li>\n     <li><strong>By mail:</strong> checks payable to Troy Area United Ministries, 392 2nd Street, Troy, NY 12180</li>\n    </ul>\n   </div>\n   <div class=\"card\">\n    <h3>Give things</h3>\n    <ul style=\"padding-left:20px;color:var(--indigo-soft);\">\n     <li><strong>Furniture:</strong> beds, dressers, tables, chairs, living room pieces, <a href=\"/furniture/\">we pick up</a></li>\n     <li><strong>Food:</strong> unexpired, labeled food for the pantry and Free Food Fridge, anytime</li>\n    </ul>\n    [taum_flyer name=\"flyer-taum-wishlist\"]\n   </div>\n   <div class=\"card\">\n    <h3>Give for the long haul</h3>\n    <p>Remember TAUM in your will, or give to our Legacy Fund, established on our 30th anniversary. For stock gifts, planned giving, or foundation grants, talk with our Executive Director: [taum email_director], [taum phone] x202.</p>\n   </div>\n   <div class=\"card\">\n    <h3>Give your time</h3>\n    <p>Some of our most valuable gifts arrive wearing work gloves. <a href=\"/get-involved/\">Volunteer with us.</a></p>\n   </div>\n  </div>\n\n  <div class=\"media-row\" style=\"margin-top:44px;\">\n   <div>\n    <h2>Where it lands</h2>\n    <p>Your gift doesn't disappear into overhead. It becomes a box of groceries handed to a neighbor, a bed carried up three flights, a teen's first paycheck, help that stays right here in Troy.</p>\n   </div>\n   <div class=\"media-photo\"><img src=\"https://taum.org/wp-content/uploads/2026/10/carrying-a-food-box-771x1024.jpg\" alt=\"A volunteer in a red coat carrying a large box of food.\" loading=\"lazy\"></div>\n  </div>\n\n  <p style=\"margin-top:36px;color:var(--indigo-soft);\"><strong>TAUM is a 501(c)(3) nonprofit; gifts are tax-deductible.</strong> We'll send a receipt for every donation.</p>\n",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/packing-grocery-bags.jpg",
+            "kicker": "Donate",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 14,
+            "slug": "contact",
+            "title": "Come say hello.",
+            "status": "publish",
+            "url": "https://taum.org/contact/",
+            "excerpt": "<strong>392 2nd Street, Troy, NY 12180</strong> · Office hours [taum hours] · [taum phone] · [taum email_office]",
+            "content": "<h2>Who to call</h2>\n  <table class=\"contacts\">\n   <tr><th>About</th><th>Person</th><th>Reach them</th></tr>\n   <tr><td>General questions</td><td>Lynn Malatesta, Office Administrator</td><td>[taum phone] · [taum email_office]</td></tr>\n   <tr><td>Furniture, if you need some</td><td>The front desk</td><td>[taum phone], no extension</td></tr>\n   <tr><td>Furniture, if you have some to give</td><td>Tyara Burnett, Program Director</td><td>x204</td></tr>\n   <tr><td>Meals &amp; the Damien Center</td><td>Barbara Healey, Coordinator</td><td><a href=\"mailto:bhealey@taum.org\">bhealey@taum.org</a></td></tr>\n   <tr><td>Tech for Teens, scholarships, donations, building use</td><td>Rev. Abby Norton-Levering, Executive Director</td><td>x202 · [taum email_director]</td></tr>\n   <tr><td>Sage campus chaplaincy</td><td>Darren Gundrum, Chaplain</td><td>518-244-4522 · gundrd@sage.edu</td></tr>\n  </table>\n\n  <h2 style=\"margin-top:44px;\">Find us</h2>\n  <div class=\"find-us\">\n   <div>\n    <p><strong>392 Second Street, Troy, NY 12180.</strong> We are in the Osgood neighborhood, a few minutes from downtown Troy. Look for the bird mural, you cannot miss it.</p>\n    <p style=\"margin-top:8px;color:var(--indigo-soft);\"><strong>Office hours:</strong> [taum hours]</p>\n   </div>\n   <a class=\"btn\" href=\"https://www.google.com/maps/dir/?api=1&amp;destination=392%202nd%20Street%2C%20Troy%2C%20NY%2012180\" rel=\"noopener\">Get directions</a>\n  </div>\n  <?php // Not maps.google.com/...&output=embed: that 301s with X-Frame-Options SAMEORIGIN and the browser blocks the frame on the redirect. ?>\n  <div class=\"map-embed\">\n   <iframe title=\"Map showing TAUM at 392 2nd Street, Troy, NY 12180\" src=\"https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m2!2m1!1s392%202nd%20Street%2C%20Troy%2C%20NY%2012180\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\" allowfullscreen></iframe>\n  </div>\n\n  <h2 style=\"margin-top:44px;\">Send us a message</h2>\n  <div class=\"grid2\">\n   <div class=\"card\">\n    <h3>✉️ Email the office</h3>\n    <p>Lynn reads these and passes them to the right person. Tell us what you need and the best way to reach you back.</p>\n    <p style=\"margin-top:14px;\"><a class=\"btn\" href=\"mailto:[taum email_office_raw]?subject=Message%20from%20the%20TAUM%20website\">Write to us</a></p>\n    <p style=\"margin-top:12px;font-size:.92rem;color:var(--indigo-soft);\">Or copy the address: <strong>[taum email_office_raw]</strong></p>\n   </div>\n   <div class=\"card\">\n    <h3>📞 Call us</h3>\n    <p>Sometimes a conversation is faster, especially if you need something today.</p>\n    <p style=\"margin-top:14px;\">[taum tel label=\"Call (518) 274-5920\"]</p>\n    <p style=\"margin-top:12px;font-size:.92rem;color:var(--indigo-soft);\">Office hours: [taum hours]</p>\n   </div>\n  </div>\n\n  <div class=\"callout warm\" style=\"margin-top:30px;\">\n   <h3>Want to use the building?</h3>\n   <p>The community room and the kitchen are available to the neighborhood. Fifty dollars an hour for businesses and private hire, a donation for nonprofits and community groups.</p>\n   <p style=\"margin-top:14px;\"><a class=\"btn small\" href=\"mailto:[taum email_director_raw]?subject=Using%20the%20TAUM%20building\">Ask Abby about the space</a></p>\n   <p style=\"margin-top:10px;font-size:.92rem;color:var(--indigo-soft);\">Or read more about <a href=\"/community-center/\">the rooms and what they cost</a>.</p>\n  </div>\n\n  <div class=\"callout\" style=\"margin-top:30px;\">\n   <h3>Need a specific program?</h3>\n   <p>The table above lists who runs each one and how to reach them directly. Going straight to the right person is usually quicker than the front desk.</p>\n  </div>\n",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/taum-mural-second-street.jpg",
+            "kicker": "Contact",
+            "hero_style": "ph-aqua-pale",
+            "sticky": false
+        },
+        {
+            "id": 6,
+            "slug": "food",
+            "title": "Free food, no questions asked.",
+            "status": "publish",
+            "url": "https://taum.org/food/",
+            "excerpt": "Nobody in Troy should go hungry. Whether you need a fresh meal, groceries to cook at home, or something tonight when everything else is closed, come by. You don't need a referral, an ID, or a reason.",
+            "content": "<div class=\"grid2\">\n   <div class=\"card\">\n    <h3>🍲 Community meals</h3>\n    <p>Two fresh meals every week, cooked in our kitchen and open to everyone:</p>\n    <ul style=\"padding-left:20px;margin-top:10px;color:var(--indigo-soft);\">\n     <li><strong>[taum meal_monday]</strong></li>\n     <li><strong>[taum meal_thursday]</strong></li>\n    </ul>\n    <p style=\"margin-top:10px;\">We also host special meals through the year. Watch <a href=\"/news/\">News and events</a> for those.</p>\n   </div>\n   <div class=\"card\">\n    <h3>🛒 Groceries</h3>\n    <p>Groceries are distributed <strong>[taum meal_thursday]</strong>, alongside the Thursday meal. Come by and take what your household needs. No ID and no referral.</p>\n   </div>\n   <div class=\"card\">\n    <h3>🥬 The Free Food Fridge</h3>\n    <p>Outside our building at 392 Second Street, the Free Food Fridge is open <strong>24 hours a day, every day</strong>. You're invited to take what you need and share what you have. The whole community takes responsibility for filling the fridge. Ready-to-eat foods, grab-and-go lunches, groceries, local produce from neighborhood gardens, it's all welcome!</p>\n   </div>\n  </div>\n\n  <div class=\"callout\" style=\"margin-top:34px;\">\n   <h3>If you need more than we have</h3>\n   <p>Community Compass keeps lists of every food pantry and community meal in Troy and Lansingburgh, not just ours. <a href=\"/community-compass/\">See the lists</a>.</p>\n  </div>\n\n  <div class=\"callout\" style=\"margin-top:34px;\">\n   <h3>When to come</h3>\n   <p><strong>[taum meal_monday_short]</strong> for a hot meal. <strong>[taum meal_thursday_short]</strong> for a fresh meal and groceries. <strong>Any other time</strong> for the Free Food Fridge, which never closes.</p>\n  </div>\n\n  <div class=\"media-row\" style=\"margin-top:40px;\">\n   <div>\n    <h2>A place at the table</h2>\n    <p>Food is about more than calories, it's company. Our dining room fills with neighbors from every walk of life, and there's always a seat for one more.</p>\n   </div>\n   <div class=\"media-photo\"><img src=\"https://taum.org/wp-content/uploads/2026/10/community-meal-tables-1024x695.jpg\" alt=\"Neighbors of all ages eating together at long tables in the TAUM community room.\" loading=\"lazy\"></div>\n  </div>\n\n  <div class=\"media-row rev\" style=\"margin-top:44px;\">\n   <div class=\"media-photo\"><img src=\"https://taum.org/wp-content/uploads/2026/10/garden-beds-in-season-771x1024.jpg\" alt=\"The TAUM community garden in full growth, raised beds thick with vegetables.\" loading=\"lazy\"></div>\n   <div>\n    <h2>Our garden</h2>\n    <p>We grow food right here. In season, vegetables from the TAUM garden go straight into the meals we serve and into the Free Food Fridge. Thanks to partners at Mohawk Global and Capital Roots, and gifts from the First Reformed Church of Schenectady and the Common Roots Foundation, we are expanding the garden in 2026.</p>\n    <p style=\"margin-top:12px;\"><a class=\"btn small\" href=\"/get-involved/\">Help in the garden</a></p>\n   </div>\n  </div>\n\n  <div class=\"callout warm\" style=\"margin-top:40px;\">\n   <h3>Want to help keep the fridge full?</h3>\n   [taum_flyer name=\"flyer-fill-the-free-food-fridge\"]\n   <p>Drop off unexpired, labeled food anytime, or take a slot on the sign-up and fill the fridge yourself.</p>\n   <a class=\"btn small\" style=\"margin-top:12px;\" href=\"https://www.signupgenius.com/go/10C0B4DAFAA2EA0FECE9-64549506-grab#/\" rel=\"noopener\">Sign up to fill the fridge</a>\n  </div>\n\n  <div class=\"prose\">\n   <p><strong>Questions?</strong> Barbara Healey, Damien Center Coordinator, <a href=\"mailto:bhealey@taum.org\">bhealey@taum.org</a>. She has no direct extension, so email reaches her fastest, or call [taum phone] and leave her a message.</p>\n  </div>\n  <p style=\"margin-top:20px;\"><a class=\"btn ghost\" href=\"/get-involved/\">Volunteer in the kitchen</a></p>\n",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/free-food-fridge-signs.jpg",
+            "kicker": "Food",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 12,
+            "slug": "gallery",
+            "title": "This is what a neighborhood looks like.",
+            "status": "publish",
+            "url": "https://taum.org/gallery/",
+            "excerpt": "Meals shared, furniture delivered, teens learning, gardens growing, neighbors showing up for one another. A glimpse of everyday life at TAUM.",
+            "content": "<!-- wp:gallery {\"columns\":3,\"linkTo\":\"none\"} --><figure class=\"wp-block-gallery has-nested-images columns-3\"><!-- wp:image {\"id\":260,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/taum-mural-second-street-1024x771.jpg\" alt=\"The bird mural on the TAUM building, birds carrying branches across a bright blue wall.\" class=\"wp-image-260\"/><figcaption class=\"wp-element-caption\">Our home and mural on Second Street</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":275,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/free-food-fridge-signs-771x1024.jpg\" alt=\"The Free Food Fridge outside TAUM, marked Free Food and Comida Gratis and decorated with painted handprints.\" class=\"wp-image-275\"/><figcaption class=\"wp-element-caption\">The Free Food Fridge, open every hour</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":263,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/community-meal-tables-1024x695.jpg\" alt=\"Neighbors of all ages eating together at long tables in the TAUM community room.\" class=\"wp-image-263\"/><figcaption class=\"wp-element-caption\">Everyone&#039;s welcome at the table</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":274,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/crop-walk-group-1024x771.jpg\" alt=\"A large group of walkers with handmade signs gathered for the CROP Hunger Walk.\" class=\"wp-image-274\"/><figcaption class=\"wp-element-caption\">The CROP Hunger Walk</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":285,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/furniture-program-crew-1024x771.jpg\" alt=\"The volunteer crew lined up in front of the TAUM Furniture Program truck.\" class=\"wp-image-285\"/><figcaption class=\"wp-element-caption\">The furniture crew</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":278,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/garden-beds-in-season-771x1024.jpg\" alt=\"The TAUM community garden in full growth, raised beds thick with vegetables.\" class=\"wp-image-278\"/><figcaption class=\"wp-element-caption\">The garden in full season</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":257,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/free-food-fridge-in-use-768x1024.jpg\" alt=\"A neighbor stocking the Free Food Fridge outside TAUM while a child looks into the lower shelf.\" class=\"wp-image-257\"/><figcaption class=\"wp-element-caption\">Take what you need</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":268,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/volunteer-crew-with-shovels.jpg\" alt=\"Five volunteers with shovels and a wheelbarrow, smiling at the camera on a work day.\" class=\"wp-image-268\"/><figcaption class=\"wp-element-caption\">Strong backs, big hearts</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":272,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/grocery-distribution-tables-771x1024.jpg\" alt=\"Tables laid out with crates of milk, bread and produce ready for the grocery distribution.\" class=\"wp-image-272\"/><figcaption class=\"wp-element-caption\">Thursday groceries, ready to go</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":289,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/harvesting-eggplant-771x1024.jpg\" alt=\"A gardener reaching into the leaves to pick a ripe purple eggplant.\" class=\"wp-image-289\"/><figcaption class=\"wp-element-caption\">Picked this morning</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":279,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/teen-tech-center-working-771x1024.jpg\" alt=\"Teenagers working together around a table at the Teen Tech Center.\" class=\"wp-image-279\"/><figcaption class=\"wp-element-caption\">Teen Tech Center in action</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":269,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/garden-build-group-1024x771.jpg\" alt=\"The volunteer crew gathered in the finished community garden beside the brick wall.\" class=\"wp-image-269\"/><figcaption class=\"wp-element-caption\">The day we built the garden</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":265,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/kitchen-volunteer-1024x771.jpg\" alt=\"A volunteer in an apron working in the TAUM kitchen.\" class=\"wp-image-265\"/><figcaption class=\"wp-element-caption\">Where Monday dinner comes from</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":264,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/grocery-bags-decorated-1024x771.jpg\" alt=\"Rows of paper grocery bags decorated with hand-drawn hearts, ready to go out.\" class=\"wp-image-264\"/><figcaption class=\"wp-element-caption\">Bags packed by hand</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":280,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/veggie-mobile-visit-1024x652.jpg\" alt=\"The Veggie Mobile truck parked on Second Street beside the TAUM mural.\" class=\"wp-image-280\"/><figcaption class=\"wp-element-caption\">The Veggie Mobile comes to Second Street</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":284,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/cabbage-from-the-garden-768x1024.jpg\" alt=\"A gardener holding up a large cabbage leaf grown in the TAUM garden.\" class=\"wp-image-284\"/><figcaption class=\"wp-element-caption\">Grown out the back</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":259,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/regional-food-bank-delivery-1024x768.jpg\" alt=\"A Regional Food Bank &quot;Meals in Motion&quot; truck parked outside TAUM on Second Street.\" class=\"wp-image-259\"/><figcaption class=\"wp-element-caption\">Meals in motion</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":281,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/community-room-teens-1024x771.jpg\" alt=\"Teenagers spread out across the community room, some at tables and some on couches.\" class=\"wp-image-281\"/><figcaption class=\"wp-element-caption\">The community room on a weekday</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":277,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/preserves-from-the-garden-1024x1024.jpg\" alt=\"Jars of sauce and preserves made from the TAUM garden harvest.\" class=\"wp-image-277\"/><figcaption class=\"wp-element-caption\">Put up for the winter</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":258,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/free-food-fridge-blessing-1024x768.jpg\" alt=\"A group of neighbors and clergy gathered outside the Free Food Fridge on Second Street.\" class=\"wp-image-258\"/><figcaption class=\"wp-element-caption\">Blessing the fridge</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":266,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/building-maintenance-ladder-771x1024.jpg\" alt=\"A volunteer on a ladder with a paint bucket, working on the brick exterior of the building.\" class=\"wp-image-266\"/><figcaption class=\"wp-element-caption\">An old building needs handy people</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":291,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/cherry-tomatoes-in-hand-771x1024.jpg\" alt=\"A handful of ripening cherry tomatoes held up in the garden.\" class=\"wp-image-291\"/><figcaption class=\"wp-element-caption\">Tomatoes from the beds</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":271,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/sorting-food-donations-1024x771.jpg\" alt=\"Volunteers sorting boxes of donated food in the community room.\" class=\"wp-image-271\"/><figcaption class=\"wp-element-caption\">Sorting what comes in</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":287,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/new-raised-beds-1024x771.jpg\" alt=\"Newly built raised beds filled with soil in the garden behind the building.\" class=\"wp-image-287\"/><figcaption class=\"wp-element-caption\">New beds, ready for spring</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":282,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/teen-tech-classroom-1024x771.jpg\" alt=\"A class in progress in the community room, participants at laptops facing a projected screen.\" class=\"wp-image-282\"/><figcaption class=\"wp-element-caption\">Real skills, real paychecks</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":290,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/pepper-from-the-garden-771x1024.jpg\" alt=\"A gardener holding out a green pepper just picked from the bed.\" class=\"wp-image-290\"/><figcaption class=\"wp-element-caption\">Straight from the bed</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":270,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/unloading-the-food-truck-771x1024.jpg\" alt=\"Volunteers unloading crates from a delivery truck onto a hand cart on the street.\" class=\"wp-image-270\"/><figcaption class=\"wp-element-caption\">Delivery day</figcaption></figure><!-- /wp:image --><!-- wp:image {\"id\":261,\"sizeSlug\":\"large\",\"linkDestination\":\"none\"} --><figure class=\"wp-block-image size-large\"><img src=\"https://taum.org/wp-content/uploads/2026/10/taum-welcome-sign-1009x1024.jpg\" alt=\"A hand-drawn welcome sign reading Troy Area United Ministries, 392 2nd Street, Troy NY.\" class=\"wp-image-261\"/><figcaption class=\"wp-element-caption\">Welcome to 392 Second Street</figcaption></figure><!-- /wp:image --></figure><!-- /wp:gallery -->\n\n  <div class=\"callout\" style=\"margin-top:40px;\">\n   <h3>Have a photo to share?</h3>\n   <p>We love celebrating our community. If you've got a photo from a TAUM event, meal, or workday (or you'd like to help document what happens here), reach out to [taum email_office].</p>\n  </div>\n",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/crop-walk-group.jpg",
+            "kicker": "Gallery",
+            "hero_style": "ph-aqua-pale",
+            "sticky": false
+        },
+        {
+            "id": 11,
+            "slug": "about",
+            "title": "Forty years of showing up.",
+            "status": "publish",
+            "url": "https://taum.org/about/",
+            "excerpt": "In 1986, congregations across the Troy area decided their neighborhood needed them to work as one. Led by Rev. Seymour Flinn, Rev. Don Pangburn, and other founders, they consolidated their ministries into one organization with a simple charge: <em>work for a more abundant life for the people of the area.</em>",
+            "content": "<div class=\"prose\">\n\nFour decades later, that work looks like lunch on the table, a bed delivered before dark, a teen's first paycheck, and a building on Second Street with its doors open. We were founded by people of faith, and we welcome people of every faith and no faith at all. The only requirement for belonging here is being a neighbor.\n\n</div>\n<h2 style=\"margin-top: 36px;\">Milestones</h2>\n<ul class=\"timeline\">\n \t<li><span class=\"yr\">1986</span>: Founded through the consolidation of Troy-area congregation ministries</li>\n \t<li><span class=\"yr\">1997</span>: First MLK Scholarship awarded</li>\n \t<li><span class=\"yr\">2004</span>: Bought and renovated our home at 392 Second Street</li>\n \t<li><span class=\"yr\">2011</span>: 25th anniversary capital campaign</li>\n \t<li><span class=\"yr\">2016</span>: 30th anniversary; Legacy Fund established</li>\n \t<li><span class=\"yr\">2024</span>: Building renovations completed through a Lowe's Hometown Grant; the bird mural takes flight on our Second Street wall</li>\n \t<li><span class=\"yr\">2026</span>: Forty years, forty flames</li>\n</ul>\n<section class=\"section-tint\">\n<div class=\"wrap\">\n<h2>Our staff</h2>\n<div class=\"people\">\n<div class=\"person\">\n[taum_headshot name=\"abby-norton-levering\" initials=\"AN\"]\n<strong>Rev. Abby Norton-Levering</strong>\n<div class=\"role\">Executive Director</div>\nAbby came to TAUM after 13 years as Ministries Coordinator for the Regional Synod of Albany, with earlier chapters as a pastor, chaplain, and health food store manager. She's a storyteller, musician, and painter, and the person to call about Tech for Teens, scholarships, and big ideas. x202 · [taum email_director]\n\n</div>\n<div class=\"person\">\n[taum_headshot name=\"tyara-burnett\" initials=\"TB\"]\n<strong>Tyara Burnett</strong>\n<div class=\"role\">Furniture Program Director</div>\nTyara runs the trucks, the warehouse, and the logistics that turn a donated dresser into a family's fresh start. Reach her about furniture donations and pickups. x204\n\n</div>\n<div class=\"person\">\n[taum_headshot name=\"barbara-healey\" initials=\"BH\"]\n<strong>Barbara Healey</strong>\n<div class=\"role\">Damien Center Coordinator</div>\nBarbara sets the table, literally. She coordinates meals, community, and care at the Damien Center, where everyone gets a warm welcome. bhealey@taum.org\n\n</div>\n<div class=\"person\">\n[taum_headshot name=\"lynn-malatesta\" initials=\"LM\"]\n<strong>Lynn Malatesta</strong>\n<div class=\"role\">Office Administrator</div>\nLynn is the friendly voice on the phone and the hub that keeps TAUM humming. Start with her for general questions. [taum email_office]\n\n</div>\n<div class=\"person\">\n[taum_headshot name=\"darren-gundrum\" initials=\"DG\"]\n<strong>Darren Gundrum</strong>\n<div class=\"role\">Sage Campus Minister</div>\nDarren cares for students and staff at Russell Sage College, every background, every belief, or none. 518-244-4522 · gundrd@sage.edu\n\n</div>\n<div class=\"person\">\n[taum_headshot name=\"james-davis\" initials=\"JD\"]\n<strong>James Davis</strong>\n<div class=\"role\">Furniture Program Assistant</div>\nJames is the muscle and the smile behind hundreds of pickups and deliveries a year.\n\n</div>\n<div class=\"person\">\n[taum_headshot name=\"david-kassover\" initials=\"DK\"]\n<strong>David Kassover</strong>\n<div class=\"role\">Finance Administrator</div>\nDavid keeps the books balanced and the lights on, so every dollar does its job.\n\n</div>\n</div>\n<h2 style=\"margin-top: 44px;\">Board of directors</h2>\n<div class=\"prose\">\n\nDavid Graham <em>(President)</em> · Rev. James Ketcham <em>(Vice President)</em> · Bob Rogers <em>(Treasurer)</em> · Loretta Branigan, Esq <em>(Secretary)</em> · James Parmelee · Azra Haqqie · Sally Lauletta · Jean Howard · Emile Wager\n\n</div>\n<h2 style=\"margin-top: 44px;\">Annual reports</h2>\n<div class=\"prose\">\n\nRead how we're doing, honestly, numbers and all.\n\n<a href=\"https://taum.org/wp-content/uploads/2026/03/2025-Annual-Report-FINAL.pdf\">2025 Annual Report (PDF)</a> · <a href=\"https://taum.org/wp-content/uploads/2025/04/2024-Annual-Report.pdf\">2024 Annual Report (PDF)</a>\n\n</div>\n</div>\n</section>",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/free-food-fridge-blessing.jpg",
+            "kicker": "About TAUM",
+            "hero_style": "ph-cream",
+            "sticky": false
+        },
+        {
+            "id": 10,
+            "slug": "get-involved",
+            "title": "This place runs on neighbors like you.",
+            "status": "publish",
+            "url": "https://taum.org/get-involved/",
+            "excerpt": "There's a place for every pair of hands here, in the kitchen, on the truck, in the garden, or beside a teen learning to code. Tell us what you're interested in and we'll be in touch within a week.",
+            "content": "<h2>Where we need hands right now</h2>\n  <p style=\"max-width:56ch;color:var(--indigo-soft);margin-top:10px;\">These are our real, current needs. If you can do one of these, you'll be put to work.</p>\n  <div class=\"grid2\">\n   <div class=\"card\"><h3>🚚 Food pickup runs</h3><p>Collect donated food from stores, farms, and partner pantries and bring it back to Second Street. A car or van and a free morning is all it takes.</p></div>\n   <div class=\"card\"><h3>📦 Grocery packing &amp; distribution</h3><p>Sort, bag, and hand out groceries with the [taum meal_thursday_short] distribution. Steady, sociable work and the shift most often short-handed.</p></div>\n   <div class=\"card\"><h3>🔧 Building maintenance &amp; repairs</h3><p>An old building needs handy people. Painting, patching, plumbing, carpentry, small fixes, seasonal work. Skilled trades especially welcome.</p></div>\n   <div class=\"card\"><h3>🍳 Kitchen crew</h3><p>Cook and serve the Monday 5:45 dinner and the [taum meal_thursday_short] lunch.</p></div>\n   <div class=\"card\"><h3>🥬 Fridge stockers</h3><p>Keep the Free Food Fridge out front full and tidy.</p></div>\n   <div class=\"card\"><h3>🌱 Garden hands</h3><p>Plant, weed, and harvest for the food program.</p></div>\n   <div class=\"card\"><h3>💻 Tech for Teens mentors</h3><p>Share your skills with the next generation.</p></div>\n   <div class=\"card\"><h3>🎉 Event helpers</h3><p>CROP Walk, FEAST!, Forty Flames, and more.</p></div>\n  </div>\n  <h2 id=\"volunteer\" style=\"margin-top:44px;\">Sign up to volunteer</h2>\n  <p style=\"max-width:56ch;color:var(--indigo-soft);margin-top:10px;\">Tell us what you are drawn to and how much time you have. There is no minimum, and we will come back to you about a shift that fits.</p>\n  [taum_volunteer_form]\n\n  <div class=\"callout warm\" style=\"margin-top:34px;\">\n   <h3>A note about the Furniture Program</h3>\n   <p>People ask about this one a lot, so, honestly: our furniture crew is usually covered, and we don't often need individual volunteers for pickups and deliveries. What we <em>can</em> use is a <strong>large work group</strong>, a congregation, a company team, a student org, with enough notice for us to line up a big job worth your while. If that's you, <a href=\"/contact/\">get in touch</a> and let's put a date on the calendar.</p>\n  </div>\n\n  <div class=\"media-row rev\" style=\"margin-top:44px;\">\n   <div class=\"media-photo\"><img src=\"https://taum.org/wp-content/uploads/2026/10/kitchen-volunteer-1024x771.jpg\" alt=\"A volunteer in an apron working in the TAUM kitchen.\" loading=\"lazy\"></div>\n   <div>\n    <h2>Two hours can change a week</h2>\n    <p>You don't need experience or a long-term commitment, just show up. A single shift in the kitchen, at the grocery table, or in the garden makes a real difference for a neighbor, and most volunteers find they come back.</p>\n   </div>\n  </div>\n </div>\n</section>\n\n<section class=\"banner\" id=\"building\">\n <div class=\"wrap\">\n  <div>\n   <h2>This building belongs to the neighborhood.</h2>\n   <p>Our community room, kitchen, and meeting spaces at 392 Second Street are available for neighborhood groups, classes, celebrations, and gatherings.</p>\n  </div>\n  <a class=\"btn\" href=\"/community-center/\">About the Community Center</a>\n </div>\n</section>\n\n<section>\n <div class=\"wrap\">\n  <h2>Join an event</h2>\n  <div class=\"callout\">\n   <p>See what's coming up, from the weekly meals to the CROP Walk, and sign up on our news and events page.</p>\n   <a class=\"btn small\" style=\"margin-top:12px;\" href=\"/news/\">News &amp; events</a>\n   <a class=\"btn small ghost\" style=\"margin-top:12px;margin-left:8px;\" href=\"#volunteer\">Volunteer with us</a>\n  </div>\n  <div class=\"prose\" style=\"margin-top:26px;\">\n   <p>Every spring: the <strong>CROP Hunger Walk</strong> (first Sunday in May) and <strong>FEAST! Dining for a Cause</strong>. All year in 2026: <strong>Forty Flames for Forty Years</strong>, <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc3lvfd-69c7KV95N8lchVQaoVPV_EZ4qFsUpPTWqsr_oxoLA/viewform\">light a flame</a>.</p>\n   <p><strong>Stay in the loop:</strong> <a href=\"https://secure.lglforms.com/form_engine/s/zmQHJr8EUVLsa5i9JZzIrw\">sign up for the newsletter</a>.</p>\n  </div>\n",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/volunteer-crew-with-shovels.jpg",
+            "kicker": "Get involved",
+            "hero_style": "ph-olive",
+            "sticky": false
+        },
+        {
+            "id": 9,
+            "slug": "news",
+            "title": "What's happening on Second Street.",
+            "status": "publish",
+            "url": "https://taum.org/news/",
+            "excerpt": "Meals every week, events through the year, and news from around the building. Everything here is open to the neighborhood, and most of it is free.",
+            "content": "",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/veggie-mobile-visit.jpg",
+            "kicker": "News & events",
+            "hero_style": "ph-aqua-pale",
+            "sticky": false
+        },
+        {
+            "id": 8,
+            "slug": "programs",
+            "title": "What we do, and who to ask.",
+            "status": "publish",
+            "url": "https://taum.org/programs/",
+            "excerpt": "Everything TAUM runs happens at 392 Second Street, each program with its own team. Find the one you need below and call the person who runs it. Not sure where to start? Ring the office on [taum phone] and we will point you the right way.",
+            "content": "<div class=\"callout\" style=\"margin-top:40px;\">\n   <h3>One more: the CROP Hunger Walk</h3>\n   <p>Every spring, the first Sunday in May, TAUM hosts the Troy/Rensselaer CROP Hunger Walk, raising money for hunger relief here and around the world. It's a program and an event rolled into one. <a href=\"/get-involved/\">Find it on our Get Involved page.</a></p>\n  </div>",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/taum-welcome-sign.jpg",
+            "kicker": "Programs",
+            "hero_style": "",
+            "sticky": false
+        },
+        {
+            "id": 13,
+            "slug": "faq",
+            "title": "Questions, answered.",
+            "status": "publish",
+            "url": "https://taum.org/faq/",
+            "excerpt": "Straight answers about getting help, giving help, and what TAUM is all about. Don't see yours? Call <strong>[taum phone]</strong> or send us a message.",
+            "content": "<h2 id=\"food\">Getting help</h2>\n\n  <details open>\n   <summary>How do I get free food at TAUM?</summary>\n   <div class=\"a\"><p>Community meals are served <strong>[taum meal_monday]</strong> and <strong>[taum meal_thursday]</strong> at 392 Second Street. Groceries go out with the Thursday meal. The Free Food Fridge outside our building is open <strong>24/7</strong>, and we try to keep prepared food in it on other days. No ID, no referral, no questions asked.</p></div>\n  </details>\n\n  <details>\n   <summary>What is the Free Food Fridge?</summary>\n   <div class=\"a\"><p>A community refrigerator outside our building at 392 Second Street, stocked with free fresh produce, dairy, and prepared meals. Take what you need, any time of day. Neighbors and local partners keep it filled.</p></div>\n  </details>\n\n  <details id=\"furniture\">\n   <summary>How do I get free furniture?</summary>\n   <div class=\"a\"><p>Call our main number, <strong>[taum phone]</strong>, with no extension. If you're working with a caseworker or shelter, they can refer you directly. The Furniture Program serves families leaving shelters, people escaping domestic violence, fire victims, seniors, and neighbors living on low incomes. Furniture and delivery are always free.</p></div>\n  </details>\n\n  <details id=\"damien\">\n   <summary>Who can eat at the Damien Center?</summary>\n   <div class=\"a\"><p>Everyone. The Damien Center is a hospitality center for people living with serious illness, and its table is open to anyone experiencing food insecurity. You'll be welcomed, not screened.</p></div>\n  </details>\n\n  <details>\n   <summary>Do I have to be religious to get help from TAUM?</summary>\n   <div class=\"a\"><p>No. TAUM was founded by Troy-area congregations in 1986, but our services are for everyone, every faith, no faith, no exceptions. Nobody will preach at you, and help never comes with strings.</p></div>\n  </details>\n\n  <h2>Giving help</h2>\n\n  <details>\n   <summary>How do I donate furniture?</summary>\n   <div class=\"a\"><p>Call the furniture program on <strong>[taum phone] x204</strong> to arrange a pickup from your home. We ask for a monetary donation toward the cost of the pickup, based on where you are and how much there is: it covers gas, insurance, and the crew. Your gift keeps furniture moving to the families who need it. We accept clean, good-condition <strong>beds, dressers, tables, chairs, and living room furniture</strong>. We can't accept sleeper sofas, china cabinets, heavily floral print upholstery, or furniture that needs repair.</p></div>\n  </details>\n\n  <details>\n   <summary>Is my donation tax-deductible?</summary>\n   <div class=\"a\"><p>Yes, TAUM is a 501(c)(3) nonprofit, so donations of money, furniture, and food are tax-deductible. We'll give you a receipt.</p></div>\n  </details>\n\n  <details>\n   <summary>How do I volunteer?</summary>\n   <div class=\"a\"><p><a href=\"https://taum.org/get-involved/#volunteer\">Fill out the volunteer form</a> and we'll match you with what fits, kitchen crew, furniture moving, stocking the Free Food Fridge, gardening, mentoring teens, or event help.</p></div>\n  </details>\n\n  <details>\n   <summary>Can I donate food?</summary>\n   <div class=\"a\"><p>Yes, unexpired, labeled food for the pantry and Free Food Fridge, dropped off anytime at 392 Second Street.</p></div>\n  </details>\n\n  <h2>Programs</h2>\n\n  <details id=\"teens\">\n   <summary>How does my teen join Tech for Teens?</summary>\n   <div class=\"a\"><p>Tech for Teens is a free summer program for Rensselaer County teens, paid work experience through the county's <a href=\"https://www.rensco.com/406/Youth\">Summer Youth Employment Program</a>, plus training in Office, web design, and coding. Every graduate keeps a refurbished laptop. Applications open each spring, sign up for the newsletter to be notified.</p></div>\n  </details>\n\n  <details id=\"mlk\">\n   <summary>When is the MLK Scholarship deadline?</summary>\n   <div class=\"a\"><p>Applications must be <strong>postmarked by May 4</strong> each year. The scholarship supports Rensselaer County seniors and GED recipients heading to college. Mail to: MLK Scholarship Committee, 392 Second St., Troy, NY 12180.</p></div>\n  </details>\n\n  <details id=\"sage\">\n   <summary>What does the chaplaincy at Russell Sage College offer?</summary>\n   <div class=\"a\"><p>A caring presence on campus for students and staff of every background: someone to talk to, de-stress meditation, care packages during finals, and space to figure out what you believe. Contact Chaplain Darren Gundrum: 518-244-4522, gundrd@sage.edu.</p></div>\n  </details>\n\n  <h2>About TAUM</h2>\n\n  <details>\n   <summary>What does TAUM stand for?</summary>\n   <div class=\"a\"><p><strong>Troy Area United Ministries</strong>, founded in 1986 when Troy-area congregations united their community work into one organization. Today we're a neighborhood center serving 2,000+ people a year.</p></div>\n  </details>\n\n  <details>\n   <summary>Where is TAUM and when are you open?</summary>\n   <div class=\"a\"><p>392 2nd Street, Troy, NY 12180. Office hours <strong>[taum hours]</strong>. The Free Food Fridge never closes.</p></div>\n  </details>\n\n  <details id=\"building\">\n   <summary>Can I use the TAUM building for my group or event?</summary>\n   <div class=\"a\"><p>Yes, our community spaces are available to neighborhood groups, classes, and gatherings. Call <strong>[taum phone]</strong> or send us a message and we'll walk you through it.</p></div>\n  </details>\n",
+            "featured": false,
+            "kicker": "FAQ",
+            "hero_style": "",
+            "sticky": false
+        }
+    ],
+    "posts": [
+        {
+            "id": 100,
+            "slug": "sixteen-teens-finished-tech-for-teens-this-summer",
+            "title": "Sixteen teens finished Tech for Teens this summer",
+            "status": "publish",
+            "url": "https://taum.org/sixteen-teens-finished-tech-for-teens-this-summer/",
+            "excerpt": "Sixteen young people finished the summer session, this year with 3D printing and a unit on using AI ethically. Every graduate took their computer home.",
+            "content": "<p>Sixteen young people completed Tech for Teens this summer. Alongside the Office skills, resume writing, and web work the program has always covered, this year added <strong>3D printing</strong> and a unit on <strong>using AI ethically</strong>, which is a conversation most adults have not had yet either.</p><p>Every student who finished took their computer home with them. That is the part that lasts: a laptop on a kitchen table in Rensselaer County, belonging to a teenager who knows what to do with it.</p><p>The garden had a good season too, and vegetables from the beds behind the building went straight into the meals we serve and the Free Food Fridge out front.</p><p><a class=\"btn small\" href=\"/tech-for-teens/\">About Tech for Teens</a> <a class=\"btn small ghost\" href=\"[taum url_newsletter_raw]\">Get the newsletter</a></p>",
+            "featured": "https://taum.org/wp-content/uploads/2026/10/teen-tech-center-mailing-project.jpg",
+            "kicker": "",
+            "hero_style": "",
+            "sticky": true
+        },
+        {
+            "id": 31,
+            "slug": "growing-and-serving-help-our-garden-grow",
+            "title": "Growing and serving: help our garden grow",
+            "status": "publish",
+            "url": "https://taum.org/growing-and-serving-help-our-garden-grow/",
+            "excerpt": "With partners at Mohawk Global and Capital Roots, and generous gifts from the First Reformed Church of Schenectady and the Common Roots Foundation, we're expanding our community garden in 2026. Fresh vegetables grown here go straight to our meal program and Free Food Fridge.",
+            "content": "<p>With partners at Mohawk Global and Capital Roots, and generous gifts from the First Reformed Church of Schenectady and the Common Roots Foundation, we're expanding our community garden in 2026. Fresh vegetables grown here go straight to our meal program and Free Food Fridge.</p><p>Tomatoes, peppers, and greens from our beds behind the building are going straight onto the Thursday table and into the Free Food Fridge. If you want dirt under your fingernails, the garden crew could use you.</p><p><a class=\"btn small ghost\" href=\"/get-involved/\">Join the garden crew</a></p>",
+            "featured": "https://taum.org/wp-content/uploads/2026/09/garden-harvest.jpg",
+            "kicker": "",
+            "hero_style": "",
+            "sticky": true
+        },
+        {
+            "id": 32,
+            "slug": "forty-years-of-neighbors-feeding-neighbors",
+            "title": "Forty years of neighbors feeding neighbors",
+            "status": "publish",
+            "url": "https://taum.org/forty-years-of-neighbors-feeding-neighbors/",
+            "excerpt": "TAUM turns forty this year. What started in 1986 as a handful of Troy congregations pooling their community work is now a neighborhood center that serves thousands of people a year.",
+            "content": "<p>TAUM turns forty this year. What started in 1986 as a handful of Troy congregations pooling their community work is now a neighborhood center that serves thousands of people a year. We're marking it all year with Forty Flames for Forty Years.</p><p>We're looking for forty friends (people, families, congregations, businesses) to each \"light a candle\" by hosting something for the community: a dinner party, a movie night, a garden build, an ice cream social, a fresh coat of paint on a wall that needs it.</p><p><a class=\"btn small\" href=\"https://docs.google.com/forms/d/e/1FAIpQLSc3lvfd-69c7KV95N8lchVQaoVPV_EZ4qFsUpPTWqsr_oxoLA/viewform\">Light a flame</a> <a class=\"btn small ghost\" href=\"/about/\">Read our story</a></p>",
+            "featured": "https://taum.org/wp-content/uploads/2026/09/hands-unity.jpg",
+            "kicker": "",
+            "hero_style": "",
+            "sticky": false
+        }
+    ],
+    "events": [
+        {
+            "id": 96,
+            "title": "Regional Food Bank Distribution",
+            "status": "publish",
+            "content": "A large food distribution in partnership with the Regional Food Bank. Come by between 11:00 and 12:00 for a generous bag of groceries. No ID and no referral.\n\n<strong>Volunteers are needed from 8:30 am</strong> to unload, sort, and hand out. This is the shift where extra hands make the biggest difference.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "2026-10-17",
+                "taum_event_time": "11:30 am to 12:30 pm",
+                "taum_event_place": "",
+                "taum_event_url": "https://taum.org/get-involved/#volunteer",
+                "taum_event_url_label": "Volunteer for this"
+            }
+        },
+        {
+            "id": 98,
+            "title": "Osgood Community Thanksgiving Feast",
+            "status": "publish",
+            "content": "A full Thanksgiving dinner, open to the whole neighborhood. Everyone is welcome, whatever brought you here and whoever you are coming with.\n\nBringing a dish? <a href=\"https://www.signupgenius.com/go/10C0B4DAFAA2EA0FECE9-65877434-taum\" rel=\"noopener\">Sign up to bring food to the Feast</a>.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "2026-11-23",
+                "taum_event_time": "5:45 to 7:00 pm",
+                "taum_event_place": "392 Second Street, Troy",
+                "taum_event_url": "https://docs.google.com/forms/d/e/1FAIpQLSfWbtGJfP98LnSaDNHzkc-7hAnclECK_6kpqGjJ3rCcigG5Mw/viewform",
+                "taum_event_url_label": "Sign up to come"
+            }
+        },
+        {
+            "id": 97,
+            "title": "TAUM Holiday Market",
+            "status": "publish",
+            "content": "A holiday market of local artists and makers, in our building. <strong>Vendors wanted.</strong> If you make something and want a table, apply below and we will send you the details.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "2026-11-14",
+                "taum_event_time": "1:00 to 5:00 pm",
+                "taum_event_place": "392 2nd St., Troy (Osgood neighborhood)",
+                "taum_event_url": "https://secure.lglforms.com/form_engine/s/9Gd8gLBR3jqLxO3hleUH-g",
+                "taum_event_url_label": "Apply to be a vendor"
+            }
+        },
+        {
+            "id": 95,
+            "title": "Community Garden Celebration",
+            "status": "publish",
+            "content": "An hour in the garden to mark the end of the growing season and thank everyone who planted, weeded, watered, and harvested this year. Produce from these beds went straight onto the Thursday table and into the Free Food Fridge all summer.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "2026-10-13",
+                "taum_event_time": "5:00 to 6:00 pm",
+                "taum_event_place": "",
+                "taum_event_url": "/get-involved/",
+                "taum_event_url_label": "Help in the garden"
+            }
+        },
+        {
+            "id": 26,
+            "title": "Forty Flames for Forty Years",
+            "status": "publish",
+            "content": "Forty years of neighbors feeding neighbors. Light a flame in honor of someone who made Troy better, and help us carry the next forty.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "2026-12-31",
+                "taum_event_time": "Now through December",
+                "taum_event_place": "our 40th anniversary",
+                "taum_event_url": "https://docs.google.com/forms/d/e/1FAIpQLSc3lvfd-69c7KV95N8lchVQaoVPV_EZ4qFsUpPTWqsr_oxoLA/viewform",
+                "taum_event_url_label": "Light a flame"
+            }
+        },
+        {
+            "id": 25,
+            "title": "FEAST! Dining for a Cause",
+            "status": "publish",
+            "content": "An evening of good food and good company that keeps our food programs running all year. Local restaurants donate the meal; every ticket goes straight to the table on Second Street.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "",
+                "taum_event_time": "Date to be announced",
+                "taum_event_place": "",
+                "taum_event_url": "https://secure.lglforms.com/form_engine/s/zmQHJr8EUVLsa5i9JZzIrw",
+                "taum_event_url_label": "Get notified when tickets open"
+            }
+        },
+        {
+            "id": 24,
+            "title": "CROP Hunger Walk",
+            "status": "publish",
+            "content": "Our biggest walk of the year, raising money to fight hunger here in Troy and around the world. Bring the family, bring the dog, bring a team from your congregation or workplace.",
+            "meta": {
+                "taum_event_recurring": "",
+                "taum_event_day_label": "",
+                "taum_event_date": "2027-05-02",
+                "taum_event_time": "First Sunday in May",
+                "taum_event_place": "Troy",
+                "taum_event_url": "https://events.crophungerwalk.org/chw/event/troyny",
+                "taum_event_url_label": "Learn more and give"
+            }
+        },
+        {
+            "id": 23,
+            "title": "The Free Food Fridge",
+            "status": "publish",
+            "content": "Fresh produce, dairy, and prepared meals, out on the sidewalk day and night. Take what you need.",
+            "meta": {
+                "taum_event_recurring": "weekly",
+                "taum_event_day_label": "24/7",
+                "taum_event_date": "",
+                "taum_event_time": "Any hour",
+                "taum_event_place": "outside our front door",
+                "taum_event_url": "/food/",
+                "taum_event_url_label": "More about food at TAUM"
+            }
+        },
+        {
+            "id": 22,
+            "title": "Community meal & groceries",
+            "status": "publish",
+            "content": "Lunch from 12 to 1, or until the food is gone, with groceries going out the same day. Bring a bag if you have one, and we'll help you carry it if you don't.",
+            "meta": {
+                "taum_event_recurring": "weekly",
+                "taum_event_day_label": "Thu",
+                "taum_event_date": "",
+                "taum_event_time": "12 to 1 pm",
+                "taum_event_place": "392 Second Street",
+                "taum_event_url": "",
+                "taum_event_url_label": ""
+            }
+        },
+        {
+            "id": 21,
+            "title": "Community meal",
+            "status": "publish",
+            "content": "A hot dinner and a seat at a full table. Everyone is welcome, whatever brought you here.",
+            "meta": {
+                "taum_event_recurring": "weekly",
+                "taum_event_day_label": "Mon",
+                "taum_event_date": "",
+                "taum_event_time": "5:45 to 6:30 pm",
+                "taum_event_place": "392 Second Street",
+                "taum_event_url": "",
+                "taum_event_url_label": ""
+            }
+        }
+    ],
+    "partners": [
+        {
+            "id": 27,
+            "title": "Rensselaer County Summer Youth Employment Program",
+            "logo": false,
+            "meta": {
+                "taum_partner_url": "https://www.rensco.com/406/Youth"
+            }
+        },
+        {
+            "id": 28,
+            "title": "Russell Sage College",
+            "logo": false,
+            "meta": {
+                "taum_partner_url": ""
+            }
+        },
+        {
+            "id": 29,
+            "title": "Community Compass",
+            "logo": false,
+            "meta": {
+                "taum_partner_url": "https://taum.org/community-compass/"
+            }
+        },
+        {
+            "id": 30,
+            "title": "Our founding and member congregations",
+            "logo": false,
+            "meta": {
+                "taum_partner_url": ""
+            }
+        }
+    ],
+    "site_info": [
+        {
+            "key": "phone",
+            "label": "",
+            "value": "(518) 274-5920"
+        },
+        {
+            "key": "phone_raw",
+            "label": "",
+            "value": "5182745920"
+        },
+        {
+            "key": "address1",
+            "label": "",
+            "value": "392 2nd Street"
+        },
+        {
+            "key": "address2",
+            "label": "",
+            "value": "Troy, NY 12180"
+        },
+        {
+            "key": "hours",
+            "label": "",
+            "value": "Monday, Wednesday and Thursday, 10 am to 4 pm"
+        },
+        {
+            "key": "email_office",
+            "label": "",
+            "value": "lmalatesta@taum.org"
+        },
+        {
+            "key": "email_director",
+            "label": "",
+            "value": "nortonlevering@taum.org"
+        },
+        {
+            "key": "facebook",
+            "label": "",
+            "value": "https://www.facebook.com/TroyAreaUnitedMinistries/"
+        },
+        {
+            "key": "instagram",
+            "label": "",
+            "value": ""
+        },
+        {
+            "key": "meal_monday",
+            "label": "",
+            "value": "Monday evenings, 5:45 to 6:30 pm"
+        },
+        {
+            "key": "meal_monday_short",
+            "label": "",
+            "value": "Monday 5:45 to 6:30 pm"
+        },
+        {
+            "key": "meal_thursday",
+            "label": "",
+            "value": "Thursdays, 12 to 1 pm, or until the food is gone"
+        },
+        {
+            "key": "meal_thursday_short",
+            "label": "",
+            "value": "Thursday 12 to 1 pm"
+        },
+        {
+            "key": "groceries",
+            "label": "",
+            "value": "Thursdays, 12 to 1 pm, or until the food is gone"
+        },
+        {
+            "key": "fridge",
+            "label": "",
+            "value": "24 hours a day, every day"
+        },
+        {
+            "key": "url_donate",
+            "label": "",
+            "value": "https://www.paypal.com/donate/?hosted_button_id=2SGN4SV4NRFRN"
+        },
+        {
+            "key": "url_newsletter",
+            "label": "",
+            "value": "https://secure.lglforms.com/form_engine/s/zmQHJr8EUVLsa5i9JZzIrw"
+        },
+        {
+            "key": "url_volunteer",
+            "label": "",
+            "value": "https://secure.lglforms.com/form_engine/s/tyo0i-3Yd8ZON3oFUVTWuQ"
+        },
+        {
+            "key": "url_garden",
+            "label": "",
+            "value": "https://secure.lglforms.com/form_engine/s/Kr1X6bDWzYn2WsP_7ufiYw"
+        },
+        {
+            "key": "url_flames",
+            "label": "",
+            "value": "https://docs.google.com/forms/d/e/1FAIpQLSc3lvfd-69c7KV95N8lchVQaoVPV_EZ4qFsUpPTWqsr_oxoLA/viewform"
+        },
+        {
+            "key": "url_syep",
+            "label": "",
+            "value": "https://www.rensco.com/406/Youth"
+        },
+        {
+            "key": "hero_kicker",
+            "label": "",
+            "value": "Troy Area United Ministries · Est. 1986"
+        },
+        {
+            "key": "hero_title",
+            "label": "",
+            "value": "A neighborhood center where *everyone* belongs."
+        },
+        {
+            "key": "hero_lede",
+            "label": "",
+            "value": "Rooted in Troy's diverse interfaith community and open to all, TAUM offers food and assistance for those facing health challenges, homelessness and hard times, furniture for families making a fresh start, tech job training and scholarships for teens, spiritual support for Sage College students, and space for neighbors to gather, organize and advocate for justice, healing and peace."
+        },
+        {
+            "key": "now_kicker",
+            "label": "",
+            "value": "Happening now"
+        },
+        {
+            "key": "now_title",
+            "label": "",
+            "value": "What's growing at TAUM"
+        },
+        {
+            "key": "campaign_on",
+            "label": "",
+            "value": "1"
+        },
+        {
+            "key": "campaign_kicker",
+            "label": "",
+            "value": "2026 · Our 40th year"
+        },
+        {
+            "key": "campaign_title",
+            "label": "",
+            "value": "Forty years. Forty flames. One neighborhood."
+        },
+        {
+            "key": "campaign_text",
+            "label": "",
+            "value": "TAUM turns 40 this year, and we're celebrating all year long. We're looking for forty friends (people, families, congregations, businesses) to each \"light a candle\" by hosting something for the community: a dinner party, a movie night, a garden build, an ice cream social, a fresh coat of paint on a wall that needs it. Not up for hosting? Give $40 for our 40 years and we'll put it straight to work in the neighborhood."
+        },
+        {
+            "key": "campaign_btn",
+            "label": "",
+            "value": "Light a flame"
+        },
+        {
+            "key": "campaign_url",
+            "label": "",
+            "value": "https://docs.google.com/forms/d/e/1FAIpQLSc3lvfd-69c7KV95N8lchVQaoVPV_EZ4qFsUpPTWqsr_oxoLA/viewform"
+        },
+        {
+            "key": "campaign_btn2",
+            "label": "",
+            "value": "Give $40"
+        },
+        {
+            "key": "campaign_url2",
+            "label": "",
+            "value": "/donate/"
+        },
+        {
+            "key": "campaign_badge",
+            "label": "",
+            "value": "40"
+        },
+        {
+            "key": "campaign_badge_text",
+            "label": "",
+            "value": "years of showing up|for the people of Troy"
+        },
+        {
+            "key": "stat1_n",
+            "label": "",
+            "value": "2000"
+        },
+        {
+            "key": "stat1_s",
+            "label": "",
+            "value": "+"
+        },
+        {
+            "key": "stat1_l",
+            "label": "",
+            "value": "neighbors served every year"
+        },
+        {
+            "key": "stat2_n",
+            "label": "",
+            "value": "11000"
+        },
+        {
+            "key": "stat2_s",
+            "label": "",
+            "value": "+"
+        },
+        {
+            "key": "stat2_l",
+            "label": "",
+            "value": "meals shared from our kitchen last year"
+        },
+        {
+            "key": "stat3_n",
+            "label": "",
+            "value": "300"
+        },
+        {
+            "key": "stat3_s",
+            "label": "",
+            "value": "+"
+        },
+        {
+            "key": "stat3_l",
+            "label": "",
+            "value": "households furnished last year"
+        },
+        {
+            "key": "stat4_n",
+            "label": "",
+            "value": "16"
+        },
+        {
+            "key": "stat4_s",
+            "label": "",
+            "value": ""
+        },
+        {
+            "key": "stat4_l",
+            "label": "",
+            "value": "teens in Tech for Teens each summer"
+        }
+    ],
+    "media": [
+        {
+            "id": 418,
+            "title": "The TAUM mural on Second Street",
+            "file": "taum-mural-hero.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/taum-mural-hero.jpg",
+            "alt": "The mural on the TAUM building on Second Street in Troy: birds nesting in bright orange branches across a pale blue brick wall."
+        },
+        {
+            "id": 403,
+            "title": "The TAUM wishlist",
+            "file": "flyer-taum-wishlist.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-taum-wishlist.jpg",
+            "alt": ""
+        },
+        {
+            "id": 402,
+            "title": "Osgood Community Thanksgiving Feast",
+            "file": "flyer-thanksgiving-feast-2026.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-thanksgiving-feast-2026.jpg",
+            "alt": ""
+        },
+        {
+            "id": 372,
+            "title": "TAUM logo",
+            "file": "cropped-TAUM-Logo-Socials.png",
+            "url": "https://taum.org/wp-content/uploads/2026/10/cropped-TAUM-Logo-Socials.png",
+            "alt": "The TAUM logo: the word TAUM above a silhouette of the Troy skyline, with Troy Area United Ministries beneath."
+        },
+        {
+            "id": 292,
+            "title": "Raised bed greens",
+            "file": "raised-bed-greens.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/raised-bed-greens.jpg",
+            "alt": "A raised bed of chard and greens growing behind the TAUM building."
+        },
+        {
+            "id": 291,
+            "title": "Cherry tomatoes in hand",
+            "file": "cherry-tomatoes-in-hand.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/cherry-tomatoes-in-hand.jpg",
+            "alt": "A handful of ripening cherry tomatoes held up in the garden."
+        },
+        {
+            "id": 290,
+            "title": "Pepper from the garden",
+            "file": "pepper-from-the-garden.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/pepper-from-the-garden.jpg",
+            "alt": "A gardener holding out a green pepper just picked from the bed."
+        },
+        {
+            "id": 289,
+            "title": "Harvesting eggplant",
+            "file": "harvesting-eggplant.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/harvesting-eggplant.jpg",
+            "alt": "A gardener reaching into the leaves to pick a ripe purple eggplant."
+        },
+        {
+            "id": 288,
+            "title": "Teens in the community room",
+            "file": "teens-in-the-community-room.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/teens-in-the-community-room.jpg",
+            "alt": "Teenagers at tables in the community room during a Teen Tech Center session."
+        },
+        {
+            "id": 287,
+            "title": "New raised beds",
+            "file": "new-raised-beds.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/new-raised-beds.jpg",
+            "alt": "Newly built raised beds filled with soil in the garden behind the building."
+        },
+        {
+            "id": 286,
+            "title": "Building a raised bed",
+            "file": "building-a-raised-bed.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/building-a-raised-bed.jpg",
+            "alt": "Two volunteers assembling a metal raised garden bed on the lawn."
+        },
+        {
+            "id": 285,
+            "title": "Furniture program crew",
+            "file": "furniture-program-crew.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/furniture-program-crew.jpg",
+            "alt": "The volunteer crew lined up in front of the TAUM Furniture Program truck."
+        },
+        {
+            "id": 284,
+            "title": "Cabbage from the garden",
+            "file": "cabbage-from-the-garden.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/cabbage-from-the-garden.jpg",
+            "alt": "A gardener holding up a large cabbage leaf grown in the TAUM garden."
+        },
+        {
+            "id": 283,
+            "title": "Sharing the harvest",
+            "file": "sharing-the-harvest.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/sharing-the-harvest.jpg",
+            "alt": "Neighbors handing round squash and vegetables from the garden."
+        },
+        {
+            "id": 282,
+            "title": "Teen tech classroom",
+            "file": "teen-tech-classroom.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/teen-tech-classroom.jpg",
+            "alt": "A class in progress in the community room, participants at laptops facing a projected screen."
+        },
+        {
+            "id": 281,
+            "title": "Community room teens",
+            "file": "community-room-teens.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/community-room-teens.jpg",
+            "alt": "Teenagers spread out across the community room, some at tables and some on couches."
+        },
+        {
+            "id": 280,
+            "title": "Veggie mobile visit",
+            "file": "veggie-mobile-visit.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/veggie-mobile-visit.jpg",
+            "alt": "The Veggie Mobile truck parked on Second Street beside the TAUM mural."
+        },
+        {
+            "id": 279,
+            "title": "Teen tech center working",
+            "file": "teen-tech-center-working.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/teen-tech-center-working.jpg",
+            "alt": "Teenagers working together around a table at the Teen Tech Center."
+        },
+        {
+            "id": 278,
+            "title": "Garden beds in season",
+            "file": "garden-beds-in-season.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/garden-beds-in-season.jpg",
+            "alt": "The TAUM community garden in full growth, raised beds thick with vegetables."
+        },
+        {
+            "id": 277,
+            "title": "Preserves from the garden",
+            "file": "preserves-from-the-garden.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/preserves-from-the-garden.jpg",
+            "alt": "Jars of sauce and preserves made from the TAUM garden harvest."
+        },
+        {
+            "id": 276,
+            "title": "Stocking the fridge",
+            "file": "stocking-the-fridge.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/stocking-the-fridge.jpg",
+            "alt": "A volunteer restocking the Free Food Fridge with fresh produce and prepared meals."
+        },
+        {
+            "id": 275,
+            "title": "Free food fridge signs",
+            "file": "free-food-fridge-signs.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/free-food-fridge-signs.jpg",
+            "alt": "The Free Food Fridge outside TAUM, marked Free Food and Comida Gratis and decorated with painted handprints."
+        },
+        {
+            "id": 274,
+            "title": "Crop walk group",
+            "file": "crop-walk-group.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/crop-walk-group.jpg",
+            "alt": "A large group of walkers with handmade signs gathered for the CROP Hunger Walk."
+        },
+        {
+            "id": 273,
+            "title": "Packing grocery bags",
+            "file": "packing-grocery-bags.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/packing-grocery-bags.jpg",
+            "alt": "Volunteers filling paper grocery bags at long tables."
+        },
+        {
+            "id": 272,
+            "title": "Grocery distribution tables",
+            "file": "grocery-distribution-tables.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/grocery-distribution-tables.jpg",
+            "alt": "Tables laid out with crates of milk, bread and produce ready for the grocery distribution."
+        },
+        {
+            "id": 271,
+            "title": "Sorting food donations",
+            "file": "sorting-food-donations.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/sorting-food-donations.jpg",
+            "alt": "Volunteers sorting boxes of donated food in the community room."
+        },
+        {
+            "id": 270,
+            "title": "Unloading the food truck",
+            "file": "unloading-the-food-truck.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/unloading-the-food-truck.jpg",
+            "alt": "Volunteers unloading crates from a delivery truck onto a hand cart on the street."
+        },
+        {
+            "id": 269,
+            "title": "Garden build group",
+            "file": "garden-build-group.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/garden-build-group.jpg",
+            "alt": "The volunteer crew gathered in the finished community garden beside the brick wall."
+        },
+        {
+            "id": 268,
+            "title": "Volunteer crew with shovels",
+            "file": "volunteer-crew-with-shovels.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/volunteer-crew-with-shovels.jpg",
+            "alt": "Five volunteers with shovels and a wheelbarrow, smiling at the camera on a work day."
+        },
+        {
+            "id": 267,
+            "title": "Neighbors sharing a meal",
+            "file": "neighbors-sharing-a-meal.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/neighbors-sharing-a-meal.jpg",
+            "alt": "Neighbors sitting together over plates of food at a community meal."
+        },
+        {
+            "id": 266,
+            "title": "Building maintenance ladder",
+            "file": "building-maintenance-ladder.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/building-maintenance-ladder.jpg",
+            "alt": "A volunteer on a ladder with a paint bucket, working on the brick exterior of the building."
+        },
+        {
+            "id": 265,
+            "title": "Kitchen volunteer",
+            "file": "kitchen-volunteer.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/kitchen-volunteer.jpg",
+            "alt": "A volunteer in an apron working in the TAUM kitchen."
+        },
+        {
+            "id": 264,
+            "title": "Grocery bags decorated",
+            "file": "grocery-bags-decorated.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/grocery-bags-decorated.jpg",
+            "alt": "Rows of paper grocery bags decorated with hand-drawn hearts, ready to go out."
+        },
+        {
+            "id": 263,
+            "title": "Community meal tables",
+            "file": "community-meal-tables.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/community-meal-tables.jpg",
+            "alt": "Neighbors of all ages eating together at long tables in the TAUM community room."
+        },
+        {
+            "id": 262,
+            "title": "Carrying a food box",
+            "file": "carrying-a-food-box.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/carrying-a-food-box.jpg",
+            "alt": "A volunteer in a red coat carrying a large box of food."
+        },
+        {
+            "id": 261,
+            "title": "Taum welcome sign",
+            "file": "taum-welcome-sign.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/taum-welcome-sign.jpg",
+            "alt": "A hand-drawn welcome sign reading Troy Area United Ministries, 392 2nd Street, Troy NY."
+        },
+        {
+            "id": 260,
+            "title": "Taum mural second street",
+            "file": "taum-mural-second-street.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/taum-mural-second-street.jpg",
+            "alt": "The bird mural on the TAUM building, birds carrying branches across a bright blue wall."
+        },
+        {
+            "id": 259,
+            "title": "Regional food bank delivery",
+            "file": "regional-food-bank-delivery.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/regional-food-bank-delivery.jpg",
+            "alt": "A Regional Food Bank \"Meals in Motion\" truck parked outside TAUM on Second Street."
+        },
+        {
+            "id": 258,
+            "title": "Free food fridge blessing",
+            "file": "free-food-fridge-blessing.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/free-food-fridge-blessing.jpg",
+            "alt": "A group of neighbors and clergy gathered outside the Free Food Fridge on Second Street."
+        },
+        {
+            "id": 257,
+            "title": "Free food fridge in use",
+            "file": "free-food-fridge-in-use.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/free-food-fridge-in-use.jpg",
+            "alt": "A neighbor stocking the Free Food Fridge outside TAUM while a child looks into the lower shelf."
+        },
+        {
+            "id": 155,
+            "title": "teen-tech-center-presenting",
+            "file": "teen-tech-center-presenting.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/teen-tech-center-presenting.jpg",
+            "alt": "Three teens presenting to the room at the Teen Tech Center while the rest of the group listens."
+        },
+        {
+            "id": 154,
+            "title": "teen-tech-center-classroom",
+            "file": "teen-tech-center-classroom.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/teen-tech-center-classroom.jpg",
+            "alt": "Teens at the Teen Tech Center reading through materials at tables in the community room."
+        },
+        {
+            "id": 153,
+            "title": "teen-tech-center-mailing-project",
+            "file": "teen-tech-center-mailing-project.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/teen-tech-center-mailing-project.jpg",
+            "alt": "Teens at the Teen Tech Center working together around a table, folding and boxing a mailing."
+        },
+        {
+            "id": 152,
+            "title": "flyer-computer-rehab-donations",
+            "file": "flyer-computer-rehab-donations.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-computer-rehab-donations.jpg",
+            "alt": "Flyer from GE Elfun Computer Rehab of Schenectady about donating used computer equipment."
+        },
+        {
+            "id": 151,
+            "title": "Donate furniture",
+            "file": "flyer-donate-furniture.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-donate-furniture.jpg",
+            "alt": "Flyer about donating furniture to the TAUM Furniture Program."
+        },
+        {
+            "id": 150,
+            "title": "Fill the Free Food Fridge",
+            "file": "flyer-fill-the-free-food-fridge.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-fill-the-free-food-fridge.jpg",
+            "alt": "Flyer inviting people to fill the TAUM Free Food Fridge at 392 Second Street, Troy."
+        },
+        {
+            "id": 149,
+            "title": "flyer-socktober-sock-drive",
+            "file": "flyer-socktober-sock-drive.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-socktober-sock-drive.jpg",
+            "alt": "Flyer for the SOCKtober sock drive, August 1 to October 1, collecting 1000 pairs of new socks."
+        },
+        {
+            "id": 147,
+            "title": "flyer-holiday-market-2026",
+            "file": "flyer-holiday-market-2026.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/10/flyer-holiday-market-2026.jpg",
+            "alt": "Flyer for the TAUM Holiday Market, Saturday November 14, 1 pm to 5 pm at 392 Second Street, Troy."
+        },
+        {
+            "id": 67,
+            "title": "student-reading",
+            "file": "student-reading.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/student-reading.jpg",
+            "alt": "A teenager studying with books"
+        },
+        {
+            "id": 65,
+            "title": "family-tomatoes",
+            "file": "family-tomatoes.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/family-tomatoes.jpg",
+            "alt": "Hands of three generations holding fresh tomatoes"
+        },
+        {
+            "id": 66,
+            "title": "campus-reflection",
+            "file": "campus-reflection.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/campus-reflection.jpg",
+            "alt": "A student writing on a campus bench"
+        },
+        {
+            "id": 64,
+            "title": "graduates",
+            "file": "graduates.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/graduates.jpg",
+            "alt": "Graduates celebrating with diplomas"
+        },
+        {
+            "id": 63,
+            "title": "community-planting",
+            "file": "community-planting.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/community-planting.jpg",
+            "alt": "Volunteers of all ages planting a tree"
+        },
+        {
+            "id": 62,
+            "title": "supportive-hands",
+            "file": "supportive-hands.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/supportive-hands.jpg",
+            "alt": "Two people's hands clasped in support"
+        },
+        {
+            "id": 61,
+            "title": "tech-for-teens",
+            "file": "tech-for-teens.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/tech-for-teens.jpg",
+            "alt": "Students working on laptops in class"
+        },
+        {
+            "id": 60,
+            "title": "garden-harvest",
+            "file": "garden-harvest.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/garden-harvest.jpg",
+            "alt": "A father and daughter harvesting peppers"
+        },
+        {
+            "id": 59,
+            "title": "group-grass",
+            "file": "group-grass.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/group-grass.jpg",
+            "alt": "A diverse group of volunteers laughing together in a park"
+        },
+        {
+            "id": 58,
+            "title": "teens-laptops",
+            "file": "teens-laptops.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/teens-laptops.jpg",
+            "alt": "A mentor helping two teens on laptops"
+        },
+        {
+            "id": 55,
+            "title": "serving-soup",
+            "file": "serving-soup.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/serving-soup.jpg",
+            "alt": "A volunteer serving soup with a ladle"
+        },
+        {
+            "id": 56,
+            "title": "friends-park",
+            "file": "friends-park.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/friends-park.jpg",
+            "alt": "Neighbors greeting and hugging outdoors"
+        },
+        {
+            "id": 57,
+            "title": "food-box",
+            "file": "food-box.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/food-box.jpg",
+            "alt": "Handing over a box of food"
+        },
+        {
+            "id": 54,
+            "title": "meal-share",
+            "file": "meal-share.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/meal-share.jpg",
+            "alt": "People sharing bread and a meal around a table"
+        },
+        {
+            "id": 53,
+            "title": "hands-unity",
+            "file": "hands-unity.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/hands-unity.jpg",
+            "alt": "A diverse group of neighbors placing their hands together in a gesture of unity."
+        },
+        {
+            "id": 51,
+            "title": "volunteers-group",
+            "file": "volunteers-group.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/volunteers-group.jpg",
+            "alt": "Four smiling volunteers in matching volunteer t-shirts standing by a van."
+        },
+        {
+            "id": 47,
+            "title": "furniture-fresh-start",
+            "file": "furniture-fresh-start.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/furniture-fresh-start.jpg",
+            "alt": "A sunlit apartment window with moving boxes and a plant, representing a family's fresh start."
+        },
+        {
+            "id": 45,
+            "title": "food-donations",
+            "file": "food-donations.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/food-donations.jpg",
+            "alt": "Volunteers sorting canned goods and bread into bins for a community food program."
+        },
+        {
+            "id": 43,
+            "title": "mural-photo",
+            "file": "mural-photo.jpg",
+            "url": "https://taum.org/wp-content/uploads/2026/09/mural-photo.jpg",
+            "alt": "The TAUM building on Second Street in Troy, with a bright mural of birds building a nest together."
+        }
+    ]
+}
