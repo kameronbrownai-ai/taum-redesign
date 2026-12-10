@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TAUM: scan for the website</title>
+<style>
+  @page{size:letter;margin:0}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:'Nunito Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    color:#20264C;
+    -webkit-print-color-adjust:exact;print-color-adjust:exact;
+    /* centre the page in whatever window it is opened in */
+    background:#E6E2D6;
+    min-height:100vh;
+    padding:24px 16px;
+  }
+  .sheet{
+    width:8.5in;height:11in;padding:0.7in 0.8in;
+    margin:0 auto;
+    background:#FBF7EC;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;
+    box-shadow:0 10px 36px rgba(32,38,76,.22);
+  }
+  /* shrink to fit a narrow window, still centred; printing is unaffected */
+  @media screen and (max-width:950px){ body{padding:16px} .sheet{zoom:.80} }
+  @media screen and (max-width:780px){ .sheet{zoom:.64} }
+  @media screen and (max-width:620px){ body{padding:10px} .sheet{zoom:.50} }
+  @media screen and (max-width:480px){ .sheet{zoom:.38} }
+  .kicker{
+    font-size:15pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    color:#1F6E82;margin:0 0 10px;
+  }
+  h1{
+    font-family:Fraunces,Georgia,serif;font-size:46pt;line-height:1.04;
+    margin:0 0 14px;color:#2A3060;max-width:9in;
+  }
+  .lede{font-size:16pt;color:#4A5185;margin:0 0 34px;max-width:6in;line-height:1.35}
+
+  .qrwrap{
+    background:#fff;border:3px solid #2A3060;border-radius:22px;
+    padding:26px;line-height:0;
+  }
+  .qrwrap img{width:3.5in;height:3.5in;display:block;image-rendering:pixelated}
+
+  .url{
+    font-family:Fraunces,Georgia,serif;font-size:34pt;font-weight:700;
+    color:#2A3060;margin:26px 0 6px;letter-spacing:.01em;
+  }
+  .how{font-size:13.5pt;color:#4A5185;margin:0 0 30px}
+
+  .facts{
+    display:flex;gap:16px;width:100%;max-width:6.6in;
+  }
+  .fact{
+    flex:1;background:#fff;border-radius:12px;padding:12px 10px;
+    border-top:5px solid #F0765C;
+  }
+  .fact b{display:block;font-size:12.5pt;color:#2A3060;margin-bottom:2px}
+  .fact span{font-size:10.5pt;color:#4A5185}
+  .fact:nth-child(2){border-top-color:#7C8C3F}
+  .fact:nth-child(3){border-top-color:#A24E97}
+
+  .foot{margin-top:28px;font-size:11.5pt;color:#4A5185}
+  .foot b{color:#2A3060}
+
+  @media print{
+    body{background:#FBF7EC;padding:0;min-height:0}
+    .sheet{box-shadow:none;zoom:1;width:8.5in;height:11in}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <p class="kicker">Troy Area United Ministries</p>
+  <h1>Everything we do,<br>on your phone.</h1>
+  <p class="lede">Meals, furniture, programs, hours, and how to get help.</p>
+
+  <div class="qrwrap">
+    <img src="taum-qr-black.png" alt="QR code for taum.org">
+  </div>
+
+  <div class="url">taum.org</div>
+  <p class="how">Point your camera at the square. No app needed.</p>
+
+  <div class="facts">
+    <div class="fact"><b>Free meals</b><span>Two every week</span></div>
+    <div class="fact"><b>Furniture</b><span>Beds and basics, delivered</span></div>
+    <div class="fact"><b>Programs</b><span>For teens, families and neighbors</span></div>
+  </div>
+
+  <p class="foot"><b>392 Second Street, Troy, NY</b> &nbsp;&middot;&nbsp; (518) 274-5920</p>
+
+</div>
+</body>
+</html>
