@@ -58,9 +58,11 @@ function taum_option_fields() {
 		'campaign_on'    => array( 'Show the campaign section', '1', 'checkbox', 'campaign' ),
 		'campaign_kicker'=> array( 'Kicker', '2026 · Our 40th year', 'text', 'campaign' ),
 		'campaign_title' => array( 'Heading', 'Forty years. Forty flames. One neighborhood.', 'text', 'campaign' ),
-		'campaign_text'  => array( 'Paragraph', 'TAUM turns 40 this year, and we\'re celebrating all year long. We\'re looking for forty friends (people, families, congregations, businesses) to each "light a candle" by hosting something for the community: a dinner party, a movie night, a garden build, an ice cream social, a fresh coat of paint on a wall that needs it.', 'textarea', 'campaign' ),
+		'campaign_text'  => array( 'Paragraph', 'TAUM turns 40 this year, and we\'re celebrating all year long. We\'re looking for forty friends (people, families, congregations, businesses) to each "light a candle" by hosting something for the community: a dinner party, a movie night, a garden build, an ice cream social, a fresh coat of paint on a wall that needs it. Not up for hosting? Give $40 for our 40 years and we\'ll put it straight to work in the neighborhood.', 'textarea', 'campaign' ),
 		'campaign_btn'   => array( 'Button text', 'Light a flame', 'text', 'campaign' ),
 		'campaign_url'   => array( 'Button link', 'https://docs.google.com/forms/d/e/1FAIpQLSc3lvfd-69c7KV95N8lchVQaoVPV_EZ4qFsUpPTWqsr_oxoLA/viewform', 'url', 'campaign' ),
+		'campaign_btn2'  => array( 'Second button text (leave blank to hide it)', 'Give $40', 'text', 'campaign' ),
+		'campaign_url2'  => array( 'Second button link', '/donate/', 'url', 'campaign' ),
 		'campaign_badge' => array( 'Badge number', '40', 'text', 'campaign' ),
 		'campaign_badge_text' => array( 'Badge caption', 'years of showing up|for the people of Troy', 'text', 'campaign' ),
 
@@ -92,16 +94,23 @@ function taum_option_sections() {
 }
 
 add_action( 'customize_register', function ( $wp_customize ) {
+	// Panels and sections default to edit_theme_options, which an Editor does
+	// not have. Without these two lines the whole TAUM Info panel is invisible
+	// to Abby even though every setting inside it is set to edit_pages, which
+	// she does have. Found 9 December 2026: it had been unreachable for her
+	// since launch.
 	$wp_customize->add_panel( 'taum_info', array(
 		'title'       => __( 'TAUM Info', 'taum' ),
 		'description' => __( 'Facts that appear across the site. Change them here once.', 'taum' ),
 		'priority'    => 1,
+		'capability'  => 'edit_pages',
 	) );
 
 	foreach ( taum_option_sections() as $id => $label ) {
 		$wp_customize->add_section( 'taum_' . $id, array(
-			'title' => $label,
-			'panel' => 'taum_info',
+			'title'      => $label,
+			'panel'      => 'taum_info',
+			'capability' => 'edit_pages',
 		) );
 	}
 
