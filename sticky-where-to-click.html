@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Where the Sticky checkbox is</title>
+<meta name="claude:search" content="A two-step illustration of the WordPress 7.1 post editor showing how to put a post on the site homepage. Step one draws the editor's right-hand settings panel with the Status row circled. Step two draws the Status and visibility popover that opens, with the Sticky checkbox circled. Built as a drawing of the admin screen, not a photograph, for a non-technical site editor.">
+<style>
+  :root{
+    --cream:#FBF7EC;--ink:#20264C;--indigo:#2A3060;--indigo-soft:#4A5185;
+    --coral:#F0765C;--coral-dark:#B84326;--olive-pale:#EEF1DB;--olive-deep:#5E6B2C;
+    --wp-blue:#3858e9;--wp-line:#dcdcde;--wp-grey:#50575e;--wp-dark:#1e1e1e;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;padding:28px 18px;background:#E6E2D6;color:var(--ink);
+    font-family:'Nunito Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    font-size:14px;line-height:1.45;
+  }
+  .wrap{max-width:1180px;margin:0 auto}
+  h1{font-family:Fraunces,Georgia,serif;font-size:27px;margin:0 0 4px;color:var(--indigo)}
+  .sub{margin:0 0 22px;color:var(--indigo-soft);font-size:14.5px;max-width:62em}
+
+  .steps{display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
+  .step{flex:1 1 440px;min-width:330px;background:#fff;border-radius:14px;
+    padding:16px 18px 18px;box-shadow:0 6px 22px rgba(32,38,76,.12)}
+  .step h2{font-family:Fraunces,Georgia,serif;font-size:19px;margin:0 0 3px;color:var(--indigo);
+    display:flex;align-items:center;gap:9px}
+  .num{display:inline-flex;align-items:center;justify-content:center;
+    width:27px;height:27px;border-radius:50%;background:var(--coral);color:#fff;
+    font-family:inherit;font-size:15px;font-weight:700;flex:0 0 auto}
+  .step .say{margin:0 0 13px;color:var(--indigo-soft);font-size:13.5px}
+
+  /* ---- drawn WordPress UI ---- */
+  .ui{border:1px solid var(--wp-line);border-radius:8px;overflow:hidden;background:#fff;
+    font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--wp-dark)}
+  .ui .topbar{display:flex;align-items:center;justify-content:space-between;
+    padding:7px 10px;border-bottom:1px solid var(--wp-line);background:#fff}
+  .ui .topbar .left{display:flex;gap:7px;align-items:center;color:var(--wp-grey);font-size:12px}
+  .ui .topbar .btn{background:var(--wp-blue);color:#fff;border-radius:4px;
+    padding:4px 12px;font-size:12px;font-weight:600}
+  .ui .topbar .gear{border:1px solid var(--wp-line);border-radius:4px;padding:3px 7px;font-size:13px}
+
+  .ui .split{display:flex;min-height:286px}
+  .canvas{flex:1;padding:16px 14px;background:#fff;border-right:1px solid var(--wp-line)}
+  .canvas .ptitle{font-size:16px;font-weight:700;margin-bottom:11px;color:#1e1e1e;line-height:1.3}
+  .canvas .ln{height:7px;background:#ececed;border-radius:4px;margin-bottom:7px}
+
+  .side{width:232px;flex:0 0 232px;background:#fff;font-size:12.5px}
+  .tabs{display:flex;border-bottom:1px solid var(--wp-line)}
+  .tabs div{flex:1;text-align:center;padding:8px 0;color:var(--wp-grey);font-size:12.5px}
+  .tabs .sel{color:var(--wp-dark);font-weight:700;box-shadow:inset 0 -2px 0 var(--wp-blue)}
+  .srow{display:flex;justify-content:space-between;gap:8px;align-items:center;
+    padding:8px 11px;border-bottom:1px solid #f0f0f1;position:relative}
+  .srow .k{color:var(--wp-grey)}
+  .srow .v{color:var(--wp-dark);font-weight:600;text-align:right}
+  .panelrow{padding:9px 11px;border-bottom:1px solid #f0f0f1;color:var(--wp-dark);font-weight:600}
+  .panelrow span{float:right;color:var(--wp-grey);font-weight:400}
+
+  /* the popover drawn over the sidebar */
+  .pop{border:1px solid var(--wp-line);border-radius:8px;background:#fff;
+    box-shadow:0 8px 26px rgba(0,0,0,.16);padding:11px 13px;margin:10px 11px 12px}
+  .pop .ph{font-size:13px;font-weight:700;margin-bottom:9px;color:var(--wp-dark)}
+  .pop .frow{padding:7px 0;border-top:1px solid #f0f0f1;font-size:12.5px}
+  .pop .frow:first-of-type{border-top:0}
+  .pop .cb{display:flex;gap:8px;align-items:flex-start;position:relative;padding:7px 4px}
+  .pop .box{width:15px;height:15px;border:1.5px solid #949494;border-radius:3px;flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;font-size:11px;color:#fff;
+    background:var(--wp-blue);border-color:var(--wp-blue)}
+  .pop .cb b{font-size:12.5px}
+  .pop .cb .help{display:block;color:var(--wp-grey);font-size:11.5px;font-weight:400;margin-top:1px}
+
+  /* the orange ring */
+  .ring{position:relative}
+  .ring::after{content:"";position:absolute;left:-5px;right:-5px;top:-5px;bottom:-5px;
+    border:3px solid var(--coral);border-radius:22px;pointer-events:none}
+
+  .note{margin-top:13px;padding:9px 12px;border-radius:8px;background:var(--olive-pale);
+    color:var(--olive-deep);font-size:12.5px}
+  .warn{margin-top:13px;padding:9px 12px;border-radius:8px;background:#FBE7DC;
+    color:var(--coral-dark);font-size:12.5px;font-weight:700}
+  footer{max-width:1180px;margin:20px auto 0;color:var(--indigo-soft);font-size:12.5px;
+    border-top:1px solid #cfcabd;padding-top:11px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Putting a post on the homepage: the two clicks</h1>
+  <p class="sub">Start by opening a post: <b>Posts</b> in the left menu, then click the
+  post's name. The thing you are looking for is not in the Posts menu, it is
+  inside the post.</p>
+
+  <div class="steps">
+
+    <!-- STEP 1 -->
+    <div class="step">
+      <h2><span class="num">1</span> Click the word "Published"</h2>
+      <p class="say">That strip down the right side is the settings panel. If you
+      do not see it, click the icon at the top right to open it. Make sure the
+      <b>Post</b> tab is chosen, not Block.</p>
+
+      <div class="ui">
+        <div class="topbar">
+          <div class="left">&#8592; &nbsp; Post</div>
+          <div style="display:flex;gap:7px;align-items:center">
+            <div class="gear">&#9881;</div>
+            <div class="btn">Update</div>
+          </div>
+        </div>
+        <div class="split">
+          <div class="canvas">
+            <div class="ptitle">Sixteen teens finished Tech for Teens this summer</div>
+            <div class="ln" style="width:97%"></div>
+            <div class="ln" style="width:92%"></div>
+            <div class="ln" style="width:99%"></div>
+            <div class="ln" style="width:70%"></div>
+            <div class="ln" style="width:95%;margin-top:14px"></div>
+            <div class="ln" style="width:88%"></div>
+            <div class="ln" style="width:54%"></div>
+          </div>
+          <div class="side">
+            <div class="tabs"><div class="sel">Post</div><div>Block</div></div>
+            <div class="srow"><span class="k">Author</span><span class="v">Abby</span></div>
+            <div class="srow ring"><span class="k">Status</span><span class="v">Published</span></div>
+            <div class="srow"><span class="k">Publish</span><span class="v">Dec 8, 2026</span></div>
+            <div class="srow"><span class="k">Link</span><span class="v">taum.org/&hellip;</span></div>
+            <div class="panelrow">Featured image <span>&#9662;</span></div>
+            <div class="panelrow">Excerpt <span>&#9662;</span></div>
+            <div class="panelrow">Categories <span>&#9662;</span></div>
+            <div class="panelrow">Revisions <span>&#9662;</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="note">The row says <b>Status</b> on the left and <b>Published</b>
+      on the right. Click the word <b>Published</b>. Nothing about it looks
+      clickable. It is.</div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step">
+      <h2><span class="num">2</span> Tick "Sticky", then Update</h2>
+      <p class="say">A small panel opens on top, headed
+      <b>Status &amp; visibility</b>. The checkbox you want is the last thing
+      in it.</p>
+
+      <div class="ui">
+        <div class="topbar">
+          <div class="left">&#8592; &nbsp; Post</div>
+          <div style="display:flex;gap:7px;align-items:center">
+            <div class="gear">&#9881;</div>
+            <div class="btn ring">Update</div>
+          </div>
+        </div>
+        <div class="split">
+          <div class="canvas">
+            <div class="ptitle">Sixteen teens finished Tech for Teens this summer</div>
+            <div class="ln" style="width:97%"></div>
+            <div class="ln" style="width:92%"></div>
+            <div class="ln" style="width:99%"></div>
+            <div class="ln" style="width:70%"></div>
+            <div class="ln" style="width:95%;margin-top:14px"></div>
+            <div class="ln" style="width:88%"></div>
+            <div class="ln" style="width:54%"></div>
+          </div>
+          <div class="side">
+            <div class="tabs"><div class="sel">Post</div><div>Block</div></div>
+            <div class="srow"><span class="k">Author</span><span class="v">Abby</span></div>
+            <div class="pop">
+              <div class="ph">Status &amp; visibility</div>
+              <div class="frow">Published</div>
+              <div class="frow">Private</div>
+              <div class="frow">Password protected</div>
+              <div class="cb ring">
+                <span class="box">&#10003;</span>
+                <span><b>Sticky</b>
+                  <span class="help">Pin this post to the top of the blog.</span></span>
+              </div>
+            </div>
+            <div class="panelrow">Featured image <span>&#9662;</span></div>
+            <div class="panelrow">Excerpt <span>&#9662;</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="warn">Then click <b>Update</b>, top right. Ticking the box on
+      its own does not save anything.</div>
+    </div>
+
+  </div>
+
+  <footer>
+    <b>One more rule.</b> Only the two newest ticked posts appear in "What's
+    growing at TAUM" on the homepage. When you stick a new one, open an old one
+    and untick it, or the new one will not show.
+    <br><br>
+    This is a drawing of the screen, not a photograph of it, so small details
+    like the order of the rows may sit differently on the day. The two words
+    that matter, <b>Published</b> and <b>Sticky</b>, are exactly as WordPress
+    writes them on this site.
+  </footer>
+
+</div>
+</body>
+</html>

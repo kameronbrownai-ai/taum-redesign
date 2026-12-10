@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="TAUM Update the site admin screen mockup, option A, single WordPress screen for Abby">
+<title>TAUM: "Update the site" screen, mockup</title>
+<style>
+  :root{
+    --ink:#20264C; --indigo:#2A3060; --indigo2:#4A5185;
+    --coral:#F0765C; --cream:#FBF7EC; --sage:#7C8C3F;
+    --sky:#7AD4E8; --palesky:#DCF2F8;
+    --wpbg:#1d2327; --wpline:#c3c4c7; --wpgrey:#f0f0f1; --wptext:#3c434a; --wpmuted:#646970;
+    --wpblue:#2271b1;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#8a8f98;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--wptext);padding:26px 18px}
+
+  .note{max-width:1180px;margin:0 auto 18px;background:var(--cream);border-left:5px solid var(--coral);
+        border-radius:6px;padding:13px 17px;color:var(--ink);font-size:13.5px}
+  .note b{color:var(--indigo)}
+
+  .frame{max-width:1180px;margin:0 auto;background:var(--wpgrey);border-radius:7px;overflow:hidden;
+         box-shadow:0 14px 44px rgba(16,20,40,.34)}
+
+  /* admin bar */
+  .abar{background:#1d2327;color:#c3c4c7;height:32px;display:flex;align-items:center;
+        padding:0 12px;font-size:13px;gap:16px}
+  .abar .site{color:#fff;font-weight:500}
+  .abar .right{margin-left:auto;display:flex;gap:14px;align-items:center}
+  .av{width:18px;height:18px;border-radius:50%;background:var(--indigo2);display:inline-block}
+
+  .body{display:flex;min-height:720px}
+
+  /* sidebar */
+  .side{width:186px;background:var(--wpbg);flex:none;padding:6px 0;color:#f0f0f1}
+  .side a{display:flex;gap:8px;align-items:center;padding:8px 10px;color:#f0f0f1;
+          text-decoration:none;font-size:13.4px;line-height:1.2}
+  .side a .ic{width:17px;text-align:center;opacity:.72;font-size:13px}
+  .side a.on{background:var(--wpblue);color:#fff;font-weight:600;position:relative}
+  .side a.on .ic{opacity:1}
+  .side a.on::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:#fff}
+  .side .sep{height:1px;background:#3c434a;margin:7px 0}
+  .side .new{margin-left:auto;background:var(--coral);color:#fff;font-size:9.5px;font-weight:700;
+             padding:1.5px 5px;border-radius:9px;letter-spacing:.04em}
+
+  /* main */
+  .main{flex:1;padding:22px 26px 40px;min-width:0}
+  h1.wp{font-size:23px;font-weight:400;color:#1d2327;margin:0 0 3px}
+  .sub{color:var(--wpmuted);font-size:13.5px;margin:0 0 20px;max-width:640px}
+
+  .card{background:#fff;border:1px solid var(--wpline);border-radius:4px;margin-bottom:13px;
+        box-shadow:0 1px 1px rgba(0,0,0,.04)}
+  .chead{display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:default}
+  .chead .n{width:23px;height:23px;flex:none;border-radius:50%;background:var(--indigo);color:#fff;
+            font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .chead h2{margin:0;font-size:15.5px;font-weight:600;color:#1d2327}
+  .chead .cnt{margin-left:auto;color:var(--wpmuted);font-size:12.5px}
+  .chead.open{border-bottom:1px solid #e4e5e7}
+  .cbody{padding:4px 16px 16px}
+
+  .row{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+  .f{flex:1 1 260px;min-width:0}
+  .f.wide{flex:1 1 100%}
+  label{display:block;font-size:13px;font-weight:600;color:#1d2327;margin-bottom:3px}
+  input[type=text],textarea,select{width:100%;padding:7px 9px;border:1px solid #8c8f94;border-radius:4px;
+        font:14px inherit;color:#2c3338;background:#fff}
+  textarea{min-height:74px;resize:vertical}
+  .where{font-size:11.8px;color:var(--wpmuted);margin-top:4px;display:flex;gap:5px;align-items:flex-start}
+  .where b{color:var(--sage);font-weight:700;flex:none}
+
+  .chk{display:flex;align-items:center;gap:7px;margin-top:13px;font-size:13.5px;color:#1d2327}
+  .chk input{width:15px;height:15px;margin:0}
+
+  .act{margin-top:16px;padding-top:13px;border-top:1px solid #f0f0f1;display:flex;align-items:center;gap:12px}
+  .btn{background:var(--wpblue);color:#fff;border:1px solid var(--wpblue);border-radius:3px;
+       padding:6px 15px;font-size:13.5px;font-weight:500;cursor:default}
+  .btn.big{background:var(--coral);border-color:#d9583c;padding:8px 20px;font-size:14.5px;font-weight:600}
+  .saved{color:var(--sage);font-size:12.8px;font-weight:600}
+
+  .shut{padding:11px 16px;color:var(--wpmuted);font-size:13px;border-top:1px solid #f0f0f1}
+  .shut b{color:#1d2327;font-weight:600}
+
+  .tip{background:var(--palesky);border:1px solid var(--sky);border-radius:4px;padding:10px 13px;
+       font-size:12.8px;color:var(--indigo);margin-top:13px}
+  .tip b{color:var(--ink)}
+
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .stat{flex:1 1 150px;background:#fafafa;border:1px solid #e4e5e7;border-radius:4px;padding:10px}
+  .stat input{padding:5px 7px;font-size:13px}
+  .stat .lab{font-size:11.5px;color:var(--wpmuted);margin-top:5px}
+
+  .legend{max-width:1180px;margin:20px auto 0;background:#fff;border-radius:7px;padding:18px 22px;
+          box-shadow:0 8px 26px rgba(16,20,40,.2)}
+  .legend h3{margin:0 0 10px;font-size:15px;color:var(--indigo)}
+  .legend ul{margin:0;padding-left:19px;font-size:13.4px;color:var(--wptext)}
+  .legend li{margin-bottom:6px}
+  .legend b{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<div class="note">
+  <b>Mockup, not a screenshot.</b> This is what Option A would look like: one screen in
+  WordPress called <b>Update the site</b>, holding the jobs Abby actually does. The field
+  values shown are the real ones on taum.org today. The grey notes under each box are the
+  point of the whole thing: they say where that fact appears, which the real WordPress admin
+  never tells her.
+</div>
+
+<div class="frame">
+
+  <div class="abar">
+    <span class="site">TAUM</span>
+    <span>Visit site</span>
+    <span>+ New</span>
+    <span class="right"><span>Howdy, Abby</span><span class="av"></span></span>
+  </div>
+
+  <div class="body">
+
+    <nav class="side">
+      <a href="#"><span class="ic">⌂</span>Dashboard</a>
+      <a href="#" class="on"><span class="ic">✎</span>Update the site<span class="new">NEW</span></a>
+      <div class="sep"></div>
+      <a href="#"><span class="ic">★</span>Posts</a>
+      <a href="#"><span class="ic">▦</span>Events</a>
+      <a href="#"><span class="ic">♣</span>Partners</a>
+      <div class="sep"></div>
+      <a href="#"><span class="ic">▣</span>Media</a>
+      <a href="#"><span class="ic">▤</span>Pages</a>
+      <a href="#"><span class="ic">☺</span>Profile</a>
+      <div class="sep"></div>
+      <a href="#"><span class="ic">?</span>How to update</a>
+    </nav>
+
+    <div class="main">
+      <h1 class="wp">Update the site</h1>
+      <p class="sub">Everything you normally need, on one page. Change what you need,
+         click the save button in that section. Nothing else on this page moves.</p>
+
+      <!-- 1 -->
+      <div class="card">
+        <div class="chead open">
+          <span class="n">1</span>
+          <h2>Meal and grocery times</h2>
+          <span class="cnt">Changing these updates every page at once</span>
+        </div>
+        <div class="cbody">
+          <div class="row">
+            <div class="f">
+              <label>Monday meal</label>
+              <input type="text" value="Monday evenings, 5:45 to 6:30 pm">
+              <div class="where"><b>Shows on</b> Home, Food, Contact, and in Google results</div>
+            </div>
+            <div class="f">
+              <label>Thursday meal</label>
+              <input type="text" value="Thursdays, 12 to 1 pm, or until the food runs out">
+              <div class="where"><b>Shows on</b> Home, Food, Contact, and in Google results</div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="f">
+              <label>Groceries</label>
+              <input type="text" value="Thursdays, 12 to 1 pm, or until the food runs out">
+              <div class="where"><b>Shows on</b> Food, Get involved</div>
+            </div>
+            <div class="f">
+              <label>Community fridge</label>
+              <input type="text" value="24 hours a day, every day">
+              <div class="where"><b>Shows on</b> Home, Food</div>
+            </div>
+          </div>
+          <div class="act">
+            <span class="btn">Save meal times</span>
+            <span class="saved">✓ Saved a moment ago</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="card">
+        <div class="chead open">
+          <span class="n">2</span>
+          <h2>Post news</h2>
+          <span class="cnt">Two newest posts show on the homepage by themselves</span>
+        </div>
+        <div class="cbody">
+          <div class="row">
+            <div class="f wide">
+              <label>Headline</label>
+              <input type="text" placeholder="Sixteen teens finished Tech for Teens this summer">
+            </div>
+          </div>
+          <div class="row">
+            <div class="f wide">
+              <label>What happened</label>
+              <textarea placeholder="A few sentences is plenty. Write it the way you would tell someone in the hallway."></textarea>
+            </div>
+          </div>
+          <div class="row">
+            <div class="f">
+              <label>Photo, if you have one</label>
+              <input type="text" value="" placeholder="Choose a photo">
+              <div class="where"><b>Optional</b> the post works fine without one</div>
+            </div>
+            <div class="f">
+              <label>&nbsp;</label>
+              <div class="chk"><input type="checkbox"> Keep this on the homepage even after newer posts</div>
+              <div class="where"><b>Leave unticked</b> unless you want it to stay put</div>
+            </div>
+          </div>
+          <div class="act">
+            <span class="btn big">Post it</span>
+            <span style="font-size:12.8px;color:var(--wpmuted)">Goes live right away. You can edit or undo it afterwards.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="card">
+        <div class="chead open">
+          <span class="n">3</span>
+          <h2>Contact and hours</h2>
+        </div>
+        <div class="cbody">
+          <div class="row">
+            <div class="f">
+              <label>Phone</label>
+              <input type="text" value="(518) 274-5920">
+              <div class="where"><b>Shows on</b> every page footer, Contact, Google results</div>
+            </div>
+            <div class="f">
+              <label>Office hours</label>
+              <input type="text" value="Monday, Wednesday and Thursday, 10 am to 4 pm">
+              <div class="where"><b>Shows on</b> Contact, Home, Google results</div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="f">
+              <label>Street address</label>
+              <input type="text" value="392 2nd Street">
+            </div>
+            <div class="f">
+              <label>Town, state, ZIP</label>
+              <input type="text" value="Troy, NY 12180">
+            </div>
+          </div>
+          <div class="act"><span class="btn">Save contact details</span></div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="card">
+        <div class="chead open">
+          <span class="n">4</span>
+          <h2>Impact numbers</h2>
+          <span class="cnt">The four big figures on the homepage</span>
+        </div>
+        <div class="cbody">
+          <div class="stats">
+            <div class="stat">
+              <input type="text" value="2000+">
+              <div class="lab">neighbors served every year</div>
+            </div>
+            <div class="stat">
+              <input type="text" value="11000+">
+              <div class="lab">meals shared from our kitchen last year</div>
+            </div>
+            <div class="stat">
+              <input type="text" value="300+">
+              <div class="lab">households furnished last year</div>
+            </div>
+            <div class="stat">
+              <input type="text" value="16">
+              <div class="lab">teens in Tech for Teens each summer</div>
+            </div>
+          </div>
+          <div class="tip"><b>Once a year is plenty.</b> Update these when the annual report numbers are final.</div>
+          <div class="act"><span class="btn">Save numbers</span></div>
+        </div>
+      </div>
+
+      <!-- collapsed -->
+      <div class="card">
+        <div class="chead"><span class="n">5</span><h2>Add an event</h2>
+          <span class="cnt">Click to open</span></div>
+        <div class="shut">Date, time, place and a sign-up link. Tick <b>Happens every week</b> for the
+          standing ones. Events take themselves off the site the day after they happen.</div>
+      </div>
+
+      <div class="card">
+        <div class="chead"><span class="n">6</span><h2>The 40th anniversary block</h2>
+          <span class="cnt">Click to open</span></div>
+        <div class="shut">The coral band on the homepage. Has an <b>off switch</b>, so when the
+          campaign ends you turn it off instead of deleting it.</div>
+      </div>
+
+      <div class="card">
+        <div class="chead"><span class="n">7</span><h2>Add a staff headshot</h2>
+          <span class="cnt">Click to open</span></div>
+        <div class="shut">Drop the photo in, type the person's name. It appears on the
+          About page by itself.</div>
+      </div>
+
+      <div class="card">
+        <div class="chead"><span class="n">8</span><h2>Forms and links</h2>
+          <span class="cnt">Click to open</span></div>
+        <div class="shut">Donate, newsletter, volunteer, garden, Forty Flames. Change a link here
+          and every button pointing at it follows.</div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="legend">
+  <h3>What makes this different from the WordPress she has now</h3>
+  <ul>
+    <li><b>One screen, eight jobs.</b> No hunting through Posts, Pages, Events, the Customizer and Media.</li>
+    <li><b>Every box says where it shows up.</b> That is the thing she cannot currently find out without asking you.</li>
+    <li><b>The hidden sticky checkbox is gone.</b> It becomes a plain sentence on the Post news form, and posting alone is enough.</li>
+    <li><b>Saving is per section.</b> She cannot break part four by editing part one, which is most of the fear.</li>
+    <li><b>Nothing new to log into, nothing new to pay for.</b> It is a page in the site she already has, so it works the same from any computer.</li>
+    <li><b>Her old admin stays put.</b> Anything unusual, you still have the full WordPress underneath.</li>
+  </ul>
+</div>
+
+</body>
+</html>

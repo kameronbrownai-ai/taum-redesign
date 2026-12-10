@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TAUM website cheat sheet</title>
+<meta name="claude:search" content="A one page printable cheat sheet for the person who updates the TAUM website in WordPress. Numbered cards give short step by step instructions built around the Update the site screen: change a fact, post news and choose where it appears, move or remove a post, add an event, change the words on a page, add a staff headshot, add a partner, and undo a mistake with Revisions. Styled in the site's cream, indigo and coral palette. Like a quick reference card or desk reference you tape next to the computer.">
+<style>
+  :root{
+    --cream:#FBF7EC; --cream-deep:#F4EFD9; --aqua-pale:#DCF2F8;
+    --coral-dark:#B84326; --peach-pale:#FBE7DC; --magenta-deep:#7E3A76;
+    --indigo:#2A3060; --indigo-soft:#4A5185; --ink:#20264C;
+    --olive-deep:#5E6B2C; --olive-pale:#EEF1DB; --teal-deep:#1F6E82; --white:#fff;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:22px;
+    font-family:'Nunito Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+    background:var(--cream); color:var(--ink);
+    font-size:12.5px; line-height:1.45;
+  }
+  header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+    border-bottom:3px solid var(--indigo);padding-bottom:9px;margin-bottom:14px}
+  h1{font-family:Fraunces,Georgia,serif;font-size:25px;margin:0;color:var(--indigo)}
+  header p{margin:0;color:var(--indigo-soft);font-size:12px}
+  header .url{margin-left:auto;font-weight:800;color:var(--teal-deep);font-size:12px}
+
+  .cols{column-count:2;column-gap:16px}
+  .card{
+    break-inside:avoid; background:var(--white);
+    border:1.5px solid var(--cream-deep); border-left:6px solid var(--indigo);
+    border-radius:10px; padding:11px 13px; margin:0 0 12px;
+  }
+  .card h2{
+    font-family:Fraunces,Georgia,serif; font-size:15px; margin:0 0 3px; color:var(--indigo);
+  }
+  .card .what{margin:0 0 7px;color:var(--indigo-soft);font-size:11.5px}
+  ol{margin:0;padding-left:17px}
+  ul.plain{margin:0;padding-left:15px}
+  li{margin-bottom:3px}
+  b{color:var(--ink)}
+  .k{
+    display:inline-block;background:var(--aqua-pale);border:1px solid #AEDDE9;
+    border-radius:4px;padding:0 5px;font-weight:800;color:var(--teal-deep);
+    font-size:11.5px;white-space:nowrap;
+  }
+  .tip{margin:7px 0 0;padding:6px 9px;background:var(--olive-pale);
+    border-radius:7px;font-size:11px;color:var(--olive-deep)}
+  .stop{margin:7px 0 0;padding:6px 9px;background:var(--peach-pale);
+    border-radius:7px;font-size:11px;color:var(--coral-dark);font-weight:700}
+
+  .c-start{border-left-color:var(--indigo);background:var(--aqua-pale)}
+  .c-fact{border-left-color:var(--teal-deep)}
+  .c-fact h2{color:var(--teal-deep)}
+  .c-news{border-left-color:var(--magenta-deep)}
+  .c-news h2{color:var(--magenta-deep)}
+  .c-page{border-left-color:var(--coral-dark)}
+  .c-page h2{color:var(--coral-dark)}
+  .c-undo{border-left-color:var(--olive-deep);background:var(--olive-pale)}
+  .c-undo h2{color:var(--olive-deep)}
+
+  .rules{break-inside:avoid;background:var(--indigo);color:var(--cream);
+    border-radius:10px;padding:11px 14px;margin:0 0 12px}
+  .rules h2{font-family:Fraunces,Georgia,serif;font-size:15px;margin:0 0 5px;color:var(--white)}
+  .rules p{margin:0 0 5px;font-size:11.5px}
+  .rules p:last-child{margin-bottom:0}
+  .rules .k{background:rgba(255,255,255,.17);border-color:rgba(255,255,255,.3);color:#fff}
+  /* Without this the bold lead-ins inherit the dark global b colour and
+     vanish against the indigo panel. */
+  .rules b{color:#fff}
+
+  footer{margin-top:4px;border-top:2px solid var(--cream-deep);padding-top:8px;
+    font-size:11px;color:var(--indigo-soft)}
+
+  @media print{
+    @page{margin:9mm}
+    body{padding:0;background:#fff;font-size:9.5px;line-height:1.26}
+    h1{font-size:18px}
+    header{padding-bottom:4px;margin-bottom:6px}
+    .cols{column-gap:12px}
+    .card{padding:6px 8px;margin-bottom:5px}
+    ol,ul.plain{padding-left:14px} li{margin-bottom:1px}
+    .card h2{font-size:12.5px}
+    .card .what{font-size:9.4px;margin-bottom:4px}
+    .tip,.stop{font-size:9.4px;padding:4px 6px;margin-top:4px}
+    .k{font-size:9.5px}
+    .rules{padding:8px 11px;margin-bottom:8px}
+    .rules h2{font-size:13px}
+    .rules p{font-size:9.5px}
+    footer{font-size:9.5px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>TAUM website: how to do the usual things</h1>
+  <p>Keep this by the computer.</p>
+  <span class="url">taum.org/wp-admin</span>
+</header>
+
+<div class="cols">
+
+  <div class="card c-start">
+    <h2>Start here, every time</h2>
+    <p class="what">Almost everything lives on one page now.</p>
+    <ol>
+      <li>Go to <b>taum.org/wp-admin</b> and log in.</li>
+      <li>In the dark menu down the left, click
+        <span class="k">Update the site</span></li>
+    </ol>
+    <div class="tip">If you are not sure where something is, start there.</div>
+  </div>
+
+  <div class="card c-fact">
+    <h2>1. Change a fact</h2>
+    <p class="what">A meal time, the phone number, office hours. These appear in
+      a dozen places. Change it once here and all of them change.</p>
+    <ol>
+      <li>Open <span class="k">Update the site</span></li>
+      <li>Find the section it belongs to: <b>Meal and grocery times</b>,
+        <b>Contact and hours</b>, <b>Impact numbers</b> or <b>Forms and links</b>.</li>
+      <li>Type the new wording straight into the box.</li>
+      <li>Click <span class="k">Save this section</span></li>
+    </ol>
+    <div class="tip">Under every box is a grey line telling you where that fact
+      shows up, so you can see what a change will affect before you make it.</div>
+  </div>
+
+  <div class="card c-news">
+    <h2>2. Post news</h2>
+    <p class="what">Something happened and you want people to know.</p>
+    <ol>
+      <li>Open <span class="k">Update the site</span>, section <b>Post news</b>.</li>
+      <li>Type a <b>headline</b>.</li>
+      <li>Type <b>what happened</b>. A few sentences is plenty. Leave a blank
+        line between paragraphs.</li>
+      <li>Add a photo if you have one. Optional.</li>
+      <li>Click <span class="k">Post it</span></li>
+    </ol>
+    <div class="tip">Write it the way you would tell someone in the hallway.
+      Plain and specific beats formal.</div>
+  </div>
+
+  <div class="card c-news">
+    <h2>3. Where the post will appear</h2>
+    <p class="what">Before you click Post it, the form tells you where it is
+      going.</p>
+    <p style="margin:0 0 5px"><b>Always, automatically:</b></p>
+    <ul class="plain">
+      <li>Its own page, with a link you can send people.</li>
+      <li>The <b>News</b> page, at the top.</li>
+    </ul>
+    <p style="margin:6px 0 4px"><b>The homepage is the only choice.</b> Pick one:</p>
+    <ul class="plain">
+      <li><b>Put it on the homepage.</b> The usual one.</li>
+      <li><b>Keep it there.</b> Newer posts will not push it off.</li>
+      <li><b>Keep it off.</b> Still on the News page, just not the front.</li>
+    </ul>
+    <div class="tip">The homepage holds two posts and picks your newest two by
+      itself. Most of the time you just post and you are done.</div>
+  </div>
+
+  <div class="card c-news">
+    <h2>4. Move or remove a post</h2>
+    <p class="what">Change the order, or take one down.</p>
+    <ol>
+      <li>Open <span class="k">Update the site</span>, section
+        <b>Your news posts</b>.</li>
+      <li>Every post is listed. Use <b>Up</b> or <b>Down</b> to change the order.</li>
+      <li>Use <b>Remove</b> to take one off the site.</li>
+    </ol>
+    <div class="tip">Remove puts it in the Trash for 30 days, it does not destroy
+      it. Call if you need one back.</div>
+    <div class="stop">If a post says <b>pinned, but two newer pinned posts are
+      ahead</b>, that is why it is not on the front. Unpin one of the others.</div>
+  </div>
+
+  <div class="card">
+    <h2>5. Events: add, move, remove</h2>
+    <p class="what">Something with a date, or something that happens weekly.</p>
+    <ol>
+      <li>To add: <span class="k">Update the site</span>, section
+        <b>Add an event</b>. Type what it is called.</li>
+      <li>One-off? Give the <b>date</b>. Every week? Tick
+        <b>This happens every week</b> and type the day instead.</li>
+      <li>Add the time, the place, and a sign-up link if there is one, then
+        <span class="k">Add the event</span></li>
+      <li>To move or remove: section <b>Your events</b> just below.
+        Weekly ones have <b>Up</b> and <b>Down</b>. <b>Remove</b> is on every row.</li>
+    </ol>
+    <div class="tip">One-off events sort by date on their own, so they have no
+      arrows. To move one, change its date. Past events come off the site by
+      themselves.</div>
+  </div>
+
+  <div class="card c-page">
+    <h2>6. Change the words on a page</h2>
+    <p class="what">The paragraphs on Food, About, Programs and so on. This one
+      is not on the Update screen.</p>
+    <ol>
+      <li>Left menu: <span class="k">Pages</span></li>
+      <li>Hover the page you want, click <b>Edit</b>.</li>
+      <li>Click into the text and change it, like a document.</li>
+      <li>Click <span class="k">Update</span> top right.</li>
+    </ol>
+    <div class="stop">The one rule: change words <u>inside</u> the coloured
+      boxes. Do not delete a whole coloured box. The boxes are the design.
+      Deleted one by accident? See card 9.</div>
+  </div>
+
+  <div class="card">
+    <h2>7. Staff photos and order</h2>
+    <p class="what">Who is on the About page, in what order, with what picture.</p>
+    <ol>
+      <li>To add a photo: <span class="k">Update the site</span>, section
+        <b>Add a staff headshot</b>. Type the name exactly as it appears on the
+        About page, choose the photo, <span class="k">Save the photo</span></li>
+      <li>To move someone: section <b>Staff on the About page</b> just below.
+        <b>Up</b> and <b>Down</b> change the order they appear in.</li>
+      <li><b>Remove photo</b> puts their initials back. <b>Take off page</b>
+        removes the person and their write-up.</li>
+    </ol>
+    <div class="tip">No need to rename the file first. If someone has no photo
+      yet, that list tells you the exact file name to use.</div>
+  </div>
+
+  <div class="card">
+    <h2>8. Add a partner</h2>
+    <p class="what">A new organisation on the Partners page.</p>
+    <ol>
+      <li>Left menu: <span class="k">Partners</span>, then <b>Add New</b>. Type the name.</li>
+      <li>On the right, tick a <b>Tier</b>: Program partners, or Sponsors &amp; funders.</li>
+      <li>Add their logo as the featured image, then <span class="k">Publish</span></li>
+    </ol>
+  </div>
+
+  <div class="card c-undo">
+    <h2>9. Undo a mistake</h2>
+    <p class="what">Nothing you do is permanent. Really.</p>
+    <ol>
+      <li>Open the page or post you broke.</li>
+      <li>Right side, find <b>Revisions</b>, click it.</li>
+      <li>Drag the slider back to an earlier version.</li>
+      <li>Click <span class="k">Restore This Revision</span></li>
+    </ol>
+    <div class="tip">Every save is kept. You can always go back to how it was
+      this morning, or last week.</div>
+  </div>
+
+  <div class="rules">
+    <h2>Two things people forget</h2>
+    <p><b>Nothing is live until you save.</b> On the Update screen that is
+      <span class="k">Save this section</span>. On a page,
+      <span class="k">Update</span>. On a new post, <span class="k">Post it</span>.</p>
+    <p><b>Each section saves on its own.</b> Changing the meal times cannot
+      disturb the phone number. Stuck? Call Kameron. Nothing there can break the
+      site, and anything you change can be changed back.</p>
+  </div>
+
+</div>
+
+<footer>Everything here is reversible.</footer>
+
+</body>
+</html>
