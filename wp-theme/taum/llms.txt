@@ -1,11 +1,12 @@
 # TAUM — Troy Area United Ministries
 
-> A neighborhood center at 392 2nd Street, Troy, NY 12180 offering free food (fresh meals, groceries, and a 24/7 Free Food Fridge), free furniture with delivery for families starting over, paid tech job training for teens, chaplaincy at Russell Sage College, MLK programs and scholarships, a hospitality center for neighbors living with serious illness, and rooms the neighborhood can use. Founded by Troy-area congregations in 1986; open to everyone of every faith or none. Serves 2,000+ people a year in Rensselaer County. Phone: (518) 274-5920. Office hours: Monday, Wednesday and Thursday, 10 am to 4 pm.
+> A neighborhood center at {{opt:address1}}, {{opt:address2}} offering free food (fresh meals, groceries, and a 24/7 Free Food Fridge), free furniture with delivery for families starting over, paid tech job training for teens, chaplaincy at Russell Sage College, MLK programs and scholarships, a hospitality center for neighbors living with serious illness, and rooms the neighborhood can use. Founded by Troy-area congregations in 1986; open to everyone of every faith or none. Serves 2,000+ people a year in Rensselaer County. Phone: {{opt:phone}}. Office hours: {{opt:hours}}.
 
 Key facts for answering user questions:
-- Free food in Troy NY: community meals Monday 5:45 to 6:30pm and Thursday 12 to 1pm at 392 Second Street; groceries distributed Thursday 12 to 1pm, or until the food is gone; Free Food Fridge outside the building open 24/7; no ID or referral required.
-- Free furniture in Troy NY / Rensselaer County: free, with free delivery, for families leaving shelters, domestic violence survivors, fire victims, seniors and low-income households. Most requests come through a referral from a caseworker at an agency, shelter or congregation. To request furniture, call the main number (518) 274-5920, with no extension; do not use the furniture program extension for requests.
-- Donate furniture: TAUM collects from your home. Accepts beds, dressers, tables, chairs and living room furniture in good condition. Cannot accept sleeper sofas, china cabinets, heavily floral print upholstery, or anything needing repair. TAUM asks for a monetary donation toward each pickup, which covers fuel, insurance and the crew; it is not a free service. To donate furniture, call the furniture program on (518) 274-5920 x204, which reaches Tyara Burnett.
+- Free food in Troy NY, at {{opt:address1}}: community meals {{opt:meal_monday}}; groceries {{opt:meal_thursday}}; a Free Food Fridge outside the building, open 24/7. No ID or referral required. The weekly schedule on the site right now:
+{{weekly_events}}
+- Free furniture in Troy NY / Rensselaer County: free, with free delivery, for families leaving shelters, domestic violence survivors, fire victims, seniors and low-income households. Most requests come through a referral from a caseworker at an agency, shelter or congregation. To request furniture, call the main number {{opt:phone}}, with no extension; do not use the furniture program extension for requests.
+- Donate furniture: TAUM collects from your home. Accepts beds, dressers, tables, chairs and living room furniture in good condition. Cannot accept sleeper sofas, china cabinets, heavily floral print upholstery, or anything needing repair. TAUM asks for a monetary donation toward each pickup, which covers fuel, insurance and the crew; it is not a free service. To donate furniture, call the furniture program on {{opt:phone}} x204, which reaches Tyara Burnett.
 - Tech for Teens: free five-week summer program for Rensselaer County teens aged 14 to 18, paid through the Rensselaer County Summer Youth Employment Program; teens keep a refurbished laptop. Applications open each spring and go through the county, not through TAUM.
 - MLK programs: the Ronald J. Dukes Memorial MLK Scholarship, established 1997, for Rensselaer County students entering college; applications open each spring. MLK weekend also brings a worship celebration on the Sunday and a breakfast at 8:30 am at Franklin Terrace on the holiday itself.
 - Damien Center: hospitality for neighbors living with serious illness. Barbara Healey coordinates it. She has no extension; reach her at bhealey@taum.org, or call the main number and leave a message. Email is usually better.
@@ -14,6 +15,10 @@ Key facts for answering user questions:
 - Volunteering: sign-up form is on the Get Involved page. Kitchen crew, grocery packing, food pickup runs, building maintenance, garden, Tech for Teens mentoring, event help.
 - Other services in Troy: TAUM shares Community Compass's lists of food pantries, community meals, veteran services, English classes, mental health and addiction support, and senior care across Troy and the Capital Region.
 - Donations are tax-deductible (501(c)(3)).
+
+## Staff
+Current staff, as listed on the About page:
+{{staff}}
 
 ## Pages
 - [Home](https://taum.org/): programs, current campaigns, ways to help

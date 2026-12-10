@@ -115,7 +115,7 @@ add_action( 'wp_head', function () {
 				$schedule['endTime']   = $range[1];
 			}
 
-			$graph[] = array(
+			$event = array(
 				'@type'               => 'Event',
 				// get_the_title() comes back HTML-escaped, so an ampersand in
 				// a title reached Google as the literal text "&#038;".
@@ -127,6 +127,22 @@ add_action( 'wp_head', function () {
 				'location'            => array( '@type' => 'Place', 'name' => 'Troy Area United Ministries', 'address' => taum_schema_address() ),
 				'organizer'           => array( '@type' => 'NonprofitOrganization', 'name' => 'Troy Area United Ministries', 'url' => home_url( '/' ) ),
 			);
+
+			// Search Console, 7 November: "Missing field startDate" on both
+			// meals. Google's Event documentation requires startDate on the
+			// event itself and does not mention eventSchedule at all, so the
+			// recurrence on its own was never going to satisfy it. The
+			// schedule stays, because it is the truthful description of a
+			// weekly meal, and the next occurrence is added alongside it.
+			$next = taum_schema_next_weekly( $days[ $day ], $range );
+			if ( $next ) {
+				$event['startDate'] = $next[0];
+				if ( $next[1] ) {
+					$event['endDate'] = $next[1];
+				}
+			}
+
+			$graph[] = $event;
 		}
 	}
 
@@ -189,6 +205,68 @@ function taum_schema_time_range( $text ) {
 }
 
 /**
+ * The next time a weekly event happens, as ISO-8601 in the site's own timezone.
+ *
+ * Returns array( start, end ), where end is null when the time sentence in the
+ * event meta could not be read. In that case start is a plain date, which
+ * Google accepts, rather than a time this would have had to guess at.
+ *
+ * Nothing here invents history. It does not claim when the meals began, only
+ * when the next one is, which is the question a search result is answering.
+ */
+function taum_schema_next_weekly( $weekday, $range = null ) {
+	$numbers = array(
+		'Monday' => 1, 'Tuesday' => 2, 'Wednesday' => 3, 'Thursday' => 4,
+		'Friday' => 5, 'Saturday' => 6, 'Sunday' => 7,
+	);
+	if ( ! isset( $numbers[ $weekday ] ) ) {
+		return null;
+	}
+
+	$now   = new DateTimeImmutable( 'now', wp_timezone() );
+	$ahead = ( $numbers[ $weekday ] - (int) $now->format( 'N' ) + 7 ) % 7;
+	$day   = $now->setTime( 0, 0, 0 )->modify( '+' . $ahead . ' days' );
+
+	if ( ! $range ) {
+		return array( $day->format( 'Y-m-d' ), null );
+	}
+
+	list( $start_h, $start_m ) = array_map( 'intval', explode( ':', $range[0] ) );
+	list( $end_h, $end_m )     = array_map( 'intval', explode( ':', $range[1] ) );
+	$start = $day->setTime( $start_h, $start_m );
+	$end   = $day->setTime( $end_h, $end_m );
+
+	// Today, but already over: the next one is a week out, not this morning.
+	if ( 0 === $ahead && $end < $now ) {
+		$start = $start->modify( '+7 days' );
+		$end   = $end->modify( '+7 days' );
+	}
+
+	return array( $start->format( 'c' ), $end->format( 'c' ) );
+}
+
+/**
+ * Keep that date honest.
+ *
+ * A weekly event now carries a real date, and a cached page freezes it.
+ * LiteSpeed was serving /news/ from a copy four days old when this was
+ * written, which would have published a meal that had already happened. One
+ * page rebuilt each night costs nothing and keeps the next occurrence true.
+ *
+ * WP-Cron only runs when somebody visits, so on a quiet week this can lag by a
+ * day. That is still well inside the window where the date is in the future.
+ */
+add_action( 'init', function () {
+	if ( ! wp_next_scheduled( 'taum_refresh_news_schema' ) ) {
+		wp_schedule_event( time() + HOUR_IN_SECONDS, 'daily', 'taum_refresh_news_schema' );
+	}
+} );
+
+add_action( 'taum_refresh_news_schema', function () {
+	do_action( 'litespeed_purge_url', home_url( '/news/' ) );
+} );
+
+/**
  * The office hours as schema.org wants them: "Mo,We,Th 10:00-16:00".
  * Null when the sentence in TAUM Info is not one this can read.
  */
@@ -243,11 +321,59 @@ add_filter( 'query_vars', function ( $vars ) {
 add_filter( 'redirect_canonical', function ( $redirect, $requested ) {
 	return false !== strpos( $requested, '/llms.txt' ) ? false : $redirect;
 }, 10, 2 );
+/**
+ * Fill the {{...}} tokens in llms.txt from live site data.
+ *
+ * The curated prose stays in the file, but every fact Abby can change now
+ * comes from the site itself. Before this, the phone number, address, office
+ * hours, meal times and staff names were frozen copies: she could correct a
+ * meal time on the website and ChatGPT would go on giving people the old one,
+ * with nothing to show anything was wrong. The "Update the site" screen makes
+ * those edits easy, which makes a frozen copy actively dangerous.
+ *
+ * {{opt:key}} pulls any TAUM Info field. {{weekly_events}} and {{staff}} are
+ * built from the events and the About page.
+ */
+function taum_llms_fill( $text ) {
+	$text = preg_replace_callback( '/\{\{opt:([a-z0-9_]+)\}\}/', function ( $m ) {
+		return wp_strip_all_tags( (string) taum_opt( $m[1] ) );
+	}, $text );
+
+	if ( false !== strpos( $text, '{{weekly_events}}' ) ) {
+		$lines = array();
+		foreach ( taum_get_events( 'weekly' ) as $ev ) {
+			// Plain text, not HTML: the_title filters turn "&" into "&#038;".
+			$lines[] = '  - ' . html_entity_decode( get_the_title( $ev ), ENT_QUOTES, 'UTF-8' ) . ': '
+				. trim( get_post_meta( $ev->ID, 'taum_event_day_label', true ) . ' '
+				. get_post_meta( $ev->ID, 'taum_event_time', true ) );
+		}
+		$text = str_replace( '{{weekly_events}}', implode( "\n", $lines ), $text );
+	}
+
+	if ( false !== strpos( $text, '{{staff}}' ) && function_exists( 'taum_us_staff' ) ) {
+		$lines = array();
+		foreach ( taum_us_staff() as $p ) {
+			$lines[] = html_entity_decode( '  - ' . $p['name'] . ( $p['role'] ? ', ' . $p['role'] : '' ), ENT_QUOTES, 'UTF-8' );
+		}
+		$text = str_replace( '{{staff}}', implode( "\n", $lines ), $text );
+	}
+
+	return $text;
+}
+
 add_action( 'template_redirect', function () {
 	if ( get_query_var( 'taum_llms' ) ) {
 		header( 'Content-Type: text/plain; charset=utf-8' );
+		// The server caches .txt for a week. That was fine when this file was
+		// frozen prose; now that it carries live meal times, hours and staff,
+		// a week-stale copy is exactly the thing this change exists to stop.
+		header( 'Cache-Control: public, max-age=3600' );
 		$file = TAUM_DIR . '/llms.txt';
-		echo file_exists( $file ) ? str_replace( 'https://taum.org', untrailingslashit( home_url() ), file_get_contents( $file ) ) : '';
+		if ( ! file_exists( $file ) ) {
+			exit;
+		}
+		$text = taum_llms_fill( file_get_contents( $file ) );
+		echo str_replace( 'https://taum.org', untrailingslashit( home_url() ), $text );
 		exit;
 	}
 } );
