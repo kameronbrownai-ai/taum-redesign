@@ -9,7 +9,10 @@ while ( have_posts() ) : the_post();
 
 	$weekly   = taum_get_events( 'weekly' );
 	$upcoming = taum_get_events( 'upcoming' );
-	$posts    = get_posts( array( 'posts_per_page' => 6 ) );
+	$posts    = get_posts( array(
+		'posts_per_page' => 6,
+		'orderby'        => array( 'menu_order' => 'DESC', 'date' => 'DESC' ),
+	) );
 	?>
 
 	<?php if ( $weekly ) : ?>

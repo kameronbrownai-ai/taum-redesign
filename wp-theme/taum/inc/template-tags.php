@@ -273,13 +273,26 @@ function taum_partners_by_tier() {
  * Homepage "Happening now": sticky posts first, then the latest, two total.
  */
 function taum_home_posts() {
+	// menu_order first so the "Move up" buttons on the Update the site screen
+	// actually change what shows here, without re-dating anything.
+	$order  = array( 'menu_order' => 'DESC', 'date' => 'DESC' );
+
+	// A post can be kept off the homepage deliberately: the third choice on
+	// the Post news form. Posts saved before that existed have no such meta,
+	// so NOT EXISTS has to count as "allowed".
+	$not_hidden = array(
+		'relation' => 'OR',
+		array( 'key' => 'taum_home_exclude', 'compare' => 'NOT EXISTS' ),
+		array( 'key' => 'taum_home_exclude', 'value' => '1', 'compare' => '!=' ),
+	);
+
 	$sticky = get_option( 'sticky_posts' );
 	$posts  = array();
 	if ( $sticky ) {
-		$posts = get_posts( array( 'post__in' => $sticky, 'posts_per_page' => 2, 'ignore_sticky_posts' => 1 ) );
+		$posts = get_posts( array( 'post__in' => $sticky, 'posts_per_page' => 2, 'ignore_sticky_posts' => 1, 'orderby' => $order, 'meta_query' => $not_hidden ) );
 	}
 	if ( count( $posts ) < 2 ) {
-		$more = get_posts( array( 'posts_per_page' => 2 - count( $posts ), 'post__not_in' => wp_list_pluck( $posts, 'ID' ), 'ignore_sticky_posts' => 1 ) );
+		$more = get_posts( array( 'posts_per_page' => 2 - count( $posts ), 'post__not_in' => wp_list_pluck( $posts, 'ID' ), 'ignore_sticky_posts' => 1, 'orderby' => $order, 'meta_query' => $not_hidden ) );
 		$posts = array_merge( $posts, $more );
 	}
 	return $posts;
