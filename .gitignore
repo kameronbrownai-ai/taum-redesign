@@ -16,9 +16,15 @@ wp-theme/import/real-photos/
 
 # Client correspondence drafts, not part of the build
 email-to-abby.md
+email-to-darcy.md
 
 # Invoices hold client pricing; the repo is public
 invoice-*
 
-# Cutover notes carry server addresses
+# Cutover notes and the DNS zone carry server addresses
 domain-cutover.md
+taum.org.zone
+
+# Site backups hold the whole database: user accounts, password hashes, email
+# addresses and session rows. The repo is public, so these must never be added.
+backups/
