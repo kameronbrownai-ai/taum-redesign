@@ -36,6 +36,33 @@ add_action( 'admin_menu', function () {
 	}
 }, 999 );
 
+// The menu pages come off above, but the Hostinger and LiteSpeed entries also
+// sit in the top admin bar, where they are the only things on Abby's screen
+// that can take her somewhere confusing. Take them out there too, along with
+// the comments bubble for a site with comments closed.
+add_action( 'admin_bar_menu', function ( $bar ) {
+	if ( current_user_can( 'manage_options' ) ) {
+		return;
+	}
+	foreach ( (array) $bar->get_nodes() as $id => $node ) {
+		if ( false !== stripos( $id, 'hostinger' ) || false !== stripos( $id, 'litespeed' ) ) {
+			$bar->remove_node( $id );
+		}
+	}
+	$bar->remove_node( 'comments' );
+	$bar->remove_node( 'wp-logo' );
+}, 999 );
+
+// "WordPress X is available! Please notify the site administrator." She cannot
+// act on it and sees it every single visit. Kameron gets the same notice on his
+// own admin account, which is where it belongs.
+add_action( 'admin_head', function () {
+	if ( ! current_user_can( 'update_core' ) ) {
+		remove_action( 'admin_notices', 'update_nag', 3 );
+		remove_action( 'network_admin_notices', 'update_nag', 3 );
+	}
+} );
+
 // Editors do not need the default dashboard noise.
 add_action( 'wp_dashboard_setup', function () {
 	if ( ! current_user_can( 'manage_options' ) ) {
