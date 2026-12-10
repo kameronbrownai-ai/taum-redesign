@@ -124,6 +124,9 @@ if ( $next ) :
    <h2><?php echo esc_html( taum_opt( 'campaign_title' ) ); ?></h2>
    <p style="margin-top:18px;"><?php echo wp_kses_post( taum_opt( 'campaign_text' ) ); ?></p>
    <a class="btn" style="margin-top:26px;" href="<?php echo esc_url( taum_opt( 'campaign_url' ) ); ?>"><?php echo esc_html( taum_opt( 'campaign_btn' ) ); ?></a>
+   <?php $btn2 = taum_opt( 'campaign_btn2' ); $url2 = taum_opt( 'campaign_url2' ); if ( '' !== trim( $btn2 ) && '' !== trim( $url2 ) ) : ?>
+   <a class="btn ghost" style="margin-top:26px;margin-left:12px;" href="<?php echo esc_url( $url2 ); ?>"><?php echo esc_html( $btn2 ); ?></a>
+   <?php endif; ?>
   </div>
   <div class="flame-badge reveal">
    <div class="big"><?php echo esc_html( taum_opt( 'campaign_badge' ) ); ?></div>

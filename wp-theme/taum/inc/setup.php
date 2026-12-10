@@ -98,15 +98,18 @@ add_action( 'init', function () {
 } );
 
 /**
- * Exactly one highlighted tab in the bar, never two.
+ * Exactly one highlighted tab in the bar, and at most one highlighted row in
+ * the dropdown below it. Never two of either.
  *
  * WordPress marks every ancestor of the current page, so Food lit both "Food"
  * and "Programs" (Food appears in the Programs dropdown as well), and the
  * Community Center lit Programs and Get involved, since it sits under both.
  *
- * The rule: if the page has a tab of its own, that tab wins and no ancestor is
- * marked. Otherwise the first ancestor in menu order keeps the highlight, so a
- * sub-page still shows which section it belongs to.
+ * The rule for tabs: if the page has a tab of its own, that tab wins and no
+ * ancestor is marked. Otherwise the first ancestor in menu order keeps the
+ * highlight, so a sub-page still shows which section it belongs to.
+ *
+ * The rule for dropdown rows is in the second pass below.
  */
 add_filter( 'wp_nav_menu_objects', function ( $items, $args ) {
 	if ( empty( $args->theme_location ) || 'primary' !== $args->theme_location ) {
@@ -145,6 +148,72 @@ add_filter( 'wp_nav_menu_objects', function ( $items, $args ) {
 			$item->classes = array_values( array_diff( (array) $item->classes, $ancestor_classes ) );
 		} else {
 			$kept = true;
+		}
+	}
+
+	/*
+	 * Second pass: the dropdown rows.
+	 *
+	 * A row whose link is only a fragment of the current page ("/#impact") is
+	 * marked current by WordPress on every visit to that page, because the page
+	 * part of the URL does match. That lit all six rows of the Home dropdown
+	 * at once on the homepage, and both rows of Events on the News page. A
+	 * fragment is not a location: nothing on the server knows which section the
+	 * visitor is looking at, so no fragment row ever keeps the highlight. The
+	 * tab above it already says where they are.
+	 *
+	 * Among rows that are real page links, the one sitting under the
+	 * highlighted tab wins, because Community Center is listed under both
+	 * Programs and Get involved and only one of those tabs is lit.
+	 *
+	 * Clearing ->current matters as much as clearing the classes: the walker
+	 * reads that property, not the classes, when it writes aria-current, so
+	 * leaving it set announces six current pages to a screen reader.
+	 */
+	$current_classes = array( 'current-menu-item', 'current_page_item' );
+	$drop_highlight  = function ( $item ) use ( $current_classes, $ancestor_classes ) {
+		$item->classes = array_values(
+			array_diff( (array) $item->classes, $current_classes, $ancestor_classes )
+		);
+		$item->current = false;
+	};
+
+	$lit_tab = 0;
+	foreach ( $items as $item ) {
+		if ( 0 !== (int) $item->menu_item_parent ) {
+			continue;
+		}
+		if ( array_intersect( array_merge( $current_classes, $ancestor_classes ), (array) $item->classes ) ) {
+			$lit_tab = (int) $item->ID;
+			break;
+		}
+	}
+
+	$page_rows = array();
+	foreach ( $items as $item ) {
+		if ( 0 === (int) $item->menu_item_parent
+			|| ! array_intersect( $current_classes, (array) $item->classes ) ) {
+			continue;
+		}
+		if ( false !== strpos( (string) $item->url, '#' ) ) {
+			$drop_highlight( $item );
+			continue;
+		}
+		$page_rows[] = $item;
+	}
+
+	if ( count( $page_rows ) > 1 ) {
+		$winner = $page_rows[0];
+		foreach ( $page_rows as $item ) {
+			if ( (int) $item->menu_item_parent === $lit_tab ) {
+				$winner = $item;
+				break;
+			}
+		}
+		foreach ( $page_rows as $item ) {
+			if ( $item !== $winner ) {
+				$drop_highlight( $item );
+			}
 		}
 	}
 
